@@ -1,0 +1,16 @@
+{
+  "name": "Dafenka Rythan",
+  "short_name": "Dafenka",
+  "description": "Ruang pribadi untuk hal-hal yang saya bangun, dan hal-hal yang saya simpan pelan-pelan.",
+  "lang": "id",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#f2f2f0",
+  "theme_color": "#f2f2f0",
+  "icons": [
+    { "src": "/media/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/media/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/media/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

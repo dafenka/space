@@ -4,11 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dafenka Rythan</title>
-<meta name="claude:search" content="Prototipe situs pribadi dengan gerak ala studio kreatif. Nama besar terbelah dan celahnya diisi ubin ikon yang mengorbit lalu menyusun monogram, disusul panggung karya bertumpuk yang menampilkan tampilan asli aplikasi dan game. Ada bagian gelap bercahaya oranye dengan turntable, carousel catatan, kolase foto yang berwarna saat diperhatikan, dan surat yang dilipat lalu dibawa terbang merpati.">
 <meta name="theme-color" content="#f2f2f0">
 <meta name="description" content="Ruang pribadi Dafenka Rythan untuk hal-hal yang ia bangun, seperti Kahade dan Patepang, dan hal-hal yang ia simpan pelan-pelan.">
+<link rel="canonical" href="https://dafenka.com/">
+<link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="icon" href="media/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="media/icon-180.png">
+<link rel="manifest" href="site.webmanifest">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Dafenka Rythan">
 <meta property="og:title" content="Dafenka Rythan">
@@ -20,9 +22,26 @@
 <meta property="og:image:alt" content="Nama Dafenka Rythan dengan ikon Kahade, Patepang, dan tiga game kecil di antaranya.">
 <meta property="og:locale" content="id_ID">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..700&family=Caveat:wght@500;600;700&family=Gaegu:wght@700&family=Inter+Tight:wght@400;500;600&display=swap">
+<link rel="preload" href="fonts/v1/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/v1/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* Bricolage Grotesque, Caveat, Inter Tight: SIL Open Font License 1.1, disajikan dari situs sendiri (lihat fonts/v1/LICENSE.txt) */
+@font-face{font-family:'Bricolage Grotesque';font-style:normal;font-weight:400 700;font-stretch:75% 100%;font-display:swap;src:url(fonts/v1/bricolage-grotesque-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Bricolage Grotesque';font-style:normal;font-weight:400 700;font-stretch:75% 100%;font-display:swap;src:url(fonts/v1/bricolage-grotesque-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Caveat';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/v1/caveat-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Caveat';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/v1/caveat-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Caveat';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/v1/caveat-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Caveat';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/v1/caveat-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Caveat';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/v1/caveat-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Caveat';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/v1/caveat-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/v1/inter-tight-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/v1/inter-tight-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/v1/inter-tight-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/v1/inter-tight-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/v1/inter-tight-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/v1/inter-tight-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://dafenka.com/#dafenka","name":"Dafenka Rythan","url":"https://dafenka.com/","image":"https://dafenka.com/media/potret.webp","email":"mailto:hi@dafenka.com","homeLocation":{"@type":"Place","name":"Bogor, Indonesia"},"sameAs":["https://instagram.com/dafenka","https://github.com/dafenka","https://t.me/dafenka","https://linkedin.com/in/dafenka"]},{"@type":"WebSite","@id":"https://dafenka.com/#situs","url":"https://dafenka.com/","name":"Dafenka Rythan","inLanguage":"id","author":{"@id":"https://dafenka.com/#dafenka"}}]}</script>
 <script>document.documentElement.classList.add('js');try{if(localStorage.getItem('dafenka-gerak')==='tenang')document.documentElement.classList.add('calm')}catch(e){}setTimeout(function(){document.documentElement.classList.add('loaded','ready')},2600)</script>
 <style>
 :root{--fd:"Bricolage Grotesque","Inter Tight",system-ui,sans-serif;--bg:#f2f2f0;--ink:#0d0d0d;--mute:#6b6b66;--line:#dcdcd8;--card:#e8e8e5;--dark:#060606;--red:#ff4a1c;--pad:max(16px,2.2vw,calc((100vw - 1720px)/2));--ease:cubic-bezier(.2,.7,.1,1);color-scheme:light;
@@ -88,15 +107,14 @@ img{max-width:100%}
 .calm-b[aria-pressed=true] .sw i{transform:translateX(14px)}
 @media (hover:hover) and (pointer:fine){.calm-b:hover{color:var(--ink)}}
 .keys{display:none;margin:0;align-items:center;gap:7px;font-size:13px;color:var(--mute)}
+button.keys{min-height:44px;padding:0;border:0;background:none;font:inherit;font-size:13px;color:var(--mute);cursor:pointer}
+button.keys:hover{color:var(--ink)}
 .keys kbd{display:inline-grid;place-items:center;min-width:23px;height:23px;padding:0 6px;border-radius:6px;background:#e2e2de;color:var(--ink);font:inherit;font-size:12px;font-weight:600}
 .keys kbd+span{margin-right:8px}
 @media (hover:hover) and (pointer:fine){.keys{display:inline-flex}}
 
 
 </style>
-</head>
-<body>
-<div class="bgd" id="bgd" aria-hidden="true"></div>
 <style>
 .skip{position:fixed;left:12px;top:-60px;z-index:99;background:var(--ink);color:#fff;padding:10px 14px;border-radius:10px;text-decoration:none}
 .skip:focus{top:12px}
@@ -165,41 +183,6 @@ img{max-width:100%}
 .menu-ft a:hover{color:var(--ink)}
 @media (max-width:599px){.menu-ft{gap:0 20px}.menu-ft a:first-child{flex-basis:100%;margin-right:0}}
 </style>
-<a class="skip" href="#karya">Lewati ke isi</a>
-<header class="hd" id="hd">
-  <a class="logo" href="#top" aria-label="Dafenka Rythan, kembali ke atas"><span class="lg-in"><svg viewBox="1030 1170 928 661" aria-hidden="true"><path id="drPath" fill="currentColor" d="M 1281.320312 1189.539062 L 1050 1810.460938 L 1136.179688 1810.460938 L 1337.390625 1270.300781 L 1738.828125 1270.300781 C 1762.5 1270.300781 1774.058594 1278.679688 1778.550781 1285.550781 C 1783.039062 1292.410156 1785.609375 1301.339844 1774.289062 1320.828125 C 1768.320312 1331.101562 1761.121094 1340.898438 1754.601562 1350.980469 L 1386.890625 1350.929688 L 1215.730469 1810.460938 L 1291.570312 1789.898438 C 1469.828125 1741.550781 1636.308594 1629.339844 1756.46875 1485.578125 L 1646.078125 1485.578125 C 1561.320312 1571.53125 1457.980469 1642.21875 1348.359375 1685.769531 L 1443 1431.691406 L 1798.289062 1431.738281 L 1819.769531 1431.738281 C 1850.449219 1431.738281 1863.441406 1442.101562 1867.351562 1448.960938 C 1871.269531 1455.808594 1873.621094 1467.429688 1855.941406 1491.46875 C 1814.160156 1548.300781 1765.890625 1601.140625 1712.800781 1648.601562 L 1681.910156 1676.230469 L 1808.441406 1810.460938 L 1919.410156 1810.460938 L 1796.109375 1679.640625 C 1841.398438 1636.070312 1883.960938 1589.691406 1921.011719 1539.289062 C 1951.230469 1498.179688 1959.679688 1447.789062 1937.488281 1408.921875 C 1919.511719 1377.421875 1886.109375 1359.570312 1847.429688 1353.691406 C 1866.28125 1316.070312 1867 1273.261719 1846.160156 1241.378906 C 1823.929688 1207.359375 1783.21875 1189.539062 1738.828125 1189.539062 L 1281.320312 1189.539062"/></svg><svg class="lg2" viewBox="1030 1170 928 661" aria-hidden="true"><use href="#drPath"/></svg></span></a>
-  <button class="pill" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="burger" aria-hidden="true"></span><span id="menuT">Menu</span><span class="pct" id="pct">Siapa saya</span></button>
-  <div class="hd-r">
-    <a class="cta arr" href="#bisik"><span class="l">Kirim bisikan</span><span class="s">Bisik</span><i class="cta-dot" aria-hidden="true"></i></a>
-  </div>
-</header>
-<div class="veil" id="veil" aria-hidden="true"></div>
-<button class="lewati" id="skipBtn" type="button">Lewati intro<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 3.5l4 3.5 4-3.5M3 7.5l4 3.5 4-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-<div class="menu" id="menu" tabindex="-1">
- <div class="menu-in">
-  <svg class="menu-mk" viewBox="1020 1160 948 681" aria-hidden="true"><path id="menuMk"/></svg>
-  <nav aria-label="Bagian halaman">
-    <a href="#siapa" style="--i:0">Siapa saya</a>
-    <a href="#karya" style="--i:1">Karya</a>
-    <a href="#catatan" style="--i:2">Catatan</a>
-    <a href="#momen" style="--i:3">Momen</a>
-    <a href="#jalan" style="--i:4">Jalan</a>
-    <a href="#bisik" style="--i:5">Bisik</a>
-  </nav>
-  <div class="menu-pv" aria-hidden="true">
-    <div class="pv on"><img src="media/potret.webp" alt="" width="768" height="768" decoding="async"></div>
-    <div class="pv pv-k"><div class="pv-icons"><img src="media/ic-kahade.webp" alt="" width="256" height="256" decoding="async"><img src="media/ic-patepang.webp" alt="" width="256" height="256" decoding="async"><img src="media/ic-ular.webp" alt="" width="256" height="256" decoding="async"><img src="media/ic-congklak.webp" alt="" width="256" height="256" decoding="async"><img src="media/ic-ludo.webp" alt="" width="256" height="256" decoding="async"></div></div>
-    <div class="pv pv-q"><i>&ldquo;</i><span>Yang tenang bukan berarti tidak bergerak. Ia hanya tahu ke mana.</span></div>
-    <div class="pv"><img src="media/bromo-fajar-640.webp" data-hi="media/bromo-fajar.webp" alt="" width="640" height="853" decoding="async"></div>
-    <div class="pv"><img src="media/pantai-640.webp" data-hi="media/pantai.webp" alt="" width="640" height="640" decoding="async"></div>
-    <div class="pv pv-b"><svg viewBox="-20 0 240 150"><use href="#pgSym"/><g transform="translate(-12.9 60.9) rotate(-12)"><use href="#envSym" width="44" height="30"/></g></svg></div>
-    <p class="pv-cap" id="pvCap">Tentang orang di balik halaman ini.</p>
-  </div>
-  <div class="menu-ft"><a href="mailto:hi@dafenka.com">hi@dafenka.com</a><a href="https://instagram.com/dafenka" target="_blank" rel="noopener">Instagram</a><a href="https://github.com/dafenka" target="_blank" rel="noopener">GitHub</a><a href="https://t.me/dafenka" target="_blank" rel="noopener">Telegram</a><a href="https://linkedin.com/in/dafenka" target="_blank" rel="noopener">LinkedIn</a><div class="menu-opt"><button class="calm-b" id="calmB" type="button" aria-pressed="false"><span class="sw" aria-hidden="true"><i></i></span>Gerak tenang</button><button class="share-b" id="shareB" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3M7.5 7.5 12 3l4.5 4.5M5 12v6.5A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5V12"/></svg><span>Bagikan situs</span></button><p class="keys" aria-hidden="true"><kbd>M</kbd><span>menu</span><kbd>B</kbd><span>bisik</span></p></div></div>
- </div>
-</div>
-
-<main id="main">
 <style>
 .intro{position:relative;z-index:1;height:440vh}
 .stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
@@ -267,43 +250,6 @@ img{max-width:100%}
  .who-p{font-size:clamp(22px,5.9vw,30px)}
 }
 </style>
-<section class="intro" id="top" aria-label="Pembuka">
-  <div class="stage" id="stage">
-    <canvas id="auL" class="hl-c" aria-hidden="true"></canvas><canvas id="ghL" class="hl-c" aria-hidden="true"></canvas><canvas id="tiles" aria-hidden="true"></canvas>
-    <div class="hero" id="hero">
-      <h1 class="word" id="word"><span class="sr">Dafenka Rythan</span><span class="w-l" id="wl" aria-hidden="true"><span class="ch" style="--i:0">D</span><span class="ch" style="--i:1">a</span><span class="ch" style="--i:2">f</span><span class="ch" style="--i:3">e</span><span class="ch" style="--i:4">n</span><span class="ch" style="--i:5">k</span><span class="ch" style="--i:6">a</span></span><span class="gap" id="gap" aria-hidden="true"></span><span class="w-r" id="wr" aria-hidden="true"><span class="ch" style="--i:7">R</span><span class="ch" style="--i:8">y</span><span class="ch" style="--i:9">t</span><span class="ch" style="--i:10">h</span><span class="ch" style="--i:11">a</span><span class="ch" style="--i:12">n</span></span></h1>
-      <div class="hero-bar">
-        <div class="stats">
-          <div class="stat"><span class="sic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><line class="hh" x1="12" y1="12" x2="12" y2="8.2"/><line class="mh" x1="12" y1="12" x2="12" y2="5.6"/></svg></span><span><b id="heroTime">--.--</b> WIB<small id="heroSky">di Bogor sekarang</small></span></div>
-          <div class="stat"><span class="sic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><g class="pips" fill="currentColor" stroke="none"><circle cx="9" cy="9" r="1.3"/><circle cx="15" cy="15" r="1.3"/></g></svg></span><span><b>3</b> game kecil<small>ludo, ular tangga, congklak</small></span></div>
-        </div>
-        <p class="stmt"><span>Ruang pribadi untuk <span class="nw">hal-hal</span></span> yang saya bangun, dan <span class="nw">hal-hal</span> yang saya simpan <span class="nw">pelan-pelan</span>.</p>
-        <button class="hero-go" id="heroGo" type="button"><span><b>Gulir ke bawah</b><small>ceritanya dimulai di sini</small></span><span class="hg-i" aria-hidden="true"><i></i></span></button>
-      </div>
-    </div>
-    <div class="who" id="siapa">
-      
-      <p class="who-p" id="whoP">Saya percaya hidup bukan perlombaan. Yang penting bukan seberapa cepat sampai, tapi seberapa utuh saat tiba.</p>
-    </div>
-    <div class="mq" id="mq" aria-label="Yang saya bangun">
-      <div class="mq-track">
-        <div class="mq-c"><span class="mq-v mq-k"><svg viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" fill="#000000"/><use href="#kMark"/></svg></span><span class="mq-t"><b>Kahade</b><small>rekber</small></span></div>
-        <div class="mq-c"><span class="mq-v mq-p"><svg viewBox="0 0 1024 1024" aria-hidden="true"><use href="#pIcon"/></svg></span><span class="mq-t"><b>Patepang</b><small>co-founder</small></span></div>
-        <div class="mq-c"><span class="mq-v"><img src="media/ic-ludo.webp" alt="" width="144" height="144" decoding="async"></span><span class="mq-t"><b>ludo kertas</b><small>game</small></span></div>
-        <div class="mq-c"><span class="mq-v"><img src="media/ic-ular.webp" alt="" width="144" height="144" decoding="async"></span><span class="mq-t"><b>ular tangga</b><small>game</small></span></div>
-        <div class="mq-c"><span class="mq-v"><img src="media/ic-congklak.webp" alt="" width="144" height="144" decoding="async"></span><span class="mq-t"><b>congklak</b><small>game</small></span></div>
-        <div class="mq-c"><span class="mq-v mq-d"><svg viewBox="1030 1170 928 661"><use href="#drPath"/></svg></span><span class="mq-t"><b>dafenka.com</b><small>ruang ini</small></span></div>
-        <div class="mq-c" aria-hidden="true"><span class="mq-v mq-k"><svg viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" fill="#000000"/><use href="#kMark"/></svg></span><span class="mq-t"><b>Kahade</b><small>rekber</small></span></div>
-        <div class="mq-c" aria-hidden="true"><span class="mq-v mq-p"><svg viewBox="0 0 1024 1024" aria-hidden="true"><use href="#pIcon"/></svg></span><span class="mq-t"><b>Patepang</b><small>co-founder</small></span></div>
-        <div class="mq-c" aria-hidden="true"><span class="mq-v"><img src="media/ic-ludo.webp" alt="" width="144" height="144" decoding="async"></span><span class="mq-t"><b>ludo kertas</b><small>game</small></span></div>
-        <div class="mq-c" aria-hidden="true"><span class="mq-v"><img src="media/ic-ular.webp" alt="" width="144" height="144" decoding="async"></span><span class="mq-t"><b>ular tangga</b><small>game</small></span></div>
-        <div class="mq-c" aria-hidden="true"><span class="mq-v"><img src="media/ic-congklak.webp" alt="" width="144" height="144" decoding="async"></span><span class="mq-t"><b>congklak</b><small>game</small></span></div>
-        <div class="mq-c" aria-hidden="true"><span class="mq-v mq-d"><svg viewBox="1030 1170 928 661"><use href="#drPath"/></svg></span><span class="mq-t"><b>dafenka.com</b><small>ruang ini</small></span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <style>
 .works{position:relative;z-index:1;padding:clamp(90px,13vh,150px) 0 0}
 .w-head{padding:0 var(--pad) clamp(34px,7vh,80px)}
@@ -327,7 +273,7 @@ img{max-width:100%}
 .st-t{margin:0;font-size:clamp(36px,4.1vw,68px);line-height:1;font-weight:500;letter-spacing:-.05em}
 .st-d{margin:0;max-width:42ch;font-size:clamp(16px,1.25vw,19px);line-height:1.5;opacity:.8}
 .st-m{display:flex;flex-wrap:wrap;gap:10px 30px;margin:2px 0 0;font-size:14px;line-height:1.3}
-.st-m dt{font-size:12.5px;opacity:.66}
+.st-m dt{font-size:12.5px;opacity:.7}
 .st-m dd{margin:3px 0 0;font-weight:500}
 .st-cta{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;margin-top:6px;border-radius:99px;font-size:15px;font-weight:600;letter-spacing:-.01em;text-decoration:none;transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
 .st-cta:hover{transform:translateY(-2px) scale(1.03)}
@@ -357,7 +303,7 @@ img{max-width:100%}
 .g-bar i{width:9px;height:9px;border-radius:50%;background:#dccdb0}
 .g-fav{flex:none;width:15px;height:15px;margin-left:8px;border-radius:3.5px}
 .g-bar .g-fav+span{margin-left:0}
-.g-bar span{margin-left:8px;opacity:.6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.g-bar span{margin-left:8px;opacity:.7;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .g-win>img{display:block;width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover}
 .g-tag{position:absolute;left:14px;bottom:14px;display:inline-flex;align-items:center;min-height:36px;padding:0 16px;border-radius:99px;background:#fbf7ee;font-size:14px;font-weight:600;box-shadow:0 8px 20px -10px rgba(0,0,0,.5);transition:transform .5s var(--ease)}
 .g1{width:64cqw;right:0;top:0;transform:rotate(2.5deg)}
@@ -397,67 +343,6 @@ img{max-width:100%}
 @media (max-width:599px){.sec-hd{grid-template-columns:1fr;gap:4px;padding-bottom:12px}.sec-hd .all{grid-row:auto;grid-column:1}.sec-hd h2{font-size:clamp(38px,calc(16px + 6.2vw),46px)}.sec-hd .all{justify-self:start;min-height:44px}.st-m{display:none}}
 @media (max-height:620px) and (max-width:899px){.st-d{display:none}}
 </style>
-<section class="works" id="karya" aria-labelledby="karyaH">
-  <div class="w-head">
-    <div class="sec-hd"><h2 id="karyaH">Yang saya<br>bangun</h2><span class="yr">(2023–2026)</span><a class="all" href="https://github.com/dafenka" target="_blank" rel="noopener">Lihat GitHub</a></div>
-    <div class="sec-in"><p><span class="nw">Hal-hal</span> yang membuat orang saling percaya, dan beberapa permainan kecil untuk <span class="nw">bersenang-senang</span>.</p></div>
-  </div>
-  <div class="stack" id="stack">
-    <article class="stg stg-k" data-dark="1" aria-labelledby="kT">
-      <div class="stg-in">
-        <div class="st-txt">
-          <svg class="k-lock" viewBox="28 36 478 136" role="img" aria-label="Kahade"><use href="#kMark" transform="translate(-10.636 -2.606) scale(0.208136)"/><path fill="currentColor" d="M275.88 140.76C271.32 139.98 267.47 137.16 265.69 133.32C264.44 130.6 264.49 125.96 265.8 123.19C268.4 117.73 272.81 115.48 284.25 113.78C292.92 112.49 292.64 112.59 292.41 110.66C291.9 106.32 287.84 103.89 282.73 104.85C279.56 105.45 277.96 106.53 275.54 109.73C274.73 110.81 274.28 110.73 270.41 108.89C265.98 106.79 265.87 106.35 268.88 102.68C277.36 92.39 296.11 93.52 301.53 104.66C302.96 107.61 303 108.11 303 124.55C303 139.06 302.99 139.49 302.52 139.74C302.24 139.89 300.34 140 298.12 140C293.64 140 293.25 139.89 293.25 138.55C293.24 136.2 292.76 135.94 290.96 137.29C287.06 140.22 280.95 141.63 275.88 140.76ZM370 140.84C359.14 139.44 354.65 127.08 362.24 119.49C365.66 116.08 369.97 114.77 384.07 112.85C385.95 112.6 386.35 112.13 386.15 110.47C385.62 106.28 381.53 103.9 376.48 104.85C373.31 105.45 371.71 106.53 369.29 109.73C368.47 110.83 367.89 110.72 364 108.8C360.15 106.89 360.06 106.76 361.14 104.77C363.59 100.27 370.12 96.33 376.13 95.73C386.29 94.7 395.03 100.01 396.48 108.09C396.98 110.87 396.85 139.31 396.33 139.69C396.03 139.91 394.71 140 391.85 140C387.14 140 387 139.94 387 138.01C387 136.75 386.54 136.05 385.95 136.4C385.77 136.51 385.06 137.01 384.38 137.52C380.8 140.17 375.06 141.49 370 140.84ZM423 140.4C417.2 139.32 412.94 136.73 409.6 132.24C403.47 124.02 403.51 112.43 409.71 104.07C416.09 95.46 428.74 93.03 437.43 98.74C440.38 100.68 440.25 101.12 440.25 89.24C440.25 81.43 440.3 80.24 440.64 79.89C441.22 79.32 449.52 79.31 450.1 79.88C450.76 80.54 450.77 81.22 450.7 110.58C450.63 138.67 450.61 139.3 450.14 139.65C449.77 139.92 448.71 140 445.62 140C440.96 140 440.75 139.91 440.75 137.98C440.74 136.42 440.44 136.01 439.65 136.5C432.79 140.73 429.25 141.56 423 140.4ZM478.38 140.85C465.26 138.87 457.68 128.84 458.97 115.2C459.9 105.42 467.7 96.97 476.71 95.99C477.9 95.86 479.14 95.69 479.46 95.61C480.45 95.39 485.01 96.01 487.11 96.66C493.67 98.69 498.23 103.27 500.38 110C501.37 113.11 501.47 120.01 500.53 120.77C499.97 121.23 499.37 121.25 485.24 121.25C468 121.25 469.3 121.02 470.21 123.94C472.7 131.95 483.26 134.35 489.52 128.33C491.53 126.4 491.48 126.4 495.3 128.2C499.79 130.33 499.82 130.38 497.86 133.15C494.27 138.22 485.07 141.85 478.38 140.85ZM214.13 139.41C213.46 138.39 213.68 81.35 214.36 80.85C215.06 80.34 223.44 80.34 224.14 80.85C224.61 81.2 224.63 81.7 224.75 93.41C224.9 107.78 224.68 107.03 227.67 103.44C229.72 100.98 237.73 91.51 242.1 86.38C243.51 84.72 245.04 82.89 245.52 82.29C246.91 80.52 247.01 80.5 253.46 80.5C260.64 80.5 260.78 80.59 258.15 83.52C257.59 84.14 255.72 86.33 254 88.38C250.09 93.03 245.3 98.68 242.77 101.62C240.43 104.34 240.18 104.78 240.47 105.55C240.6 105.86 243.59 110.85 247.13 116.62C260.89 139.09 260.85 139.03 260.58 139.47C260.09 140.23 248.82 140.07 248.28 139.28C248.06 138.96 244.65 133.42 240.72 126.97C236.78 120.52 233.42 115.08 233.24 114.86C232.59 114.09 231.89 114.63 228.81 118.25C224.27 123.59 224.75 122.06 224.75 131.19C224.75 140.98 225.38 140 219.13 140C214.56 140 214.51 139.99 214.13 139.41ZM313.44 139.73C312.8 139.36 312.75 80.53 313.39 79.89C314.03 79.26 322.26 79.31 322.84 79.96C323.2 80.36 323.25 81.39 323.25 89.39C323.26 100.79 323.15 100.43 325.89 98.4C329.75 95.53 335.97 94.83 341.25 96.67C346.82 98.61 350.57 103.72 351.24 110.27C351.77 115.44 351.58 138.92 351 139.5C350.45 140.05 342.32 140.27 341.5 139.76C341.18 139.55 341.11 137.63 341 125.82C340.88 112.24 340.87 112.11 340.3 110.7C337.27 103.19 326.45 103.5 323.83 111.16C323.46 112.22 323.4 114.09 323.32 125.88C323.24 138.06 323.19 139.41 322.82 139.69C322.3 140.08 314.1 140.12 313.44 139.73ZM285.46 132.13C289.7 130.71 292.05 127.68 292.43 123.19C292.62 120.89 292.4 120.65 290.31 120.87C287.65 121.16 280.69 122.43 279.56 122.84C276.68 123.89 275.18 126.36 275.79 129.07C276.59 132.63 280.4 133.83 285.46 132.13ZM379.18 132.15C383.4 130.71 385.8 127.71 386.16 123.42C386.42 120.34 386.54 120.37 379 121.64C371.54 122.91 369.42 124.29 369.4 127.88C369.38 132.16 373.66 134.03 379.18 132.15ZM432.97 130.31C439.54 127.68 442.06 118.32 438.18 110.92C434.8 104.49 424.33 103.42 419.18 108.98C413.44 115.19 415.4 126.88 422.75 130.2C425.47 131.42 430.06 131.47 432.97 130.31ZM489.63 112.75C490.16 112.15 489.91 110.97 488.8 108.91C485.36 102.54 474.35 102.97 470.94 109.62C470.2 111.06 470.02 112.16 470.41 112.73C470.97 113.53 488.9 113.55 489.63 112.75Z"/></svg>
-          <h3 class="st-t" id="kT">Jual beli semudah scroll medsos.</h3>
-          <p class="st-d">Aplikasi jual beli antarpengguna yang tampilannya seperti media sosial. Dana disimpan aman oleh Kahade sampai barang atau jasa <span class="nw">benar-benar</span> diterima.</p>
-          <dl class="st-m"><div><dt>Tahun</dt><dd>2023</dd></div><div><dt>Peran</dt><dd>Pembuat</dd></div><div><dt>Jenis</dt><dd>Rekber dan social commerce</dd></div></dl>
-          <a class="st-cta arr" href="https://kahade.id" data-cursor="Buka kahade.id" target="_blank" rel="noopener">Buka kahade.id</a>
-        </div>
-        <div class="st-vis k-vis" aria-hidden="true">
-          <div class="k-glow"></div>
-          <svg class="k-big" id="kBig" viewBox="196 196 592 632"><use href="#kMark"/></svg>
-          <div class="phone k-phone" id="kPhone"><div class="ph-b"><div class="scr"><img src="media/kahade-tentang.webp" alt="" width="778" height="1544" loading="lazy" decoding="async"><div class="k-note" aria-hidden="true"><span class="k-ni"><svg viewBox="0 0 1024 1024"><use href="#kMark"/></svg></span><span class="k-nb"><span class="k-nh"><b>Kahade</b><small>sekarang</small></span><span class="k-nx"><span>Pembayaran masuk. Dana ditahan dulu sampai barangmu diterima.</span><span>Barang sudah diterima. Dana diteruskan ke penjual.</span></span><span class="k-ns"><i></i><i></i><i></i></span></span></div></div></div></div>
-        </div>
-      </div>
-      <div class="stg-dim"></div>
-    </article>
-    <div class="stg-gap" aria-hidden="true"></div>
-    <article class="stg stg-p" aria-labelledby="pT">
-      <div class="stg-in">
-        <div class="st-txt">
-          <div class="p-brand"><svg class="p-ic" viewBox="0 0 1024 1024" aria-hidden="true"><use href="#pIcon"/></svg><span>Patepang</span></div>
-          <h3 class="st-t" id="pT">Bertemu dulu, baru terhubung.</h3>
-          <p class="st-d">Aplikasi untuk tetap dekat dengan orang yang <span class="nw">benar-benar</span> pernah kamu temui. Dibuka untuk umum pada 8&nbsp;Januari 2027.</p>
-          <dl class="st-m"><div><dt>Tahun</dt><dd>2024</dd></div><div><dt>Peran</dt><dd>Co-founder</dd></div><div><dt>Jenis</dt><dd>Aplikasi</dd></div></dl>
-          <div class="st-row"><a class="st-cta arr" href="https://patepang.com" data-cursor="Buka patepang.com" target="_blank" rel="noopener">Buka patepang.com</a><button class="st-cd" id="ptCd" type="button" hidden aria-expanded="false"><i aria-hidden="true"></i><span></span></button><button class="st-bell" id="ptBell" type="button" aria-label="Ingatkan saya saat Patepang dibuka" data-cursor="Ingatkan saya"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.2 8.4a4.8 4.8 0 0 1 9.6 0c0 4.4 1.8 5.8 1.8 5.8H3.4s1.8-1.4 1.8-5.8"/><path d="M8.4 16.8a1.8 1.8 0 0 0 3.2 0"/></svg><span class="bl-t">Pengingat tersimpan</span></button></div>
-        </div>
-        <div class="st-vis p-vis" aria-hidden="true">
-          <img class="p-wm" src="media/patepang-aksara.webp" alt="" width="691" height="299" loading="lazy" decoding="async">
-          <img class="p-shot" id="pShot" src="media/patepang-layar.webp" alt="" width="1565" height="671" loading="lazy" decoding="async">
-        </div>
-      </div>
-      <div class="stg-dim"></div>
-    </article>
-    <div class="stg-gap" aria-hidden="true"></div>
-    <article class="stg stg-g" aria-labelledby="gT">
-      <div class="stg-in">
-        <div class="st-txt">
-          <h3 class="st-t" id="gT">Tiga game kecil, langsung di browser.</h3>
-          <p class="st-d">Ludo di atas kertas gambar, ular tangga di rimba 3D, dan congklak sembilan lubang. Dibuat untuk <span class="nw">bersenang-senang</span>, bisa dimainkan bareng teman.</p>
-          <dl class="st-m"><div><dt>Peran</dt><dd>Pembuat</dd></div><div><dt>Dibangun dengan</dt><dd>Three.js dan WebAudio</dd></div></dl>
-          <div class="st-row g-roll"><button class="g-dice" id="gDice" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.2"/><g class="gd-p" fill="currentColor" stroke="none"><circle cx="8.5" cy="8.5" r="1.4"/><circle cx="15.5" cy="15.5" r="1.4"/></g></svg>Lempar dadu</button><a class="g-go arr" id="gGo" href="https://ludo.dafenka.com" target="_blank" rel="noopener" hidden>Main ludo</a></div>
-        </div>
-        <div class="st-vis g-vis"><div class="g-zoom" id="gZoom" aria-hidden="true"><img src="media/ular-tangga.webp" srcset="media/ular-tangga.webp 1200w, media/ular-tangga-2000.webp 2000w" sizes="(max-width: 899px) 260vw, 120vw" alt="" width="1200" height="630" loading="lazy" decoding="async"></div>
-          <a class="g-win g1" href="https://ular-tangga.dafenka.com" data-cursor="Main sekarang" target="_blank" rel="noopener"><span class="g-bar" aria-hidden="true"><i></i><i></i><i></i><img class="g-fav" src="media/ic-ular.webp" alt="" width="16" height="16" decoding="async"><span>ular-tangga.dafenka.com</span></span><img src="media/ular-tangga.webp" alt="Papan Ular Tangga Rimba bergaya buku cerita" width="1200" height="630" loading="lazy" decoding="async"><b class="g-tag">ular tangga</b></a>
-          <a class="g-win g2" href="https://congklak.dafenka.com" data-cursor="Main sekarang" target="_blank" rel="noopener"><span class="g-bar" aria-hidden="true"><i></i><i></i><i></i><img class="g-fav" src="media/ic-congklak.webp" alt="" width="16" height="16" decoding="async"><span>congklak.dafenka.com</span></span><img src="media/congklak.webp" alt="Papan congklak kayu di beranda" width="1200" height="630" loading="lazy" decoding="async"><b class="g-tag">congklak</b></a>
-          <a class="g-win g3" href="https://ludo.dafenka.com" data-cursor="Main sekarang" target="_blank" rel="noopener"><span class="g-bar" aria-hidden="true"><i></i><i></i><i></i><img class="g-fav" src="media/ic-ludo.webp" alt="" width="16" height="16" decoding="async"><span>ludo.dafenka.com</span></span><img src="media/ludo-papan.webp" alt="Papan ludo kertas dengan bidak rubah, katak, gurita, dan anak ayam" width="1100" height="687" loading="lazy" decoding="async"><b class="g-tag">ludo kertas</b></a>
-        </div>
-      </div>
-      <div class="stg-dim"></div>
-    </article>
-    <div class="stg-gap" aria-hidden="true"></div>
-  </div>
-</section>
-
 <style>
 .love{position:relative;z-index:2;height:520vh;margin-top:-100vh;margin-top:-100svh;pointer-events:none}
 .love-st{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;color:#f4f4f2}
@@ -479,20 +364,6 @@ img{max-width:100%}
 #ttRec,#ttArm{will-change:transform}
 @media (max-width:699px),(max-width:1099px) and (max-aspect-ratio:5/6){.love{height:480vh}.make{font-size:12.6vw;line-height:1.04}.mk1{display:flex;flex-direction:column;align-items:center;gap:.14em}.make .chip{font-size:.74em}.more-row{right:9vw;flex-direction:column;align-items:flex-end;gap:0;font-size:12vw;line-height:1.02}.m1{margin-right:2.22em}.tt{width:2em}}
 </style>
-<section class="love" id="suka" aria-label="Yang saya buat terasa">
-  <div class="love-st" id="loveSt">
-    <div class="disc" id="disc" aria-hidden="true"></div>
-    <canvas id="arch" aria-hidden="true"></canvas>
-    <div class="club" aria-hidden="true"><i></i><i></i><i></i></div>
-    <div class="lglow" id="lglow" aria-hidden="true"></div>
-    <div class="make" id="make">
-      <p class="mk1"><span>Saya membuat</span> <span class="chip" id="chip"><span class="cic" id="cic"></span><span class="ct" id="ct">transaksi</span></span></p>
-      <p>terasa <span class="feel" id="feel">aman</span></p>
-    </div>
-    <div class="more" id="more"><div class="more-row" id="moreRow"><span class="m1">dan masih</span><span class="m2"><span id="moreTx">banyak</span><svg class="tt" id="tt" viewBox="0 0 240 180" aria-hidden="true"><defs><radialGradient id="ttRg" cx="50%" cy="50%" r="50%"><stop offset=".55" stop-color="#161616"/><stop offset="1" stop-color="#0b0b0b"/></radialGradient></defs><rect x="4" y="4" width="232" height="172" rx="16" fill="#1b1b1b" stroke="#2e2e2e" stroke-width="1.5"/><circle cx="100" cy="90" r="78" fill="#0a0a0a"/><g id="ttRec" style="transform-box:view-box;transform-origin:100px 90px"><circle cx="100" cy="90" r="73" fill="url(#ttRg)"/><g fill="none" stroke="#272727" stroke-width="1.2"><circle cx="100" cy="90" r="66"/><circle cx="100" cy="90" r="58"/><circle cx="100" cy="90" r="50"/><circle cx="100" cy="90" r="42"/><circle cx="100" cy="90" r="34"/></g><circle cx="100" cy="90" r="24" fill="#ff6a1a"/><text x="100" y="95" text-anchor="middle" font-family="Inter Tight,sans-serif" font-size="14" font-weight="600" fill="#111">DR</text><circle cx="100" cy="90" r="2.6" fill="#e9e9e9"/></g><path d="M44 58A64 64 0 0 1 76 30" stroke="#fff" stroke-opacity=".16" stroke-width="5" stroke-linecap="round" fill="none"/><g id="ttArm" style="transform-box:view-box;transform-origin:200px 40px"><circle cx="203" cy="22" r="8" fill="#2c2c2c"/><path d="M200 40L188 118L160 140" fill="none" stroke="#d4d4d4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="150" y="134" width="18" height="10" rx="2" transform="rotate(-38 159 139)" fill="#d4d4d4"/><circle cx="200" cy="40" r="11" fill="#2c2c2c" stroke="#3c3c3c" stroke-width="1.5"/><circle cx="200" cy="40" r="4" fill="#d4d4d4"/></g><rect x="18" y="152" width="20" height="9" rx="3" fill="#2c2c2c"/><rect x="42" y="152" width="20" height="9" rx="3" fill="#ff6a1a" fill-opacity=".85"/><rect x="214" y="96" width="8" height="62" rx="4" fill="#111"/><rect x="212" y="122" width="12" height="7" rx="2" fill="#bdbdbd"/></svg></span></div></div>
-  </div>
-</section>
-
 <style>
 .notes{position:relative;z-index:1;margin-top:-100vh;margin-top:-100svh;padding:clamp(80px,13vh,150px) 0 clamp(70px,10vh,120px);overflow:hidden}
 .ghost{margin:0;text-align:center;font-size:clamp(84px,17vw,320px);font-weight:500;letter-spacing:-.065em;line-height:.8;color:#dddcd8;user-select:none}
@@ -515,7 +386,7 @@ img{max-width:100%}
 .note.on{opacity:1;transform:rotate(var(--r))}
 .n-top{display:flex;align-items:center;justify-content:flex-end;font:500 19px/1 Caveat,Gaegu,cursive;color:#7a6d57}
 .note h3{margin:0;font-size:clamp(24px,2.3vw,35px);line-height:1.1;font-weight:500;letter-spacing:-.04em}
-.note h3::before{content:"\201C";display:block;font-size:1.7em;line-height:.5;height:.42em;color:var(--ink);letter-spacing:0}
+.note h3::before{content:"\201C";content:"\201C" / "";display:block;font-size:1.7em;line-height:.5;height:.42em;color:var(--ink);letter-spacing:0}
 .n-ft{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto}
 .n-tags{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 14px;font:500 18px/1.1 Caveat,Gaegu,cursive;color:#7a6d57}
 .n-tags li{display:inline-flex;align-items:center}
@@ -546,26 +417,6 @@ img{max-width:100%}
 .n-prog i{position:absolute;left:0;top:0;bottom:0;width:20%;background:var(--ink);border-radius:2px;will-change:transform}
 @media (max-width:699px){.n-body{grid-template-columns:1fr;padding:0;margin-top:14px}.n-l{padding:0 var(--pad)}.n-track{padding-left:var(--pad);scroll-padding-left:var(--pad)}.n-prog{margin-left:var(--pad)}.note{flex-basis:80vw;transform-origin:center}.ghost{font-size:24vw;color:#d8d8d4}}
 </style>
-<section class="notes" id="catatan" aria-labelledby="catH">
-  <h2 class="ghost" id="catH">Catatan</h2>
-  <div class="n-body">
-    <div class="n-l"><p><span class="nw">Kata-kata</span> yang tidak sempat<br>saya ucapkan di tempat lain.</p><div class="n-btns"><button class="nb" id="nPrev" type="button" aria-label="Catatan sebelumnya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button class="nb dk" id="nNext" type="button" aria-label="Catatan berikutnya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><button class="nb" id="nRnd" type="button" aria-label="Catatan acak"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><g fill="currentColor" stroke="none"><circle cx="9" cy="9" r="1.3"/><circle cx="15" cy="9" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="9" cy="15" r="1.3"/><circle cx="15" cy="15" r="1.3"/></g></svg></button></div></div>
-    <div>
-    <div class="n-track" id="nTrack" tabindex="0" aria-label="Catatan, geser ke samping" data-cursor="Geser">
-      <article class="note" style="--t1:#ff6b4a;--t2:#f6f04d"><div class="n-top"><time>Okt 2026</time></div><h3>Yang tenang bukan berarti tidak bergerak. Ia hanya tahu ke mana.</h3><div class="n-ft"><ul class="n-tags"><li>tenang</li><li>arah</li></ul><span class="n-act"><button class="copy" type="button">Salin</button><button class="share" type="button" aria-label="Simpan catatan sebagai gambar" data-cursor="Simpan gambar"></button></span></div></article>
-      <article class="note" style="--t1:#b07a45;--t2:#2a1a10"><div class="n-top"><time>Sep 2026</time></div><h3>Kopi pagi adalah <span class="nw">satu-satunya</span> rapat yang tidak pernah saya tunda.</h3><div class="n-ft"><ul class="n-tags"><li>kopi</li><li>pagi</li></ul><span class="n-act"><button class="copy" type="button">Salin</button><button class="share" type="button" aria-label="Simpan catatan sebagai gambar" data-cursor="Simpan gambar"></button></span></div></article>
-      <article class="note" style="--t1:#8ec5ff;--t2:#2f8a52"><div class="n-top"><time>Agu 2026</time></div><h3>Pergi jauh untuk pulang dengan mata yang baru.</h3><div class="n-ft"><ul class="n-tags"><li>jalan</li><li>pulang</li></ul><span class="n-act"><button class="copy" type="button">Salin</button><button class="share" type="button" aria-label="Simpan catatan sebagai gambar" data-cursor="Simpan gambar"></button></span></div></article>
-      <article class="note" style="--t1:#151515;--t2:#e7a6f7"><div class="n-top"><time>Jul 2026</time></div><h3>Diam itu bukan kosong. Diam itu penuh, cuma belum diucapkan.</h3><div class="n-ft"><ul class="n-tags"><li>diam</li></ul><span class="n-act"><button class="copy" type="button">Salin</button><button class="share" type="button" aria-label="Simpan catatan sebagai gambar" data-cursor="Simpan gambar"></button></span></div></article>
-      <article class="note" style="--t1:#26d07c;--t2:#0d1117"><div class="n-top"><time>Jun 2026</time></div><h3>Lebih baik satu hal selesai daripada lima hal setengah jalan.</h3><div class="n-ft"><ul class="n-tags"><li>fokus</li><li>selesai</li></ul><span class="n-act"><button class="copy" type="button">Salin</button><button class="share" type="button" aria-label="Simpan catatan sebagai gambar" data-cursor="Simpan gambar"></button></span></div></article>
-      <article class="note" style="--t1:#ffb547;--t2:#ff6a1a"><div class="n-top"><time>Mei 2026</time></div><h3>Matahari terbit tidak pernah tergesa. Tapi selalu tepat waktu.</h3><div class="n-ft"><ul class="n-tags"><li>sabar</li><li>matahari</li></ul><span class="n-act"><button class="copy" type="button">Salin</button><button class="share" type="button" aria-label="Simpan catatan sebagai gambar" data-cursor="Simpan gambar"></button></span></div></article>
-      <article class="note" style="--t1:#6f52ff;--t2:#a593ff"><div class="n-top"><time>Apr 2026</time></div><h3>Yang paling layak dijaga bukan citra, tapi hati yang tetap jujur.</h3><div class="n-ft"><ul class="n-tags"><li>jujur</li></ul><span class="n-act"><button class="copy" type="button">Salin</button><button class="share" type="button" aria-label="Simpan catatan sebagai gambar" data-cursor="Simpan gambar"></button></span></div></article>
-      <article class="note" style="--t1:#ff8fb1;--t2:#f6f04d"><div class="n-top"><time>Mar 2026</time></div><h3>Saya tidak takut gagal. Saya takut tidak mencoba dengan <span class="nw">sungguh-sungguh</span>.</h3><div class="n-ft"><ul class="n-tags"><li>mencoba</li><li>gagal</li></ul><span class="n-act"><button class="copy" type="button">Salin</button><button class="share" type="button" aria-label="Simpan catatan sebagai gambar" data-cursor="Simpan gambar"></button></span></div></article>
-    </div>
-    <div class="n-prog" aria-hidden="true"><i id="nBar"></i></div>
-    </div>
-  </div>
-</section>
-
 <style>
 .moments{position:relative;z-index:1;padding:clamp(40px,7vh,100px) var(--pad) clamp(70px,12vh,150px)}
 .m-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(12px,1.6vw,26px);row-gap:clamp(50px,9vh,110px);align-items:start;margin-top:clamp(36px,6vh,70px)}
@@ -587,21 +438,6 @@ img{max-width:100%}
 @media (max-width:699px),(max-width:1199px) and (max-aspect-ratio:5/6){.m-grid{grid-template-columns:1fr 1fr;column-gap:clamp(12px,2.4vw,26px);row-gap:clamp(30px,5vw,56px)}.ph{grid-column:auto!important;margin-top:0!important}.ph:nth-of-type(even){margin-top:16vw!important}.m-more{grid-column:auto!important;order:9;align-self:center;font-size:clamp(22px,6.2vw,28px)}.m-more span{margin-top:8px;font-size:13px}.moments{padding-bottom:56px}.ph figcaption{flex-direction:column;gap:2px;font-size:13px}}
 @media (max-width:699px){.m-grid{row-gap:36px}.ph.w{grid-column:1/-1!important}.ph:nth-of-type(even){margin-top:0!important}.ph.lo{margin-top:18vw!important}.ph.w figcaption{flex-direction:row;font-size:14px}.m-more{grid-column:1/-1!important;padding-top:6px}}
 </style>
-<section class="moments" id="momen" aria-labelledby="momenH">
-  <div class="sec-hd"><h2 id="momenH">Potongan hari<br>yang saya simpan</h2><span class="yr">(2024–2026)</span><a class="all" href="https://instagram.com/dafenka" target="_blank" rel="noopener">Lihat Instagram</a></div>
-  <div class="sec-in"><p>Warnanya muncul saat kamu memperhatikan.</p></div>
-  <div class="m-grid">
-    <figure class="ph w" data-sp=".05" style="--c:1/span 4"><button class="ph-i" type="button" style="--lq:url(data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAACQBQCdASoYACAAPu1krE+ppSQiMBgIATAdiWkAE84/VQHWR/ecbMFVA6h607cHx1kjQuwNgADKvNKmNAyInRs2vDM3LB8mPw0FGOk/7TmpD797DV+Gs6dZa+31+N7DHmi46eU1LDvBoiu5fycfu75nTw833QDZlJ01FJXQGi8nUrkfx2/ZaRLou7TRgSOM25eBj2FD4IjG2VwTaPbunHQAnGhNh7APo9dwQCqVCDI34qpBiVOYLg1iOjMP7nhUFHhYAAAA)" data-full="media/bromo-fajar.webp" data-lc="data:image/webp;base64,UklGRu4AAABXRUJQVlA4IOIAAADQBQCdASoUABsAPt1irE8opaSiKAqpEBuJZADA3d2vgnNGPZDQWQV6oG6BBsyAkwzqzOLBcnOAAMsqd0TMrGt8hBdLhIoGtuNjIuhjhk9hjxP4fo6Vycd5EyR9lP9TUbBCd7wVU6kLhvedziyRH1DatEhbeWv/Lk05LAu/JQjx+hTUiLowMvtS6l+ZNfoD8U1BkuQgB5Y3of2fAW0Xo+z6xrjRaK5sQk2ED2V4/boA5loAZuX3CCXSBiODLEvIsm4cPIl/HDOGQchzGkMKoxiGCw+PNZ19m7Qcx1H63NwbmwAA" data-cursor="Lihat" aria-label="Perbesar foto. Seseorang berjaket berdiri di bukit saat matahari terbit, orang-orang menunggu di belakangnya."><img class="g" src="media/bromo-fajar-640.webp" srcset="media/bromo-fajar-640.webp 640w, media/bromo-fajar.webp 1050w" sizes="(max-width:699px) 92vw, (max-width:1199px) and (max-aspect-ratio:5/6) 46vw, 31vw" alt="" width="640" height="853" loading="lazy" decoding="async"><img class="c" src="media/bromo-fajar-640.webp" srcset="media/bromo-fajar-640.webp 640w, media/bromo-fajar.webp 1050w" sizes="(max-width:699px) 92vw, (max-width:1199px) and (max-aspect-ratio:5/6) 46vw, 31vw" alt="Seseorang berjaket berdiri di bukit saat matahari terbit, orang-orang menunggu di belakangnya." width="640" height="853" loading="lazy" decoding="async"></button><figcaption><span>Menunggu matahari dari ketinggian.</span><time>2025</time></figcaption></figure>
-    <figure class="ph" data-sp=".13" style="--c:6/span 3;--mt:20vh"><button class="ph-i" type="button" style="--lq:url(data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAABwBQCdASoYABgAPu1or1CppaQiqAqpMB2JaQAALEikeitZoLJsCzBPTjl2g5yQWnvM+ygAAP7Q/lX93V6HCwc+XKp4Qp0LuQCxJa/L4Wwb9VcsTDbcsom0Isq/TWPlCYvhOXWl44VL3mh9JKPIvkmex/kKavWYFuxf3j1GDI8AAA==)" data-full="media/headphones.webp" data-lc="data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAAAQBQCdASoUABQAPt1YqE6opKOiMBgIARAbiWIAqSdkAebcxQ7TSCSccBWG+v6dSbrAAP6sbI6evifNlv5B65AgG/nm8D0H+QYp4M8xPKhglDxdmXrmK3yjgsvbEYkLWvle17FxquhisQh9/KR43dfSvnZe+qsmy1P1JWDzD5QsHa0o0+e3Vw5mYAA=" data-cursor="Lihat" aria-label="Perbesar foto. Potret dekat wajah dengan headphone putih, dinding kuning di belakangnya."><img class="g" src="media/headphones.webp" alt="" width="598" height="600" loading="lazy" decoding="async"><img class="c" src="media/headphones.webp" alt="Potret dekat wajah dengan headphone putih, dinding kuning di belakangnya." width="598" height="600" loading="lazy" decoding="async"></button><figcaption><span>Satu lagu sebelum hari dimulai.</span><time>2026</time></figcaption></figure>
-    <figure class="ph lo" data-sp=".08" style="--c:10/span 3;--mt:5vh"><button class="ph-i" type="button" style="--lq:url(data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAACwBQCdASoYABgAPulcqE2pJKQiN/VYASAdCWkAAC3A7tBsW5Wftm9Cl7ds4DEwZP43tr0IksgA/vQiSQ7zxd+NAwnddmbHtQi+MZ2zFG640BXJ19GrSHqZNxlykyrsktgoB59bJDQf6FQE0lMjzbl2VBsFkEXVgdrrZMcsmnR4tDlXAtc2YFMOU/x2y/cRsHHSQKrwVZ8MtYBnDOKAAA==)" data-full="media/buram.webp" data-lc="data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAABQBQCdASoUABQAPt1mq1EopSOiqAgBEBuJQBdkG1e7AK4X0t6AWGK268JONLjyAzmKQGAA/vKkM1sL7MYoV6pP37X/5fqD2EGnbFbyT86HYfJ7wIxUO7MqyrEr4dPrUB8SQ5zyBr4XlnnsT/uqzeVRyUd8mI7jDbRfnSPpbx1cgwcmFzIvpu0XmQzSHDp7/r66VjNyt1WPK9bYTnR1mpxS04vza8pW/G70TkwIJ/L52ysO6E8cUCIeaBwm4AAA" data-cursor="Lihat" aria-label="Perbesar foto. Foto buram cahaya kota di malam hari, bergerak."><img class="g" src="media/buram-640.webp" srcset="media/buram-640.webp 640w, media/buram.webp 1080w" sizes="(max-width:699px) 45vw, (max-width:1199px) and (max-aspect-ratio:5/6) 46vw, 23vw" alt="" width="640" height="640" loading="lazy" decoding="async"><img class="c" src="media/buram-640.webp" srcset="media/buram-640.webp 640w, media/buram.webp 1080w" sizes="(max-width:699px) 45vw, (max-width:1199px) and (max-aspect-ratio:5/6) 46vw, 23vw" alt="Foto buram cahaya kota di malam hari, bergerak." width="640" height="640" loading="lazy" decoding="async"></button><figcaption><span>Kadang yang buram justru paling jujur.</span><time>2024</time></figcaption></figure>
-    <figure class="ph w" data-sp=".14" style="--c:2/span 3;--mt:4vh"><button class="ph-i" type="button" style="--lq:url(data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAACwBACdASoYABgAPu1krVAppSQisBgIATAdiWkAAC51hvmVVs2fxxc/zDjh+SAAAP7tW9fA2l5nBF9NDytUc1HXT2xBrhVhCRWsv91LgKvjmzfARW3LFMQfKztc67KrBTbgyqck5QDLCF8eGwAAAA==)" data-full="media/pantai.webp" data-lc="data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAABwBACdASoUABQAPt1orVEopaQiqAgBEBuJYwAALmOxPGTAHEPECMuPUG480AD+5yiDgqgIVcqa+mavncK8ASWT3q9qwfbbQT9Znpd+0DXzqFMCXX/3vSy5BGPzNuQ/2J7OI83J5ap6b9JtBtBQq6aIpioAebrvNgw8x6IAAAA=" data-cursor="Lihat" aria-label="Perbesar foto. Seseorang berdiri di atas batu karang di tepi pantai saat matahari rendah, menunjuk ke kejauhan."><img class="g" src="media/pantai-640.webp" srcset="media/pantai-640.webp 640w, media/pantai.webp 1400w" sizes="(max-width:699px) 92vw, (max-width:1199px) and (max-aspect-ratio:5/6) 46vw, 23vw" alt="" width="640" height="640" loading="lazy" decoding="async"><img class="c" src="media/pantai-640.webp" srcset="media/pantai-640.webp 640w, media/pantai.webp 1400w" sizes="(max-width:699px) 92vw, (max-width:1199px) and (max-aspect-ratio:5/6) 46vw, 23vw" alt="Seseorang berdiri di atas batu karang di tepi pantai saat matahari rendah, menunjuk ke kejauhan." width="640" height="640" loading="lazy" decoding="async"></button><figcaption><span>Menunjuk ke arah yang belum punya nama.</span><time>2025</time></figcaption></figure>
-    <figure class="ph" data-sp=".06" style="--c:6/span 4;--mt:-6vh"><button class="ph-i" type="button" style="--lq:url(data:image/webp;base64,UklGRt4AAABXRUJQVlA4INIAAADwBQCdASoYACAAPu1qqlEppaOiqAqpMB2JaQAFFrxvrluk2IazjcXeY4VpXdbgTng9d5hz4XXO4AD+9omWSgOzsrvd0+wmskyPPYxxJb+XPKGWQ/997Me8r6cLM6vGD9SSl+xvdTK0bNQa+00UWspzKuA9LTxKbRXo19O8uk4Qx5IVtoDYzJys4m6fIfEICnIVpkeQuNS66gww5kEREg/r2XMR0M5jY4BWZe4+iK1HyWFIuUN2/27Tji5USvZ2musjawAFbFSx5yIK0u8k63kaAAA=)" data-full="media/motor-malam.webp" data-lc="data:image/webp;base64,UklGRuYAAABXRUJQVlA4INoAAADQBQCdASoUABsAPt1cpUyopSOiMAgBEBuJYwDE+NBgtReVo2ZeecZXDe0it/zeYwixS5zzUA64AP7o0EdOwHDrUIQm3Vl/Usvq4yPeOSfzT0r7Dran8Lp3eDnEqmPmIlT/09LCmP4gPkzaHRmEqGf+LtwW2/slTcwpfju+71plo51EyKC9zRjzJMPmftql5VyWLuaAebIKO3axvpHHbGFZYg1JrLkeON9PZ/Wpwolm7Vjhm7dLopufj3Vl1UMF8/GaGOZJPS+Y0r3THtwW8mCGl8M5ZoB4M9AAAA==" data-cursor="Lihat" aria-label="Perbesar foto. Seseorang di atas sepeda motor pada malam hari, gedung bercahaya di belakangnya."><img class="g" src="media/motor-malam-640.webp" srcset="media/motor-malam-640.webp 640w, media/motor-malam.webp 1050w" sizes="(max-width:699px) 45vw, (max-width:1199px) and (max-aspect-ratio:5/6) 46vw, 31vw" alt="" width="640" height="853" loading="lazy" decoding="async"><img class="c" src="media/motor-malam-640.webp" srcset="media/motor-malam-640.webp 640w, media/motor-malam.webp 1050w" sizes="(max-width:699px) 45vw, (max-width:1199px) and (max-aspect-ratio:5/6) 46vw, 31vw" alt="Seseorang di atas sepeda motor pada malam hari, gedung bercahaya di belakangnya." width="640" height="853" loading="lazy" decoding="async"></button><figcaption><span>Kota yang belum tidur.</span><time>2024</time></figcaption></figure>
-    <figure class="ph lo" data-sp=".11" style="--c:11/span 2;--mt:16vh"><button class="ph-i" type="button" style="--lq:url(data:image/webp;base64,UklGRhABAABXRUJQVlA4IAQBAADwBgCdASoYACMAPu1krVAppSQiqrgMATAdiWkACBvOoty+B+9IiqZQojfaQ1Ibdx0UPibTgEwHIa31f5mvVuAAAP6D/kEJEMEN1hApfN+dansftpRNzpJtVY/LhJ07uC/ePKLZxBj6307tIqxAmlucNhFfovY25kkoz2xcqeHhGbPektPcpylggP91jZmcq6hV0b+VBJA+OglWHyXMErJ0Zqkrt58QhLMV/JDYYICOJUSWj+ShiLffMJB6hODAUtnIl57/+cdNIc6qlH6XLiUhAQJQ4QAJ9AdStBxV7ZgQ0mwNOEZv2n9Ahtu8F0eIITR9zE43QY4yqgloOO+JO7K5G7wAAA==)" data-full="media/kopi-lagu-640.webp" data-lc="data:image/webp;base64,UklGRiABAABXRUJQVlA4IBQBAADQBQCdASoUAB4APt1kqU+opSOiKAqpEBuJaACdGaAFQz7t2bpghJ+VxTl1KK77H8GfqqSqTh0AAP7c/YAsWNHItgkP/hE27SCmeHd266SFMtmYlxlm07Ynvwx0UK+kUP4mQRS4DjfCPqOtEe0qfazhSuGjmlMAfJDreuCx83jj8/DFY9CL02v57vAwoNdfoUfuV1D/jSD1ofqJOpvN0ZczPDSw2TyjRrkagqWGMLyTg7SPqwHrPimdc4PGP3eiKpnOiH/FzC3eEzIs87+qizcO5nrPnUJZo+pPkLygGl2u8eYAM4k03fty4wu519wtUs5xP+PIiYqMoDcdLq+RBM8qyOXG9rcFlePSocv98ltaSD9NIAA=" data-cursor="Lihat" aria-label="Perbesar foto. Seseorang di kedai kopi dengan dinding bermotif anyaman."><img class="g" src="media/kopi-lagu-640.webp" alt="" width="640" height="944" loading="lazy" decoding="async"><img class="c" src="media/kopi-lagu-640.webp" alt="Seseorang di kedai kopi dengan dinding bermotif anyaman." width="640" height="944" loading="lazy" decoding="async"></button><figcaption><span>Kopi, lagu, dan sore yang pelan.</span><time>2025</time></figcaption></figure>
-    <a class="m-more" href="https://instagram.com/dafenka" style="--c:2/span 5" target="_blank" rel="noopener">Momen lainnya<br>ada di Instagram<span>instagram.com/dafenka</span></a>
-    <figure class="ph w" data-sp=".09" style="--c:8/span 4;--mt:0"><button class="ph-i" type="button" style="--lq:url(data:image/webp;base64,UklGRgQBAABXRUJQVlA4IPgAAAAQBgCdASoYACAAPu1kqk2ppaQiMAgBMB2JaQAFEoLdy9wbyh29zgaSbYqZPB3UG7CODegOkg7AEAAAyy78pdvxem/8oxXg99+8iFMmwgIjvi57rRZA2D8VlC4LxDuBn06/DNm8se8xg8WDFbux35DrSwS6rGEhaet8PPbN7XT4ELo5yOPVVrKrbX8TRJ4srFgzmaToi11ZOBNacSOpYg+HDDRQaPrVD+I8yX2P7knUhrBnBtE3JmQYLl3Olxqqw40Saaz3906zuqsxZZkG64rOhPITVPbv3h3B+dihyOSpCn6zBSJ2DcQeqydRK6Ssmaa+dxmLoAAAAA==)" data-full="media/kalimba.webp" data-lc="data:image/webp;base64,UklGRjIBAABXRUJQVlA4ICYBAABQBgCdASoUABsAPt1epkyopSOiMAgBEBuJbACdMtNBLb45dgCFKvTTxgNPbZtvqHx2GBT+AGEor/QgAAD4XprhXn54+bufJuUYyt5RhG9tbb5l3JVvi3ADgmqKRHfwHo7JgevG2d68txHZbxWx9C+dvEyMHEEpjrjYSf+yuThmyOuQwF6aZ0iIf9+oTNTF/fCER6CrNw6Zby8Chn8pR8l+a376MHs/tmdAc9/IWXRK3S1Egf05Tk7gy5qvMlK5JkG3K86bpQI3qAk++9I3isOWNc2CZ4qfz5dejAoGxxvNoPIdK62TrLs8WTxJewBAnGuP06VXy5CfB2bzilPD7uO4CiQnrvJfWdlClDyxF/EhAU/5i74UPmU3aTe5VrvRwumfF7lNAAA=" data-cursor="Lihat" aria-label="Perbesar foto. Seseorang duduk di kedai kopi kayu di antara pepohonan."><img class="g" src="media/kalimba-640.webp" srcset="media/kalimba-640.webp 640w, media/kalimba.webp 1050w" sizes="(max-width:699px) 92vw, (max-width:1199px) and (max-aspect-ratio:5/6) 46vw, 31vw" alt="" width="640" height="853" loading="lazy" decoding="async"><img class="c" src="media/kalimba-640.webp" srcset="media/kalimba-640.webp 640w, media/kalimba.webp 1050w" sizes="(max-width:699px) 92vw, (max-width:1199px) and (max-aspect-ratio:5/6) 46vw, 31vw" alt="Seseorang duduk di kedai kopi kayu di antara pepohonan." width="640" height="853" loading="lazy" decoding="async"></button><figcaption><span>Kopi di ketinggian, kalimba di tangan.</span><time>2025</time></figcaption></figure>
-  </div>
-</section>
-
 <style>
 .road{position:relative;z-index:1;padding:clamp(70px,12vh,150px) var(--pad) clamp(80px,14vh,170px)}
 .road-h{max-width:1180px;margin:0 auto clamp(26px,5vh,48px);font-size:clamp(18px,1.55vw,24px);font-weight:500;line-height:1.2;letter-spacing:-.02em}
@@ -642,25 +478,6 @@ img{max-width:100%}
 .flt{position:fixed;left:0;top:0;width:46px;height:46px;z-index:40;pointer-events:none;opacity:0;transition:opacity .35s;border-radius:11px;will-change:transform}
 .flt.on{opacity:1}
 </style>
-<section class="road" id="jalan" aria-labelledby="jalanH">
-  
-  <h2 class="road-h" id="jalanH">Pelajaran sepanjang jalan.<br><span>Tidak semua dicatat. Yang ini saya simpan.</span></h2>
-  <div class="road-list" id="road">
-    <button class="ri" type="button" data-t="Pertanyaan pertama yang mengubah banyak hal: bagaimana ini bekerja? Rasa ingin tahu ternyata awal dari segalanya.">Rasa ingin tahu<sup>2016</sup></button>
-    <button class="ri" type="button" data-t="Sesuatu yang saya buat akhirnya berhasil, setelah gagal berkali-kali. Dari situ saya belajar: sabar selalu dibayar.">Sabar selalu dibayar<sup>2019</sup></button>
-    <button class="ri" type="button" data-t="Mulai bekerja, dan belajar bahwa dipercaya lebih berharga daripada terlihat pintar.">Dipercaya<sup>2021</sup></button>
-    <button class="ri" type="button" data-t="Kahade lahir dari rasa penasaran yang tidak selesai. Beberapa hal memang harus dimulai sebelum terasa siap.">Mulai sebelum siap<sup>2023</sup></button>
-    <button class="ri" type="button" data-t="Patepang, bersama rekan pendiri. Tidak ada yang besar yang dibangun sendirian.">Tidak sendirian<sup>2024</sup></button>
-    <button class="ri" type="button" data-t="Halaman ini: tempat menyimpan hal-hal yang ingin saya ingat.">Ruang ini<sup>2026</sup></button>
-  </div>
-  <div class="road-ft">
-    <div class="road-l"><p class="road-cap" id="roadCap" aria-live="polite"></p><button class="tour" id="rTour" type="button" aria-pressed="false"><svg class="pl" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 2.6v10.8L13.2 8z" fill="currentColor"/></svg><svg class="ps" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5h2.6v11H4zM9.4 2.5H12v11H9.4z" fill="currentColor"/></svg><span>Putar perjalanan</span></button></div>
-    <canvas class="road-map" id="roadMap" aria-hidden="true"></canvas>
-    <p class="map-hint" aria-hidden="true">Geser peta untuk pindah tahun</p>
-  </div>
-</section>
-<canvas class="flt" aria-hidden="true"></canvas><canvas class="flt" aria-hidden="true"></canvas><canvas class="flt" aria-hidden="true"></canvas>
-
 <style>
 .quote{position:relative;z-index:2;height:300vh}
 .q-st{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:grid;place-items:center}
@@ -678,14 +495,6 @@ img{max-width:100%}
 .q2 span:nth-child(2){text-align:left;padding-left:4%}
 .q2 span:nth-child(3){text-align:right}
 </style>
-<section class="quote" id="akar" aria-label="Pegangan">
-  <div class="q-st">
-    <canvas class="q-cv" id="qPlant" aria-hidden="true"></canvas><p class="q-tip" id="qTip" aria-hidden="true"><b></b><span></span><i></i></p>
-    <p class="q1"><span>Yang bertahan</span><span>jarang dibuat</span><span>terburu-buru.</span></p>
-    <div class="curtain" id="curtain"><canvas class="q-cv" id="qRoots" aria-hidden="true"></canvas><p class="q2"><span>Belajar</span><span>tumbuh</span><span>ke dalam.</span></p></div>
-  </div>
-</section>
-
 <style>
 .bisik{position:relative;z-index:2;background:var(--dark);color:#f2f2f0;padding:clamp(100px,15vh,160px) var(--pad) clamp(90px,13vh,150px);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);column-gap:clamp(36px,6vw,120px);row-gap:44px;align-items:center;overflow:hidden}
 .bisik::before,.ft::before{content:"";position:absolute;inset:0;background:var(--grain,none);opacity:.06;pointer-events:none;z-index:0}
@@ -719,7 +528,7 @@ img{max-width:100%}
 .paper input{height:var(--lh)}
 .p-sal{cursor:text}
 .paper ::placeholder{color:#b6a98f;opacity:1}
-.paper :focus-visible{outline:2px dashed var(--ink-c);outline-offset:3px;border-radius:4px}
+.paper :focus-visible,.bisik .paper :focus-visible{outline:2px dashed var(--ink-c);outline-offset:3px;border-radius:4px}
 .paper .ta{display:block;height:calc(var(--lh) * 7);overflow:hidden;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--ink-c)}
 .paper .in{display:block;height:var(--lh);color:var(--ink-c)}
 .paper .sv{color:var(--ink-c);padding:0 24px 0 4px}
@@ -825,7 +634,7 @@ img{max-width:100%}
 /* button labels roll to a fresh copy on hover */
 .rl{display:inline-block;overflow:hidden;vertical-align:top;padding:.12em 0;margin:-.12em 0}
 .rt{position:relative;display:inline-block;transition:transform .55s cubic-bezier(.7,0,.2,1)}
-.rt::after{content:attr(data-t);position:absolute;left:0;top:calc(100% + .24em);white-space:nowrap}
+.rt::after{content:attr(data-t);content:attr(data-t) / "";position:absolute;left:0;top:calc(100% + .24em);white-space:nowrap}
 @media (hover:hover) and (pointer:fine){a:hover>.rl>.rt,button:hover>.rl>.rt,a:hover>.l>.rl>.rt,button:hover b>.rl>.rt,.hero-go:hover b .rt{transform:translateY(calc(-100% - .24em))}}
 /* a small press on touch screens */
 @media (hover:none){.cta:active,.st-cta:active,.b-send:active,.bp:active,.copy:active,.share:active,.pill:active,.lewati:active,#nPrev:active,#nNext:active,.hero-go:active,#copyMail:active,.stk a:active,.ri:active{scale:.96}}
@@ -939,126 +748,6 @@ img{max-width:100%}
 .dot{position:fixed;left:0;top:0;width:7px;height:7px;border-radius:50%;z-index:59;pointer-events:none;opacity:0;transition:opacity .3s;will-change:transform}
 .dot.on{opacity:1}
 </style>
-<section class="bisik" id="bisik" aria-labelledby="bisikH">
-  <div class="b-lampw" aria-hidden="true"><i class="b-lamp"></i></div>
-  <div class="b-light" aria-hidden="true"></div>
-  <button class="b-cord" id="bCord" type="button" aria-pressed="false" data-cursor="Tarik"><span class="sr">Lampu baca</span><span class="bc-l" aria-hidden="true"></span><span class="bc-k" aria-hidden="true"></span></button>
-  <span class="b-hi" id="bHi" aria-hidden="true"><span class="hi-t">Halo!</span><span class="hi-d"><i></i><i></i><i></i></span></span>
-  <div class="b-intro">
-    <img class="b-face" src="media/potret.webp" alt="Potret Dafenka Rythan" width="66" height="66" loading="lazy" decoding="async">
-    <h2 id="bisikH">Bisik<br>ke saya</h2>
-    <p class="b-desc">Tulis surat, lipat, lalu biarkan merpati yang mengantarnya. Pertanyaan, cerita, atau sekadar sapaan. Boleh tanpa nama.</p>
-    <div class="b-prompts" role="group" aria-labelledby="bpL">
-      <div class="bp-h"><span class="bp-l" id="bpL">Butuh pancingan?</span><button type="button" class="bp-sh" id="bpSh"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.8 4.6h2.4c1.5 0 2.4.7 3.1 1.9l1.5 3c.7 1.2 1.6 1.9 3.1 1.9h2.3M1.8 11.4h2.4c1.1 0 1.9-.4 2.5-1.1M9.3 5.7c.6-.7 1.4-1.1 2.5-1.1h2.4M12.3 2.6l2 2-2 2M12.3 9.4l2 2-2 2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Lainnya</button></div>
-      <button type="button" class="bp" data-k="pertanyaan" data-t="Apa yang sedang kamu bangun sekarang?">Lagi bangun apa?</button>
-      <button type="button" class="bp" data-k="pertanyaan" data-t="Lagu apa yang paling sering kamu putar minggu ini?">Lagu minggu ini</button>
-      <button type="button" class="bp" data-k="cerita" data-t="Aku mau cerita sedikit. ">Mau cerita</button>
-      <button type="button" class="bp" data-k="masukan" data-t="Masukan untuk situs ini: ">Masukan situs</button>
-    </div>
-    <div class="b-direct"><small>Atau langsung lewat email:</small><a href="mailto:hi@dafenka.com"><span class="ib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7.5l8 5.5 8-5.5"/></svg></span>hi@dafenka.com</a></div>
-  </div>
-  <div class="desk" id="desk">
-    <form class="paper" id="bForm" novalidate aria-label="Surat untuk Dafenka">
-      <svg class="stamp" viewBox="0 0 84 100" aria-hidden="true"><defs><mask id="perf"><rect width="84" height="100" fill="#fff"/><g fill="#000"><circle cx="2" cy="0" r="3.2"/><circle cx="2" cy="100" r="3.2"/><circle cx="10" cy="0" r="3.2"/><circle cx="10" cy="100" r="3.2"/><circle cx="18" cy="0" r="3.2"/><circle cx="18" cy="100" r="3.2"/><circle cx="26" cy="0" r="3.2"/><circle cx="26" cy="100" r="3.2"/><circle cx="34" cy="0" r="3.2"/><circle cx="34" cy="100" r="3.2"/><circle cx="42" cy="0" r="3.2"/><circle cx="42" cy="100" r="3.2"/><circle cx="50" cy="0" r="3.2"/><circle cx="50" cy="100" r="3.2"/><circle cx="58" cy="0" r="3.2"/><circle cx="58" cy="100" r="3.2"/><circle cx="66" cy="0" r="3.2"/><circle cx="66" cy="100" r="3.2"/><circle cx="74" cy="0" r="3.2"/><circle cx="74" cy="100" r="3.2"/><circle cx="82" cy="0" r="3.2"/><circle cx="82" cy="100" r="3.2"/><circle cx="0" cy="2" r="3.2"/><circle cx="84" cy="2" r="3.2"/><circle cx="0" cy="10" r="3.2"/><circle cx="84" cy="10" r="3.2"/><circle cx="0" cy="18" r="3.2"/><circle cx="84" cy="18" r="3.2"/><circle cx="0" cy="26" r="3.2"/><circle cx="84" cy="26" r="3.2"/><circle cx="0" cy="34" r="3.2"/><circle cx="84" cy="34" r="3.2"/><circle cx="0" cy="42" r="3.2"/><circle cx="84" cy="42" r="3.2"/><circle cx="0" cy="50" r="3.2"/><circle cx="84" cy="50" r="3.2"/><circle cx="0" cy="58" r="3.2"/><circle cx="84" cy="58" r="3.2"/><circle cx="0" cy="66" r="3.2"/><circle cx="84" cy="66" r="3.2"/><circle cx="0" cy="74" r="3.2"/><circle cx="84" cy="74" r="3.2"/><circle cx="0" cy="82" r="3.2"/><circle cx="84" cy="82" r="3.2"/><circle cx="0" cy="90" r="3.2"/><circle cx="84" cy="90" r="3.2"/><circle cx="0" cy="98" r="3.2"/><circle cx="84" cy="98" r="3.2"/></g></mask></defs><rect width="84" height="100" fill="#fffaf0" mask="url(#perf)"/><rect x="8" y="8" width="68" height="84" fill="#161616"/><svg x="16" y="31.5" width="52" height="37" viewBox="1030 1170 928 661"><use href="#drPath" color="#f2f2f0"/></svg></svg>
-      <svg class="pmark" viewBox="0 0 124 70" aria-hidden="true"><g fill="none" stroke="#33509a" stroke-width="1.7" opacity=".5"><circle cx="35" cy="35" r="28"/><circle cx="35" cy="35" r="22"/><path d="M68 22c9-7 15 7 24 0s15 7 24 0M68 35c9-7 15 7 24 0s15 7 24 0M68 48c9-7 15 7 24 0s15 7 24 0"/></g><text x="35" y="38.5" text-anchor="middle" font-size="9.5" fill="#33509a" opacity=".6" font-family="Inter Tight,system-ui,sans-serif" id="pmDate">2026</text></svg>
-      <div class="pps" role="group" aria-label="Jenis kertas"><button class="pp" type="button" data-p="garis" aria-label="Kertas bergaris" aria-pressed="true"></button><button class="pp" type="button" data-p="polos" aria-label="Kertas polos" aria-pressed="false"></button><button class="pp" type="button" data-p="kotak" aria-label="Kertas kotak-kotak" aria-pressed="false"></button></div>
-      <p class="p-date" id="pDate">2026</p>
-      <p class="p-sub"><label for="bKind">Perihal:</label> <span class="sel"><select id="bKind" name="perihal"><option value="pertanyaan">pertanyaan</option><option value="cerita">cerita</option><option value="sapaan">sapaan</option><option value="masukan">masukan</option></select></span></p>
-      <p class="p-to">Untuk Dafenka,</p>
-      <label class="sr" for="bMsg">Isi surat</label>
-      <textarea id="bMsg" name="surat" rows="7" maxlength="280" placeholder="Tulis suratmu di sini…"></textarea>
-      <p class="p-sal"><span>Salam,</span><span class="inks" role="group" aria-label="Warna tinta"><span class="ink-l" aria-hidden="true">tinta</span><button class="ink" type="button" style="--c:#1f45a8" data-c="#1f45a8" aria-label="Tinta biru" aria-pressed="true"></button><button class="ink" type="button" style="--c:#24211e" data-c="#24211e" aria-label="Tinta hitam" aria-pressed="false"></button><button class="ink" type="button" style="--c:#b3261e" data-c="#b3261e" aria-label="Tinta merah" aria-pressed="false"></button></span></p>
-      <label class="sr" for="bName">Nama pengirim</label>
-      <input id="bName" name="nama" maxlength="40" autocomplete="off" placeholder="namamu, boleh dikosongkan">
-      <svg class="sig" aria-hidden="true"><path pathLength="1"/></svg>
-      <input class="hp" id="bTrap" name="b_trap" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <span class="cnt" id="bCnt" aria-hidden="true">0/280</span>
-    </form>
-    <div class="d-act" id="dAct">
-      <p class="b-err" id="bErr" aria-live="polite"></p>
-      <button class="b-send arr" id="bSend" type="submit" form="bForm">Lipat dan kirim</button>
-      <button class="b-tool" id="bCopy" type="button" aria-label="Simpan salinan surat sebagai gambar" data-cursor="Simpan salinan" hidden><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3.2v9M6.2 8.6 10 12.4l3.8-3.8"/><path d="M3.6 13.2v2.2c0 .8.6 1.4 1.4 1.4h10c.8 0 1.4-.6 1.4-1.4v-2.2"/></svg></button>
-      <button class="b-tool" id="bToss" type="button" aria-label="Buang kertas ini" data-cursor="Buang kertas" hidden><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.8 5.6h12.4M8 5.4V3.8c0-.5.4-.8.8-.8h2.4c.5 0 .8.3.8.8v1.6M5.4 5.8l.8 10.4c.1.8.7 1.4 1.5 1.4h4.6c.8 0 1.4-.6 1.5-1.4l.8-10.4"/><path d="M8.4 9v5.4M11.6 9v5.4"/></svg></button>
-      <p class="b-note" id="bNote">Di pratinjau Claude ini, surat belum <span class="nw">benar-benar</span> terkirim.</p>
-    </div>
-    <div class="mail" id="mail" aria-hidden="true">
-      <svg class="env-back" viewBox="0 0 300 190"><rect width="300" height="190" rx="8" fill="#e6dbc6"/><rect x="10" y="10" width="280" height="170" rx="4" fill="#ded2ba"/></svg>
-      <div class="env-flap" id="envFlap"><svg viewBox="0 0 300 122"><path d="M3 2L150 114L297 2Z" fill="#f1e9d9" stroke="#dacdb3" stroke-width="2" stroke-linejoin="round"/></svg></div>
-      <svg class="env-front" id="envFront" viewBox="0 0 300 190"><path d="M0 182V22L150 120L300 22V182A8 8 0 0 1 292 190H8A8 8 0 0 1 0 182Z" fill="#f6efe1"/><path d="M2 186L132 106M298 186L168 106" stroke="#e1d4ba" stroke-width="2"/><path d="M6 30V184H294V30" fill="none" stroke="url(#airm)" stroke-width="8"/></svg>
-      <div class="env-addr" aria-hidden="true"><span class="ea-to">Untuk Dafenka</span><span class="ea-fr" id="eaFr">dari seseorang</span></div>
-      <div class="env-seal" id="envSeal"><svg viewBox="0 0 60 60"><path d="M30 2C38 2 41 6 47 8S58 16 58 24 54 34 56 41 50 54 42 56 34 58 27 58 14 56 9 50 2 41 3 34 0 26 6 14 12 8 22 2Z" fill="#1b1b1b"/><circle cx="30" cy="30" r="19" fill="#272727" stroke="#0c0c0c" stroke-width="2"/><svg x="17" y="21" width="26" height="18" viewBox="1030 1170 928 661"><use href="#drPath" color="#e8e8e4"/></svg></svg></div>
-    </div>
-    <div class="b-hand" id="bHand" hidden>
-      <p class="b-hint" id="bHint" aria-live="polite">Seret amplopnya ke merpati.</p>
-      <button class="b-give" id="bGive" type="button">Serahkan ke merpati</button>
-    </div>
-    <div class="b-done" id="bDone" hidden>
-      <svg class="bd-fly" viewBox="0 0 320 120" aria-hidden="true"><path d="M8 112C80 104 150 72 222 46" fill="none" stroke="#5c5c59" stroke-width="2" stroke-dasharray="1 9" stroke-linecap="round"/><svg x="206" y="0" width="104" height="71" viewBox="-20 0 240 150"><use href="#pgSym"/><g transform="translate(-12.9 60.9) rotate(-12)"><use href="#envSym" width="44" height="30"/></g></svg></svg>
-      <h3 id="bDoneT" tabindex="-1">Merpatinya sudah terbang.</h3>
-      <p id="bDoneP">Ini pratinjau di Claude, jadi suratmu belum terkirim ke mana pun. Di dafenka.com nanti, surat akan sampai <span class="nw">sungguhan</span>.</p>
-      <button class="b-again" id="bAgain" type="button">Tulis surat lagi</button>
-      <button class="b-again" id="bRetry" type="button" hidden>Coba kirim lagi</button>
-    </div>
-  </div>
-</section>
-<div class="sky" id="sky" aria-hidden="true"></div>
-<svg class="sr" aria-hidden="true" focusable="false"><defs>
-<symbol id="pgSym" viewBox="0 0 220 150">
-  <g class="pg-far"><path d="M112 66C116 46 128 28 148 14C154 10 160 8 168 7C164 13 160 17 155 21C163 19 172 19 179 21C173 27 165 31 157 35C164 35 170 37 175 40C161 48 145 57 126 68Z" fill="#d9dee6"/></g>
-  <path d="M168 70L204 63C208 70 208 82 204 89L168 84Z" fill="#e9ecf0"/>
-  <path d="M195 64.7L204 63C208 70 208 82 204 89L195 87.4Z" fill="#9aa5b2"/>
-  <path d="M58 58C70 51 98 52 126 57C148 61 166 66 176 73C166 84 144 92 116 94C90 96 68 90 57 78C52 71 52 63 58 58Z" fill="#f6f7f9"/>
-  <path d="M60 78C72 88 94 93 118 92C140 91 158 86 170 78C160 88 140 95 116 96C92 97 70 91 60 78Z" fill="#dde2e8"/>
-  <path d="M44 52C46 40 56 33 66 35C74 37 79 44 79 52C80 60 72 66 64 66C55 66 45 62 44 52Z" fill="#f6f7f9"/>
-  <path d="M60 59C66 64 74 66 82 64C76 70 66 71 58 67Z" fill="#b9c6c2" opacity=".55"/>
-  <path d="M45.5 49.5C38 50.5 32 52.6 26.5 55.6C33 57.6 39.5 58 46.5 57Z" fill="#e8a45a"/>
-  <ellipse cx="47.6" cy="50.6" rx="3.4" ry="2.4" fill="#fff"/>
-  <circle cx="57" cy="46" r="3" fill="#1b1b1b"/><circle cx="56" cy="45" r=".9" fill="#fff"/>
-  <path d="M98 92l-3 9M106 93l-1.5 9" stroke="#e2907f" stroke-width="3" stroke-linecap="round"/>
-  <g class="pg-near"><path d="M104 68C108 46 122 24 144 9C151 4 159 2 167 1C163 7 159 12 154 16C163 14 173 14 181 16C175 22 166 27 157 31C165 31 173 33 179 36C171 41 159 47 147 51C153 53 159 55 163 59C147 64 129 68 113 71Z" fill="#fff"/>
-  <path d="M144 9C151 4 159 2 167 1C163 7 159 12 154 16C163 14 173 14 181 16C175 22 166 27 157 31C165 31 173 33 179 36C171 41 159 47 147 51C139 44 136 27 144 9Z" fill="#c9d1db" opacity=".55"/>
-  <path d="M118 60C126 52 138 46 150 44M114 52C122 42 132 34 146 28" stroke="#d3dae3" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
-</symbol>
-<path id="kMark" fill="currentColor" d="M407.19 523.88L515.8 415.27C527.86 403.21 542.48 394.04 558.59 388.43C574.69 382.82 591.85 380.93 608.78 382.89C617.25 383.87 625.5 385.78 633.54 388.63C649.61 394.32 664.18 403.57 676.18 415.69C688.17 427.8 697.27 442.48 702.79 458.61C703.62 461.02 704.36 463.45 705.02 465.9L756.7 485.97C763.52 488.61 769.19 494.04 772.14 500.74C774.73 506.6 775.21 513.34 773.49 519.51C771.7 525.93 767.53 531.64 761.97 535.31L725.47 559.39C728.96 562.67 731.7 565.27 733.69 567.19C738.27 571.61 742.29 575.63 745.72 579.26C750.02 583.8 753.82 588.13 757.11 592.25C761.06 597.18 764.43 602 767.24 606.71C774.48 618.85 778.35 630.94 778.84 642.97C779.42 657.16 775.32 670.97 766.68 683.78C752.01 705.53 734.83 725.08 715.16 742.43C695.48 759.78 673.93 774.37 650.51 786.2C627.09 798.03 602.56 806.72 576.92 812.26C551.28 817.81 525.35 820.03 499.14 818.93C472.92 817.83 447.27 813.45 422.18 805.78C397.09 798.11 373.38 787.4 351.03 773.65C328.69 759.9 308.43 743.56 290.28 724.63C272.12 705.69 256.64 684.77 243.84 661.87C231.04 638.97 221.33 614.82 214.72 589.44C208.11 564.05 204.8 538.24 204.8 512C204.8 485.76 208.11 459.95 214.72 434.56C221.33 409.18 231.04 385.03 243.84 362.13C256.64 339.23 272.12 318.31 290.28 299.37C308.43 280.44 328.69 264.1 351.03 250.35C373.38 236.6 397.09 225.89 422.18 218.22C447.27 210.55 472.92 206.17 499.14 205.07C525.35 203.97 551.28 206.19 576.92 211.74C602.56 217.28 627.09 225.97 650.51 237.8C673.93 249.63 695.48 264.22 715.16 281.57C734.83 298.92 752.01 318.47 766.68 340.22C770.77 346.28 772.34 353.98 770.94 361.16C769.55 368.34 765.21 374.89 759.14 378.99C753.08 383.08 745.38 384.64 738.2 383.25C731.02 381.85 724.47 377.52 720.37 371.45C708.37 353.65 694.32 337.66 678.22 323.46C662.12 309.27 644.49 297.33 625.33 287.65C606.17 277.97 586.1 270.87 565.12 266.33C544.13 261.79 522.92 259.98 501.47 260.88C480.03 261.77 459.04 265.36 438.51 271.64C417.99 277.91 398.58 286.67 380.3 297.92C362.02 309.17 345.45 322.54 330.59 338.03C315.73 353.53 303.07 370.64 292.6 389.38C282.12 408.12 274.18 427.87 268.77 448.64C263.36 469.42 260.65 490.53 260.65 512C260.65 533.47 263.36 554.58 268.77 575.36C274.18 596.13 282.12 615.88 292.59 634.62C303.07 653.36 315.73 670.47 330.59 685.97C345.45 701.46 362.02 714.83 380.3 726.08C398.58 737.33 417.99 746.09 438.51 752.36C459.04 758.64 480.03 762.23 501.47 763.12C522.92 764.02 544.13 762.21 565.12 757.67C586.1 753.13 606.17 746.03 625.33 736.35C644.49 726.67 662.12 714.73 678.22 700.54C694.32 686.34 708.37 670.35 720.37 652.55C722.24 649.78 723.13 647.52 723.03 645.27C722.79 639.45 716.81 629.96 705.18 617.68C702.32 614.67 698.91 611.24 694.92 607.4C692.44 605.01 688.61 601.38 683.4 596.51C678.4 591.82 674.65 588.28 672.16 585.89C667.88 581.79 664.12 578.05 660.87 574.69C655.86 569.5 652.99 562.33 653.03 555.12C653.08 547.8 656.13 540.57 661.33 535.42C662.63 534.14 664.06 532.98 665.58 531.97L686.07 518.46L670.39 512.37C665.63 510.53 661.4 507.35 658.31 503.3C655.21 499.25 653.25 494.33 652.72 489.26C651.37 476.39 645.58 464.17 636.48 454.97C627.37 445.77 615.22 439.86 602.36 438.37C593.79 437.38 585.1 438.34 576.95 441.18C568.8 444.02 561.4 448.66 555.3 454.76L446.69 563.37C441.51 568.55 434.26 571.55 426.94 571.55C419.62 571.55 412.37 568.55 407.19 563.37C402.02 558.2 399.01 550.94 399.01 543.63C399.01 536.31 402.02 529.05 407.19 523.88ZM620.92 495.24C620.92 509.13 609.66 520.38 595.78 520.38C581.9 520.38 570.65 509.13 570.65 495.24C570.65 481.36 581.9 470.11 595.78 470.11C609.66 470.11 620.92 481.36 620.92 495.24Z"/>
-<g id="pIcon"><rect width="1024" height="1024" rx="229" fill="#61A8DC"/><path d="M333.43 256L294.66 256Q285.11 256 276.29 259.66Q267.47 263.31 260.72 270.06Q253.97 276.81 250.31 285.63Q246.66 294.46 246.66 304Q246.66 313.55 250.31 322.37Q253.97 331.19 260.72 337.94Q267.47 344.7 276.29 348.35Q285.11 352 294.66 352L333.43 352Q338.86 352 343.77 354.34Q349.31 356.99 352.9 361.97Q356.49 366.95 357.25 373.05Q357.92 378.44 356.2 383.59L280.71 610.06Q272.12 635.82 275.47 662.77Q279.25 693.25 297.21 718.17Q315.16 743.09 342.89 756.31Q367.4 768 394.55 768L573.43 768Q591.84 768 609.41 762.48Q627.88 756.68 643.6 745.35Q659.31 734.03 670.66 718.33Q681.45 703.42 687.27 685.95L777.94 413.95Q786.53 388.19 783.19 361.24Q779.41 330.76 761.45 305.84Q743.49 280.92 715.77 267.7Q691.26 256 664.1 256L625.33 256Q615.78 256 606.96 259.66Q598.14 263.31 591.39 270.06Q584.63 276.81 580.98 285.63Q577.33 294.46 577.33 304Q577.33 313.55 580.98 322.37Q584.63 331.19 591.39 337.94Q598.14 344.7 606.96 348.35Q615.78 352 625.33 352L664.1 352Q669.53 352 674.43 354.34Q679.98 356.99 683.57 361.97Q687.16 366.95 687.92 373.05Q688.58 378.44 686.87 383.59L596.2 655.59Q593.75 662.94 587.47 667.47Q581.18 672 573.43 672L394.55 672Q389.12 672 384.22 669.66Q378.68 667.02 375.08 662.04Q371.49 657.05 370.74 650.96Q370.07 645.57 371.79 640.41L447.27 413.95Q455.86 388.19 452.52 361.24Q448.74 330.76 430.78 305.84Q412.82 280.92 385.1 267.7Q360.59 256 333.43 256Z" fill="#FFFFFF"/></g>
-<symbol id="envSym" viewBox="0 0 60 40"><rect x="1" y="1" width="58" height="38" rx="3" fill="#f4ecdc" stroke="#d6c7aa" stroke-width="1.4"/><path d="M2 3L30 22L58 3" fill="none" stroke="#d6c7aa" stroke-width="1.6" stroke-linejoin="round"/><circle cx="30" cy="22" r="4.6" fill="#1f1f1f"/></symbol>
-<pattern id="airm" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="22" height="22" fill="#fbf7ee"/><rect width="6" height="22" fill="#ff6a1a"/><rect x="11" width="6" height="22" fill="#263a78"/></pattern>
-</defs></svg>
-</main>
-<p class="sr" id="srLive" aria-live="polite"></p>
-<dialog class="kbs" id="kbs" aria-labelledby="kbsT"><div class="kbs-in"><h2 id="kbsT">Pintasan keyboard</h2><dl>
-<dt><kbd>M</kbd></dt><dd>Buka atau tutup menu</dd>
-<dt><kbd>B</kbd></dt><dd>Langsung ke Bisik</dd>
-<dt><kbd>J</kbd><kbd>K</kbd></dt><dd>Bagian berikutnya atau sebelumnya</dd>
-<dt><kbd>&larr;</kbd><kbd>&rarr;</kbd></dt><dd>Geser catatan atau foto</dd>
-<dt><kbd>Esc</kbd></dt><dd>Tutup menu, foto, atau jendela ini</dd>
-<dt><kbd>Ctrl</kbd>/<kbd>&#8984;</kbd><kbd>Enter</kbd></dt><dd>Lipat dan kirim surat</dd>
-<dt><kbd>?</kbd></dt><dd>Tampilkan pintasan ini</dd>
-</dl><button class="kbs-x" id="kbsX" type="button">Tutup</button></div></dialog>
-<div class="tpv" id="tpv" aria-hidden="true"><img alt="" decoding="async"><b class="tpv-c"></b></div>
-<div class="rtn" id="rtn"><span class="rtn-m" id="rtnM"></span><button class="rtn-go" id="rtnGo" type="button"><svg viewBox="0 0 16 16" aria-hidden="true"></svg><span id="rtnT"></span></button><button class="rtn-x" id="rtnX" type="button" aria-label="Tutup"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button><i class="rtn-bar" aria-hidden="true"></i></div>
-<div class="srail" id="srail" aria-hidden="true"><i></i><i></i><i></i></div>
-<dialog class="shs" id="shs" aria-labelledby="shsT"><div class="shs-in"><img class="shs-img" id="shsImg" alt="Pratinjau kartu catatan"><p class="shs-t" id="shsT"></p><div class="shs-act"><button class="shs-go" id="shsGo" type="button">Simpan gambar</button><button class="shs-x" id="shsX" type="button">Tutup</button></div></div></dialog>
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-labelledby="lbCap" hidden>
-  <div class="lb-bg" id="lbBg"></div>
-  <figure class="lb-fig" id="lbFig"><img id="lbImg" alt=""></figure>
-  <div class="lb-th" id="lbTh"><button class="lb-pl" id="lbPl" type="button" aria-pressed="false" aria-label="Putar slideshow"><svg class="pl" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 2.6v10.8L13.2 8z" fill="currentColor"/></svg><svg class="ps" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5h2.6v11H4zM9.4 2.5H12v11H9.4z" fill="currentColor"/></svg></button></div>
-  <div class="lb-bar"><p class="lb-cap"><span id="lbCap"></span><time id="lbYr"></time></p><span class="lb-n" id="lbN"></span></div>
-  <button class="lb-btn lb-x" id="lbX" type="button" aria-label="Tutup foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-  <button class="lb-btn lb-p" id="lbP" type="button" aria-label="Foto sebelumnya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
-  <button class="lb-btn lb-nx" id="lbNx" type="button" aria-label="Foto berikutnya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-</div>
-
-<footer class="ft" id="ft">
-  <div class="ft-top">
-    <a class="ft-logo" href="#top" aria-label="Kembali ke atas"><svg viewBox="1030 1170 928 661" aria-hidden="true"><use href="#drPath"/></svg></a>
-    <nav class="ft-col" aria-label="Jelajahi"><h3>Jelajahi</h3><a href="#siapa">Siapa saya</a><a href="#karya">Karya</a><a href="#catatan">Catatan</a><a href="#momen">Momen</a><a href="#jalan">Jalan</a><a href="#bisik">Bisik</a></nav>
-    <nav class="ft-col stk" aria-label="Ikuti"><h3>Ikuti</h3><a href="https://instagram.com/dafenka" style="--c:#f6f04d;--r:-4deg" target="_blank" rel="noopener">Instagram<span class="stk-i" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a><a href="https://github.com/dafenka" style="--c:#e7a6f7;--r:3deg;--x:14px" target="_blank" rel="noopener">GitHub<span class="stk-i" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a><a href="https://t.me/dafenka" style="--c:#8ec5ff;--r:-2deg;--x:4px" target="_blank" rel="noopener">Telegram<span class="stk-i" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a><a href="https://linkedin.com/in/dafenka" style="--c:#ff6b4a;--r:4deg;--x:18px" target="_blank" rel="noopener">LinkedIn<span class="stk-i" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a></nav>
-    <div class="ft-mail"><h3>Sapa</h3><a href="mailto:hi@dafenka.com">hi@dafenka.com</a><p>Biasanya membalas dalam beberapa hari.</p><button id="copyMail" type="button">Salin email</button></div>
-  </div>
-  <div class="ft-bot"><span>© 2026 Dafenka Rythan</span><span>Dirancang <span class="nw">pelan-pelan</span> di Bogor<span class="ft-now">, <span class="nw">sekarang pukul <b id="ftTime">--.--</b></span></span></span><a class="ft-up" href="#top">Kembali ke atas<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></div>
-  <div class="ft-word" id="ftWord" aria-hidden="true"><span><span class="fl">d</span><span class="fl">a</span><span class="fl">f</span><span class="fl">e</span><span class="fl">n</span><span class="fl">k</span><span class="fl">a</span></span></div>
-</footer>
 <style>
 /* huruf tampilan: Bricolage Grotesque, disempitkan seperti papan reklame untuk kata-kata besar */
 .word,.make,.more-row,.q1,.q2,.menu nav a,.ft-word,.road-list,.ghost,.pv-q{font-family:var(--fd);font-stretch:88%}
@@ -1214,10 +903,11 @@ p,li{text-wrap:pretty}
 .kbs dt{display:flex;align-items:center;gap:4px;white-space:nowrap;font-size:12.5px;color:#6a6a66}
 .kbs dd{margin:0;font-size:14.5px;line-height:1.35;color:#2c2c29}
 .kbs kbd{display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 7px;border-radius:7px;background:#fff;box-shadow:inset 0 -2px 0 rgba(0,0,0,.12),0 0 0 1px rgba(0,0,0,.1);color:#0d0d0d;font:600 12.5px/1 "Inter Tight",system-ui,sans-serif}
+.kbs-ft{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px}
 .kbs-x{min-height:44px;padding:0 20px;border:0;border-radius:99px;background:#0d0d0d;color:#f2f2f0;font-size:14.5px;font-weight:600;cursor:pointer}
 .kbs-x:active{transform:scale(.96)}
 .map-hint{display:none}
-@media (hover:none){.map-hint{display:block;margin:6px 0 0;font-size:12.5px;color:#9a9a95;text-align:right}}
+@media (hover:none){.map-hint{display:block;margin:6px 0 0;font-size:12.5px;color:#6b6b66;text-align:right}}
 .paper.wr .p-date,.paper.wr .p-sub,.paper.wr .p-to,.paper.wr .p-sal{animation:nWrite 1s cubic-bezier(.55,.1,.35,1) both}
 .paper.wr .p-sub{animation-delay:.35s}.paper.wr .p-to{animation-delay:.7s}.paper.wr .p-sal{animation-delay:1.05s}
 .paper::after{content:"";position:absolute;right:0;bottom:0;z-index:2;width:0;height:0;background:linear-gradient(315deg,#0a0a0a 50%,#d8cdb6 50%,#ece4d2 74%,#f6f0e4);border-top-left-radius:7px;box-shadow:-3px -3px 7px rgba(0,0,0,.16);pointer-events:none;transition:width .45s cubic-bezier(.2,.7,.1,1),height .45s cubic-bezier(.2,.7,.1,1)}
@@ -1232,6 +922,8 @@ p,li{text-wrap:pretty}
 .hl-a{display:inline-grid;place-items:center;width:32px;height:32px;margin:0 0 0 .22em;padding:0;border:0;border-radius:50%;background:transparent;color:inherit;vertical-align:middle;opacity:0;transform:translateX(-6px);transition:opacity .25s ease,transform .35s var(--ease),background .2s;cursor:pointer}
 .hl-a svg{width:16px;height:16px}
 h2:hover>.hl-a,.hl-a:focus-visible{opacity:.5;transform:none}
+.hl-a:focus-visible{opacity:1}
+[data-jump]:focus{outline:none}
 .hl-a:hover{opacity:1;background:rgba(128,128,128,.16)}
 .hl-a.ok{opacity:1;transform:none}
 .road-h .hl-a{width:24px;height:24px;margin-left:.3em}
@@ -1352,6 +1044,7 @@ button.st-cd:active{scale:.97}
 .k-phone{cursor:pointer}
 /* patepang: a reminder for the day it opens */
 .st-bell{display:inline-flex;align-items:center;gap:0;height:40px;min-width:40px;padding:0 11.5px;border:0;border-radius:99px;background:rgba(29,42,68,.08);color:#1d2a44;font:500 13.5px/1 "Inter Tight",system-ui,sans-serif;letter-spacing:0;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background-color .2s,gap .45s var(--ease)}
+.st-bell[hidden]{display:none}
 .st-bell svg{width:17px;height:17px;flex:none;transform-origin:50% 14%}
 .st-bell .bl-t{max-width:0;overflow:hidden;white-space:nowrap;opacity:0;transition:max-width .5s var(--ease),opacity .3s ease}
 .st-bell.ok{gap:7px}
@@ -1425,10 +1118,345 @@ button.st-cd:active{scale:.97}
 @keyframes bdWait{to{stroke-dashoffset:-10}}
 .b-again[hidden]{display:none}
 </style>
+<noscript><style>.gap{width:.28em}.stats .stat:first-child,.ft-now,#heroGo,#menuBtn,.st-bell,#copyMail,.note .n-act{display:none}</style></noscript>
+</head>
+<body>
+<div class="bgd" id="bgd" aria-hidden="true"></div>
+<a class="skip" href="#karya">Lewati ke isi</a>
+<header class="hd" id="hd">
+  <a class="logo" href="#top" aria-label="Dafenka Rythan, kembali ke atas"><span class="lg-in"><svg viewBox="1030 1170 928 661" aria-hidden="true"><path id="drPath" fill="currentColor" d="M 1281.320312 1189.539062 L 1050 1810.460938 L 1136.179688 1810.460938 L 1337.390625 1270.300781 L 1738.828125 1270.300781 C 1762.5 1270.300781 1774.058594 1278.679688 1778.550781 1285.550781 C 1783.039062 1292.410156 1785.609375 1301.339844 1774.289062 1320.828125 C 1768.320312 1331.101562 1761.121094 1340.898438 1754.601562 1350.980469 L 1386.890625 1350.929688 L 1215.730469 1810.460938 L 1291.570312 1789.898438 C 1469.828125 1741.550781 1636.308594 1629.339844 1756.46875 1485.578125 L 1646.078125 1485.578125 C 1561.320312 1571.53125 1457.980469 1642.21875 1348.359375 1685.769531 L 1443 1431.691406 L 1798.289062 1431.738281 L 1819.769531 1431.738281 C 1850.449219 1431.738281 1863.441406 1442.101562 1867.351562 1448.960938 C 1871.269531 1455.808594 1873.621094 1467.429688 1855.941406 1491.46875 C 1814.160156 1548.300781 1765.890625 1601.140625 1712.800781 1648.601562 L 1681.910156 1676.230469 L 1808.441406 1810.460938 L 1919.410156 1810.460938 L 1796.109375 1679.640625 C 1841.398438 1636.070312 1883.960938 1589.691406 1921.011719 1539.289062 C 1951.230469 1498.179688 1959.679688 1447.789062 1937.488281 1408.921875 C 1919.511719 1377.421875 1886.109375 1359.570312 1847.429688 1353.691406 C 1866.28125 1316.070312 1867 1273.261719 1846.160156 1241.378906 C 1823.929688 1207.359375 1783.21875 1189.539062 1738.828125 1189.539062 L 1281.320312 1189.539062"/></svg><svg class="lg2" viewBox="1030 1170 928 661" aria-hidden="true"><use href="#drPath"/></svg></span></a>
+  <button class="pill" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="burger" aria-hidden="true"></span><span id="menuT">Menu</span><span class="pct" id="pct" aria-hidden="true">Siapa saya</span></button>
+  <div class="hd-r">
+    <a class="cta arr" href="#bisik"><span class="l">Kirim bisikan</span><span class="s">Bisik</span><i class="cta-dot" aria-hidden="true"></i></a>
+  </div>
+</header>
+<div class="veil" id="veil" aria-hidden="true"></div>
+<button class="lewati" id="skipBtn" type="button">Lewati intro<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 3.5l4 3.5 4-3.5M3 7.5l4 3.5 4-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="menu" id="menu" tabindex="-1">
+ <div class="menu-in">
+  <svg class="menu-mk" viewBox="1020 1160 948 681" aria-hidden="true"><path id="menuMk"/></svg>
+  <nav aria-label="Bagian halaman">
+    <a href="#siapa" style="--i:0">Siapa saya</a>
+    <a href="#karya" style="--i:1">Karya</a>
+    <a href="#catatan" style="--i:2">Catatan</a>
+    <a href="#momen" style="--i:3">Momen</a>
+    <a href="#jalan" style="--i:4">Jalan</a>
+    <a href="#bisik" style="--i:5">Bisik</a>
+  </nav>
+  <div class="menu-pv" aria-hidden="true">
+    <div class="pv on"><img src="media/potret.webp" alt="" width="768" height="768" loading="lazy" decoding="async"></div>
+    <div class="pv pv-k"><div class="pv-icons"><img src="media/ic-kahade.webp" alt="" width="256" height="256" loading="lazy" decoding="async"><img src="media/ic-patepang.webp" alt="" width="256" height="256" loading="lazy" decoding="async"><img src="media/ic-ular.webp" alt="" width="256" height="256" loading="lazy" decoding="async"><img src="media/ic-congklak.webp" alt="" width="256" height="256" loading="lazy" decoding="async"><img src="media/ic-ludo.webp" alt="" width="256" height="256" loading="lazy" decoding="async"></div></div>
+    <div class="pv pv-q"><i>&ldquo;</i><span>Yang tenang bukan berarti tidak bergerak. Ia hanya tahu ke mana.</span></div>
+    <div class="pv"><img src="media/bromo-fajar-640.webp" data-hi="media/bromo-fajar.webp" alt="" width="640" height="853" loading="lazy" decoding="async"></div>
+    <div class="pv"><img src="media/pantai-640.webp" data-hi="media/pantai.webp" alt="" width="640" height="640" loading="lazy" decoding="async"></div>
+    <div class="pv pv-b"><svg viewBox="-20 0 240 150"><use href="#pgSym"/><g transform="translate(-12.9 60.9) rotate(-12)"><use href="#envSym" width="44" height="30"/></g></svg></div>
+    <p class="pv-cap" id="pvCap">Tentang orang di balik halaman ini.</p>
+  </div>
+  <div class="menu-ft"><a href="mailto:hi@dafenka.com">hi@dafenka.com</a><a href="https://instagram.com/dafenka" target="_blank" rel="noopener">Instagram</a><a href="https://github.com/dafenka" target="_blank" rel="noopener">GitHub</a><a href="https://t.me/dafenka" target="_blank" rel="noopener">Telegram</a><a href="https://linkedin.com/in/dafenka" target="_blank" rel="noopener">LinkedIn</a><div class="menu-opt"><button class="calm-b" id="calmB" type="button" aria-pressed="false"><span class="sw" aria-hidden="true"><i></i></span>Gerak tenang</button><button class="share-b" id="shareB" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3M7.5 7.5 12 3l4.5 4.5M5 12v6.5A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5V12"/></svg><span>Bagikan situs</span></button><button class="keys" id="keysB" type="button" aria-label="Pintasan keyboard" aria-haspopup="dialog"><kbd>M</kbd><span>menu</span><kbd>B</kbd><span>bisik</span></button></div></div>
+ </div>
+</div>
+
+<main id="main">
+<section class="intro" id="top" aria-label="Pembuka">
+  <div class="stage" id="stage">
+    <canvas id="auL" class="hl-c" aria-hidden="true"></canvas><canvas id="ghL" class="hl-c" aria-hidden="true"></canvas><canvas id="tiles" aria-hidden="true"></canvas>
+    <div class="hero" id="hero">
+      <h1 class="word" id="word"><span class="sr">Dafenka Rythan</span><span class="w-l" id="wl" aria-hidden="true"><span class="ch" style="--i:0">D</span><span class="ch" style="--i:1">a</span><span class="ch" style="--i:2">f</span><span class="ch" style="--i:3">e</span><span class="ch" style="--i:4">n</span><span class="ch" style="--i:5">k</span><span class="ch" style="--i:6">a</span></span><span class="gap" id="gap" aria-hidden="true"></span><span class="w-r" id="wr" aria-hidden="true"><span class="ch" style="--i:7">R</span><span class="ch" style="--i:8">y</span><span class="ch" style="--i:9">t</span><span class="ch" style="--i:10">h</span><span class="ch" style="--i:11">a</span><span class="ch" style="--i:12">n</span></span></h1>
+      <div class="hero-bar">
+        <div class="stats">
+          <div class="stat"><span class="sic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><line class="hh" x1="12" y1="12" x2="12" y2="8.2"/><line class="mh" x1="12" y1="12" x2="12" y2="5.6"/></svg></span><span><b id="heroTime">--.--</b> WIB<small id="heroSky">di Bogor sekarang</small></span></div>
+          <div class="stat"><span class="sic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><g class="pips" fill="currentColor" stroke="none"><circle cx="9" cy="9" r="1.3"/><circle cx="15" cy="15" r="1.3"/></g></svg></span><span><b>3</b> game kecil<small>ludo, ular tangga, congklak</small></span></div>
+        </div>
+        <p class="stmt"><span>Ruang pribadi untuk <span class="nw">hal-hal</span></span> yang saya bangun, dan <span class="nw">hal-hal</span> yang saya simpan <span class="nw">pelan-pelan</span>.</p>
+        <button class="hero-go" id="heroGo" type="button"><span><b>Gulir ke bawah</b><small>ceritanya dimulai di sini</small></span><span class="hg-i" aria-hidden="true"><i></i></span></button>
+      </div>
+    </div>
+    <div class="who" id="siapa">
+      
+      <p class="who-p" id="whoP">Saya percaya hidup bukan perlombaan. Yang penting bukan seberapa cepat sampai, tapi seberapa utuh saat tiba.</p>
+    </div>
+    <div class="mq" id="mq" role="group" aria-label="Yang saya bangun">
+      <div class="mq-track">
+        <div class="mq-c"><span class="mq-v mq-k"><svg viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" fill="#000000"/><use href="#kMark"/></svg></span><span class="mq-t"><b>Kahade</b><small>rekber</small></span></div>
+        <div class="mq-c"><span class="mq-v mq-p"><svg viewBox="0 0 1024 1024" aria-hidden="true"><use href="#pIcon"/></svg></span><span class="mq-t"><b>Patepang</b><small>co-founder</small></span></div>
+        <div class="mq-c"><span class="mq-v"><img src="media/ic-ludo.webp" alt="" width="144" height="144" loading="lazy" decoding="async"></span><span class="mq-t"><b>ludo kertas</b><small>game</small></span></div>
+        <div class="mq-c"><span class="mq-v"><img src="media/ic-ular.webp" alt="" width="144" height="144" loading="lazy" decoding="async"></span><span class="mq-t"><b>ular tangga</b><small>game</small></span></div>
+        <div class="mq-c"><span class="mq-v"><img src="media/ic-congklak.webp" alt="" width="144" height="144" loading="lazy" decoding="async"></span><span class="mq-t"><b>congklak</b><small>game</small></span></div>
+        <div class="mq-c"><span class="mq-v mq-d"><svg viewBox="1030 1170 928 661" aria-hidden="true"><use href="#drPath"/></svg></span><span class="mq-t"><b>dafenka.com</b><small>ruang ini</small></span></div>
+        <div class="mq-c" aria-hidden="true"><span class="mq-v mq-k"><svg viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" fill="#000000"/><use href="#kMark"/></svg></span><span class="mq-t"><b>Kahade</b><small>rekber</small></span></div>
+        <div class="mq-c" aria-hidden="true"><span class="mq-v mq-p"><svg viewBox="0 0 1024 1024" aria-hidden="true"><use href="#pIcon"/></svg></span><span class="mq-t"><b>Patepang</b><small>co-founder</small></span></div>
+        <div class="mq-c" aria-hidden="true"><span class="mq-v"><img src="media/ic-ludo.webp" alt="" width="144" height="144" loading="lazy" decoding="async"></span><span class="mq-t"><b>ludo kertas</b><small>game</small></span></div>
+        <div class="mq-c" aria-hidden="true"><span class="mq-v"><img src="media/ic-ular.webp" alt="" width="144" height="144" loading="lazy" decoding="async"></span><span class="mq-t"><b>ular tangga</b><small>game</small></span></div>
+        <div class="mq-c" aria-hidden="true"><span class="mq-v"><img src="media/ic-congklak.webp" alt="" width="144" height="144" loading="lazy" decoding="async"></span><span class="mq-t"><b>congklak</b><small>game</small></span></div>
+        <div class="mq-c" aria-hidden="true"><span class="mq-v mq-d"><svg viewBox="1030 1170 928 661" aria-hidden="true"><use href="#drPath"/></svg></span><span class="mq-t"><b>dafenka.com</b><small>ruang ini</small></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="works" id="karya" aria-labelledby="karyaH">
+  <div class="w-head">
+    <div class="sec-hd"><h2 id="karyaH">Yang saya<br>bangun</h2><span class="yr">(2023–2026)</span><a class="all" href="https://github.com/dafenka" target="_blank" rel="noopener">Lihat GitHub</a></div>
+    <div class="sec-in"><p><span class="nw">Hal-hal</span> yang membuat orang saling percaya, dan beberapa permainan kecil untuk <span class="nw">bersenang-senang</span>.</p></div>
+  </div>
+  <div class="stack" id="stack">
+    <article class="stg stg-k" data-dark="1" aria-labelledby="kT">
+      <div class="stg-in">
+        <div class="st-txt">
+          <svg class="k-lock" viewBox="28 36 478 136" role="img" aria-label="Kahade"><use href="#kMark" transform="translate(-10.636 -2.606) scale(0.208136)"/><path fill="currentColor" d="M275.88 140.76C271.32 139.98 267.47 137.16 265.69 133.32C264.44 130.6 264.49 125.96 265.8 123.19C268.4 117.73 272.81 115.48 284.25 113.78C292.92 112.49 292.64 112.59 292.41 110.66C291.9 106.32 287.84 103.89 282.73 104.85C279.56 105.45 277.96 106.53 275.54 109.73C274.73 110.81 274.28 110.73 270.41 108.89C265.98 106.79 265.87 106.35 268.88 102.68C277.36 92.39 296.11 93.52 301.53 104.66C302.96 107.61 303 108.11 303 124.55C303 139.06 302.99 139.49 302.52 139.74C302.24 139.89 300.34 140 298.12 140C293.64 140 293.25 139.89 293.25 138.55C293.24 136.2 292.76 135.94 290.96 137.29C287.06 140.22 280.95 141.63 275.88 140.76ZM370 140.84C359.14 139.44 354.65 127.08 362.24 119.49C365.66 116.08 369.97 114.77 384.07 112.85C385.95 112.6 386.35 112.13 386.15 110.47C385.62 106.28 381.53 103.9 376.48 104.85C373.31 105.45 371.71 106.53 369.29 109.73C368.47 110.83 367.89 110.72 364 108.8C360.15 106.89 360.06 106.76 361.14 104.77C363.59 100.27 370.12 96.33 376.13 95.73C386.29 94.7 395.03 100.01 396.48 108.09C396.98 110.87 396.85 139.31 396.33 139.69C396.03 139.91 394.71 140 391.85 140C387.14 140 387 139.94 387 138.01C387 136.75 386.54 136.05 385.95 136.4C385.77 136.51 385.06 137.01 384.38 137.52C380.8 140.17 375.06 141.49 370 140.84ZM423 140.4C417.2 139.32 412.94 136.73 409.6 132.24C403.47 124.02 403.51 112.43 409.71 104.07C416.09 95.46 428.74 93.03 437.43 98.74C440.38 100.68 440.25 101.12 440.25 89.24C440.25 81.43 440.3 80.24 440.64 79.89C441.22 79.32 449.52 79.31 450.1 79.88C450.76 80.54 450.77 81.22 450.7 110.58C450.63 138.67 450.61 139.3 450.14 139.65C449.77 139.92 448.71 140 445.62 140C440.96 140 440.75 139.91 440.75 137.98C440.74 136.42 440.44 136.01 439.65 136.5C432.79 140.73 429.25 141.56 423 140.4ZM478.38 140.85C465.26 138.87 457.68 128.84 458.97 115.2C459.9 105.42 467.7 96.97 476.71 95.99C477.9 95.86 479.14 95.69 479.46 95.61C480.45 95.39 485.01 96.01 487.11 96.66C493.67 98.69 498.23 103.27 500.38 110C501.37 113.11 501.47 120.01 500.53 120.77C499.97 121.23 499.37 121.25 485.24 121.25C468 121.25 469.3 121.02 470.21 123.94C472.7 131.95 483.26 134.35 489.52 128.33C491.53 126.4 491.48 126.4 495.3 128.2C499.79 130.33 499.82 130.38 497.86 133.15C494.27 138.22 485.07 141.85 478.38 140.85ZM214.13 139.41C213.46 138.39 213.68 81.35 214.36 80.85C215.06 80.34 223.44 80.34 224.14 80.85C224.61 81.2 224.63 81.7 224.75 93.41C224.9 107.78 224.68 107.03 227.67 103.44C229.72 100.98 237.73 91.51 242.1 86.38C243.51 84.72 245.04 82.89 245.52 82.29C246.91 80.52 247.01 80.5 253.46 80.5C260.64 80.5 260.78 80.59 258.15 83.52C257.59 84.14 255.72 86.33 254 88.38C250.09 93.03 245.3 98.68 242.77 101.62C240.43 104.34 240.18 104.78 240.47 105.55C240.6 105.86 243.59 110.85 247.13 116.62C260.89 139.09 260.85 139.03 260.58 139.47C260.09 140.23 248.82 140.07 248.28 139.28C248.06 138.96 244.65 133.42 240.72 126.97C236.78 120.52 233.42 115.08 233.24 114.86C232.59 114.09 231.89 114.63 228.81 118.25C224.27 123.59 224.75 122.06 224.75 131.19C224.75 140.98 225.38 140 219.13 140C214.56 140 214.51 139.99 214.13 139.41ZM313.44 139.73C312.8 139.36 312.75 80.53 313.39 79.89C314.03 79.26 322.26 79.31 322.84 79.96C323.2 80.36 323.25 81.39 323.25 89.39C323.26 100.79 323.15 100.43 325.89 98.4C329.75 95.53 335.97 94.83 341.25 96.67C346.82 98.61 350.57 103.72 351.24 110.27C351.77 115.44 351.58 138.92 351 139.5C350.45 140.05 342.32 140.27 341.5 139.76C341.18 139.55 341.11 137.63 341 125.82C340.88 112.24 340.87 112.11 340.3 110.7C337.27 103.19 326.45 103.5 323.83 111.16C323.46 112.22 323.4 114.09 323.32 125.88C323.24 138.06 323.19 139.41 322.82 139.69C322.3 140.08 314.1 140.12 313.44 139.73ZM285.46 132.13C289.7 130.71 292.05 127.68 292.43 123.19C292.62 120.89 292.4 120.65 290.31 120.87C287.65 121.16 280.69 122.43 279.56 122.84C276.68 123.89 275.18 126.36 275.79 129.07C276.59 132.63 280.4 133.83 285.46 132.13ZM379.18 132.15C383.4 130.71 385.8 127.71 386.16 123.42C386.42 120.34 386.54 120.37 379 121.64C371.54 122.91 369.42 124.29 369.4 127.88C369.38 132.16 373.66 134.03 379.18 132.15ZM432.97 130.31C439.54 127.68 442.06 118.32 438.18 110.92C434.8 104.49 424.33 103.42 419.18 108.98C413.44 115.19 415.4 126.88 422.75 130.2C425.47 131.42 430.06 131.47 432.97 130.31ZM489.63 112.75C490.16 112.15 489.91 110.97 488.8 108.91C485.36 102.54 474.35 102.97 470.94 109.62C470.2 111.06 470.02 112.16 470.41 112.73C470.97 113.53 488.9 113.55 489.63 112.75Z"/></svg>
+          <h3 class="st-t" id="kT">Jual beli semudah scroll medsos.</h3>
+          <p class="st-d">Aplikasi jual beli antarpengguna yang tampilannya seperti media sosial. Dana disimpan aman oleh Kahade sampai barang atau jasa <span class="nw">benar-benar</span> diterima.</p>
+          <dl class="st-m"><div><dt>Tahun</dt><dd>2023</dd></div><div><dt>Peran</dt><dd>Pembuat</dd></div><div><dt>Jenis</dt><dd>Rekber dan social commerce</dd></div></dl>
+          <a class="st-cta arr" href="https://kahade.id" data-cursor="Buka kahade.id" target="_blank" rel="noopener">Buka kahade.id</a>
+        </div>
+        <div class="st-vis k-vis" aria-hidden="true">
+          <div class="k-glow"></div>
+          <svg class="k-big" id="kBig" viewBox="196 196 592 632"><use href="#kMark"/></svg>
+          <div class="phone k-phone" id="kPhone"><div class="ph-b"><div class="scr"><img src="media/kahade-tentang.webp" alt="" width="778" height="1544" loading="lazy" decoding="async"><div class="k-note" aria-hidden="true"><span class="k-ni"><svg viewBox="0 0 1024 1024"><use href="#kMark"/></svg></span><span class="k-nb"><span class="k-nh"><b>Kahade</b><small>sekarang</small></span><span class="k-nx"><span>Pembayaran masuk. Dana ditahan dulu sampai barangmu diterima.</span><span>Barang sudah diterima. Dana diteruskan ke penjual.</span></span><span class="k-ns"><i></i><i></i><i></i></span></span></div></div></div></div>
+        </div>
+      </div>
+      <div class="stg-dim"></div>
+    </article>
+    <div class="stg-gap" aria-hidden="true"></div>
+    <article class="stg stg-p" aria-labelledby="pT">
+      <div class="stg-in">
+        <div class="st-txt">
+          <div class="p-brand"><svg class="p-ic" viewBox="0 0 1024 1024" aria-hidden="true"><use href="#pIcon"/></svg><span>Patepang</span></div>
+          <h3 class="st-t" id="pT">Bertemu dulu, baru terhubung.</h3>
+          <p class="st-d">Aplikasi untuk tetap dekat dengan orang yang <span class="nw">benar-benar</span> pernah kamu temui. Dibuka untuk umum pada 8&nbsp;Januari 2027.</p>
+          <dl class="st-m"><div><dt>Tahun</dt><dd>2024</dd></div><div><dt>Peran</dt><dd>Co-founder</dd></div><div><dt>Jenis</dt><dd>Aplikasi</dd></div></dl>
+          <div class="st-row"><a class="st-cta arr" href="https://patepang.com" data-cursor="Buka patepang.com" target="_blank" rel="noopener">Buka patepang.com</a><button class="st-cd" id="ptCd" type="button" hidden aria-expanded="false"><i aria-hidden="true"></i><span></span></button><button class="st-bell" id="ptBell" type="button" aria-label="Ingatkan saya saat Patepang dibuka" data-cursor="Ingatkan saya"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.2 8.4a4.8 4.8 0 0 1 9.6 0c0 4.4 1.8 5.8 1.8 5.8H3.4s1.8-1.4 1.8-5.8"/><path d="M8.4 16.8a1.8 1.8 0 0 0 3.2 0"/></svg><span class="bl-t">Pengingat tersimpan</span></button></div>
+        </div>
+        <div class="st-vis p-vis" aria-hidden="true">
+          <img class="p-wm" src="media/patepang-aksara.webp" alt="" width="691" height="299" loading="lazy" decoding="async">
+          <img class="p-shot" id="pShot" src="media/patepang-layar.webp" alt="" width="1565" height="671" loading="lazy" decoding="async">
+        </div>
+      </div>
+      <div class="stg-dim"></div>
+    </article>
+    <div class="stg-gap" aria-hidden="true"></div>
+    <article class="stg stg-g" aria-labelledby="gT">
+      <div class="stg-in">
+        <div class="st-txt">
+          <h3 class="st-t" id="gT">Tiga game kecil, langsung di browser.</h3>
+          <p class="st-d">Ludo di atas kertas gambar, ular tangga di rimba 3D, dan congklak sembilan lubang. Dibuat untuk <span class="nw">bersenang-senang</span>, bisa dimainkan bareng teman.</p>
+          <dl class="st-m"><div><dt>Peran</dt><dd>Pembuat</dd></div><div><dt>Dibangun dengan</dt><dd>Three.js dan WebAudio</dd></div></dl>
+          <div class="st-row g-roll"><button class="g-dice" id="gDice" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.2"/><g class="gd-p" fill="currentColor" stroke="none"><circle cx="8.5" cy="8.5" r="1.4"/><circle cx="15.5" cy="15.5" r="1.4"/></g></svg>Lempar dadu</button><a class="g-go arr" id="gGo" href="https://ludo.dafenka.com" target="_blank" rel="noopener" hidden>Main ludo</a></div>
+        </div>
+        <div class="st-vis g-vis"><div class="g-zoom" id="gZoom" aria-hidden="true"><img src="media/ular-tangga.webp" srcset="media/ular-tangga.webp 1200w, media/ular-tangga-2000.webp 2000w" sizes="(max-width: 899px) 260vw, 120vw" alt="" width="1200" height="630" loading="lazy" decoding="async"></div>
+          <a class="g-win g1" href="https://ular-tangga.dafenka.com" data-cursor="Main sekarang" target="_blank" rel="noopener"><span class="g-bar" aria-hidden="true"><i></i><i></i><i></i><img class="g-fav" src="media/ic-ular.webp" alt="" width="16" height="16" decoding="async"><span>ular-tangga.dafenka.com</span></span><img src="media/ular-tangga.webp" alt="Papan Ular Tangga Rimba bergaya buku cerita" width="1200" height="630" loading="lazy" decoding="async"><b class="g-tag">ular tangga</b></a>
+          <a class="g-win g2" href="https://congklak.dafenka.com" data-cursor="Main sekarang" target="_blank" rel="noopener"><span class="g-bar" aria-hidden="true"><i></i><i></i><i></i><img class="g-fav" src="media/ic-congklak.webp" alt="" width="16" height="16" decoding="async"><span>congklak.dafenka.com</span></span><img src="media/congklak.webp" alt="Papan congklak kayu di beranda" width="1200" height="630" loading="lazy" decoding="async"><b class="g-tag">congklak</b></a>
+          <a class="g-win g3" href="https://ludo.dafenka.com" data-cursor="Main sekarang" target="_blank" rel="noopener"><span class="g-bar" aria-hidden="true"><i></i><i></i><i></i><img class="g-fav" src="media/ic-ludo.webp" alt="" width="16" height="16" decoding="async"><span>ludo.dafenka.com</span></span><img src="media/ludo-papan.webp" alt="Papan ludo kertas dengan bidak rubah, katak, gurita, dan anak ayam" width="1100" height="687" loading="lazy" decoding="async"><b class="g-tag">ludo kertas</b></a>
+        </div>
+      </div>
+      <div class="stg-dim"></div>
+    </article>
+    <div class="stg-gap" aria-hidden="true"></div>
+  </div>
+</section>
+
+<section class="love" id="suka" aria-label="Yang saya buat terasa">
+  <div class="love-st" id="loveSt">
+    <div class="disc" id="disc" aria-hidden="true"></div>
+    <canvas id="arch" aria-hidden="true"></canvas>
+    <div class="club" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="lglow" id="lglow" aria-hidden="true"></div>
+    <div class="make" id="make">
+      <p class="mk1"><span>Saya membuat</span> <span class="chip" id="chip"><span class="cic" id="cic"></span><span class="ct" id="ct">transaksi</span></span></p>
+      <p>terasa <span class="feel" id="feel">aman</span></p>
+    </div>
+    <div class="more" id="more"><div class="more-row" id="moreRow"><span class="m1">dan masih</span><span class="m2"><span id="moreTx">banyak</span><svg class="tt" id="tt" viewBox="0 0 240 180" aria-hidden="true"><defs><radialGradient id="ttRg" cx="50%" cy="50%" r="50%"><stop offset=".55" stop-color="#161616"/><stop offset="1" stop-color="#0b0b0b"/></radialGradient></defs><rect x="4" y="4" width="232" height="172" rx="16" fill="#1b1b1b" stroke="#2e2e2e" stroke-width="1.5"/><circle cx="100" cy="90" r="78" fill="#0a0a0a"/><g id="ttRec" style="transform-box:view-box;transform-origin:100px 90px"><circle cx="100" cy="90" r="73" fill="url(#ttRg)"/><g fill="none" stroke="#272727" stroke-width="1.2"><circle cx="100" cy="90" r="66"/><circle cx="100" cy="90" r="58"/><circle cx="100" cy="90" r="50"/><circle cx="100" cy="90" r="42"/><circle cx="100" cy="90" r="34"/></g><circle cx="100" cy="90" r="24" fill="#ff6a1a"/><text x="100" y="95" text-anchor="middle" font-family="Inter Tight,sans-serif" font-size="14" font-weight="600" fill="#111">DR</text><circle cx="100" cy="90" r="2.6" fill="#e9e9e9"/></g><path d="M44 58A64 64 0 0 1 76 30" stroke="#fff" stroke-opacity=".16" stroke-width="5" stroke-linecap="round" fill="none"/><g id="ttArm" style="transform-box:view-box;transform-origin:200px 40px"><circle cx="203" cy="22" r="8" fill="#2c2c2c"/><path d="M200 40L188 118L160 140" fill="none" stroke="#d4d4d4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="150" y="134" width="18" height="10" rx="2" transform="rotate(-38 159 139)" fill="#d4d4d4"/><circle cx="200" cy="40" r="11" fill="#2c2c2c" stroke="#3c3c3c" stroke-width="1.5"/><circle cx="200" cy="40" r="4" fill="#d4d4d4"/></g><rect x="18" y="152" width="20" height="9" rx="3" fill="#2c2c2c"/><rect x="42" y="152" width="20" height="9" rx="3" fill="#ff6a1a" fill-opacity=".85"/><rect x="214" y="96" width="8" height="62" rx="4" fill="#111"/><rect x="212" y="122" width="12" height="7" rx="2" fill="#bdbdbd"/></svg></span></div></div>
+  </div>
+</section>
+
+<section class="notes" id="catatan" aria-labelledby="catH">
+  <h2 class="ghost" id="catH">Catatan</h2>
+  <div class="n-body">
+    <div class="n-l"><p><span class="nw">Kata-kata</span> yang tidak sempat<br>saya ucapkan di tempat lain.</p><div class="n-btns"><button class="nb" id="nPrev" type="button" aria-label="Catatan sebelumnya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button class="nb dk" id="nNext" type="button" aria-label="Catatan berikutnya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><button class="nb" id="nRnd" type="button" aria-label="Catatan acak"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><g fill="currentColor" stroke="none"><circle cx="9" cy="9" r="1.3"/><circle cx="15" cy="9" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="9" cy="15" r="1.3"/><circle cx="15" cy="15" r="1.3"/></g></svg></button></div></div>
+    <div>
+    <section class="n-track" id="nTrack" tabindex="0" aria-label="Catatan, geser ke samping" data-cursor="Geser">
+      <article class="note" style="--t1:#ff6b4a;--t2:#f6f04d"><div class="n-top"><time>Okt 2026</time></div><h3>Yang tenang bukan berarti tidak bergerak. Ia hanya tahu ke mana.</h3><div class="n-ft"><ul class="n-tags"><li>tenang</li><li>arah</li></ul><span class="n-act"><button class="copy" type="button">Salin</button><button class="share" type="button" aria-label="Simpan catatan sebagai gambar" data-cursor="Simpan gambar"></button></span></div></article>
+      <article class="note" style="--t1:#b07a45;--t2:#2a1a10"><div class="n-top"><time>Sep 2026</time></div><h3>Kopi pagi adalah <span class="nw">satu-satunya</span> rapat yang tidak pernah saya tunda.</h3><div class="n-ft"><ul class="n-tags"><li>kopi</li><li>pagi</li></ul><span class="n-act"><button class="copy" type="button">Salin</button><button class="share" type="button" aria-label="Simpan catatan sebagai gambar" data-cursor="Simpan gambar"></button></span></div></article>
+      <article class="note" style="--t1:#8ec5ff;--t2:#2f8a52"><div class="n-top"><time>Agu 2026</time></div><h3>Pergi jauh untuk pulang dengan mata yang baru.</h3><div class="n-ft"><ul class="n-tags"><li>jalan</li><li>pulang</li></ul><span class="n-act"><button class="copy" type="button">Salin</button><button class="share" type="button" aria-label="Simpan catatan sebagai gambar" data-cursor="Simpan gambar"></button></span></div></article>
+      <article class="note" style="--t1:#151515;--t2:#e7a6f7"><div class="n-top"><time>Jul 2026</time></div><h3>Diam itu bukan kosong. Diam itu penuh, cuma belum diucapkan.</h3><div class="n-ft"><ul class="n-tags"><li>diam</li></ul><span class="n-act"><button class="copy" type="button">Salin</button><button class="share" type="button" aria-label="Simpan catatan sebagai gambar" data-cursor="Simpan gambar"></button></span></div></article>
+      <article class="note" style="--t1:#26d07c;--t2:#0d1117"><div class="n-top"><time>Jun 2026</time></div><h3>Lebih baik satu hal selesai daripada lima hal setengah jalan.</h3><div class="n-ft"><ul class="n-tags"><li>fokus</li><li>selesai</li></ul><span class="n-act"><button class="copy" type="button">Salin</button><button class="share" type="button" aria-label="Simpan catatan sebagai gambar" data-cursor="Simpan gambar"></button></span></div></article>
+      <article class="note" style="--t1:#ffb547;--t2:#ff6a1a"><div class="n-top"><time>Mei 2026</time></div><h3>Matahari terbit tidak pernah tergesa. Tapi selalu tepat waktu.</h3><div class="n-ft"><ul class="n-tags"><li>sabar</li><li>matahari</li></ul><span class="n-act"><button class="copy" type="button">Salin</button><button class="share" type="button" aria-label="Simpan catatan sebagai gambar" data-cursor="Simpan gambar"></button></span></div></article>
+      <article class="note" style="--t1:#6f52ff;--t2:#a593ff"><div class="n-top"><time>Apr 2026</time></div><h3>Yang paling layak dijaga bukan citra, tapi hati yang tetap jujur.</h3><div class="n-ft"><ul class="n-tags"><li>jujur</li></ul><span class="n-act"><button class="copy" type="button">Salin</button><button class="share" type="button" aria-label="Simpan catatan sebagai gambar" data-cursor="Simpan gambar"></button></span></div></article>
+      <article class="note" style="--t1:#ff8fb1;--t2:#f6f04d"><div class="n-top"><time>Mar 2026</time></div><h3>Saya tidak takut gagal. Saya takut tidak mencoba dengan <span class="nw">sungguh-sungguh</span>.</h3><div class="n-ft"><ul class="n-tags"><li>mencoba</li><li>gagal</li></ul><span class="n-act"><button class="copy" type="button">Salin</button><button class="share" type="button" aria-label="Simpan catatan sebagai gambar" data-cursor="Simpan gambar"></button></span></div></article>
+    </section>
+    <div class="n-prog" aria-hidden="true"><i id="nBar"></i></div>
+    </div>
+  </div>
+</section>
+
+<section class="moments" id="momen" aria-labelledby="momenH">
+  <div class="sec-hd"><h2 id="momenH">Potongan hari<br>yang saya simpan</h2><span class="yr">(2024–2026)</span><a class="all" href="https://instagram.com/dafenka" target="_blank" rel="noopener">Lihat Instagram</a></div>
+  <div class="sec-in"><p>Warnanya muncul saat kamu memperhatikan.</p></div>
+  <div class="m-grid">
+    <figure class="ph w" data-sp=".05" style="--c:1/span 4"><button class="ph-i" type="button" style="--lq:url(data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAACQBQCdASoYACAAPu1krE+ppSQiMBgIATAdiWkAE84/VQHWR/ecbMFVA6h607cHx1kjQuwNgADKvNKmNAyInRs2vDM3LB8mPw0FGOk/7TmpD797DV+Gs6dZa+31+N7DHmi46eU1LDvBoiu5fycfu75nTw833QDZlJ01FJXQGi8nUrkfx2/ZaRLou7TRgSOM25eBj2FD4IjG2VwTaPbunHQAnGhNh7APo9dwQCqVCDI34qpBiVOYLg1iOjMP7nhUFHhYAAAA)" data-full="media/bromo-fajar.webp" data-lc="data:image/webp;base64,UklGRu4AAABXRUJQVlA4IOIAAADQBQCdASoUABsAPt1irE8opaSiKAqpEBuJZADA3d2vgnNGPZDQWQV6oG6BBsyAkwzqzOLBcnOAAMsqd0TMrGt8hBdLhIoGtuNjIuhjhk9hjxP4fo6Vycd5EyR9lP9TUbBCd7wVU6kLhvedziyRH1DatEhbeWv/Lk05LAu/JQjx+hTUiLowMvtS6l+ZNfoD8U1BkuQgB5Y3of2fAW0Xo+z6xrjRaK5sQk2ED2V4/boA5loAZuX3CCXSBiODLEvIsm4cPIl/HDOGQchzGkMKoxiGCw+PNZ19m7Qcx1H63NwbmwAA" data-cursor="Lihat" aria-label="Perbesar foto. Seseorang berjaket berdiri di bukit saat matahari terbit, orang-orang menunggu di belakangnya."><img class="g" src="media/bromo-fajar-640.webp" srcset="media/bromo-fajar-640.webp 640w, media/bromo-fajar.webp 1050w" sizes="(max-width:699px) 92vw, (max-width:1199px) and (max-aspect-ratio:5/6) 46vw, 31vw" alt="" width="640" height="853" loading="lazy" decoding="async"><img class="c" src="media/bromo-fajar-640.webp" srcset="media/bromo-fajar-640.webp 640w, media/bromo-fajar.webp 1050w" sizes="(max-width:699px) 92vw, (max-width:1199px) and (max-aspect-ratio:5/6) 46vw, 31vw" alt="Seseorang berjaket berdiri di bukit saat matahari terbit, orang-orang menunggu di belakangnya." width="640" height="853" loading="lazy" decoding="async"></button><figcaption><span>Menunggu matahari dari ketinggian.</span><time>2025</time></figcaption></figure>
+    <figure class="ph" data-sp=".13" style="--c:6/span 3;--mt:20vh"><button class="ph-i" type="button" style="--lq:url(data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAABwBQCdASoYABgAPu1or1CppaQiqAqpMB2JaQAALEikeitZoLJsCzBPTjl2g5yQWnvM+ygAAP7Q/lX93V6HCwc+XKp4Qp0LuQCxJa/L4Wwb9VcsTDbcsom0Isq/TWPlCYvhOXWl44VL3mh9JKPIvkmex/kKavWYFuxf3j1GDI8AAA==)" data-full="media/headphones.webp" data-lc="data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAAAQBQCdASoUABQAPt1YqE6opKOiMBgIARAbiWIAqSdkAebcxQ7TSCSccBWG+v6dSbrAAP6sbI6evifNlv5B65AgG/nm8D0H+QYp4M8xPKhglDxdmXrmK3yjgsvbEYkLWvle17FxquhisQh9/KR43dfSvnZe+qsmy1P1JWDzD5QsHa0o0+e3Vw5mYAA=" data-cursor="Lihat" aria-label="Perbesar foto. Potret dekat wajah dengan headphone putih, dinding kuning di belakangnya."><img class="g" src="media/headphones.webp" alt="" width="598" height="600" loading="lazy" decoding="async"><img class="c" src="media/headphones.webp" alt="Potret dekat wajah dengan headphone putih, dinding kuning di belakangnya." width="598" height="600" loading="lazy" decoding="async"></button><figcaption><span>Satu lagu sebelum hari dimulai.</span><time>2026</time></figcaption></figure>
+    <figure class="ph lo" data-sp=".08" style="--c:10/span 3;--mt:5vh"><button class="ph-i" type="button" style="--lq:url(data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAACwBQCdASoYABgAPulcqE2pJKQiN/VYASAdCWkAAC3A7tBsW5Wftm9Cl7ds4DEwZP43tr0IksgA/vQiSQ7zxd+NAwnddmbHtQi+MZ2zFG640BXJ19GrSHqZNxlykyrsktgoB59bJDQf6FQE0lMjzbl2VBsFkEXVgdrrZMcsmnR4tDlXAtc2YFMOU/x2y/cRsHHSQKrwVZ8MtYBnDOKAAA==)" data-full="media/buram.webp" data-lc="data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAABQBQCdASoUABQAPt1mq1EopSOiqAgBEBuJQBdkG1e7AK4X0t6AWGK268JONLjyAzmKQGAA/vKkM1sL7MYoV6pP37X/5fqD2EGnbFbyT86HYfJ7wIxUO7MqyrEr4dPrUB8SQ5zyBr4XlnnsT/uqzeVRyUd8mI7jDbRfnSPpbx1cgwcmFzIvpu0XmQzSHDp7/r66VjNyt1WPK9bYTnR1mpxS04vza8pW/G70TkwIJ/L52ysO6E8cUCIeaBwm4AAA" data-cursor="Lihat" aria-label="Perbesar foto. Foto buram cahaya kota di malam hari, bergerak."><img class="g" src="media/buram-640.webp" srcset="media/buram-640.webp 640w, media/buram.webp 1080w" sizes="(max-width:699px) 45vw, (max-width:1199px) and (max-aspect-ratio:5/6) 46vw, 23vw" alt="" width="640" height="640" loading="lazy" decoding="async"><img class="c" src="media/buram-640.webp" srcset="media/buram-640.webp 640w, media/buram.webp 1080w" sizes="(max-width:699px) 45vw, (max-width:1199px) and (max-aspect-ratio:5/6) 46vw, 23vw" alt="Foto buram cahaya kota di malam hari, bergerak." width="640" height="640" loading="lazy" decoding="async"></button><figcaption><span>Kadang yang buram justru paling jujur.</span><time>2024</time></figcaption></figure>
+    <figure class="ph w" data-sp=".14" style="--c:2/span 3;--mt:4vh"><button class="ph-i" type="button" style="--lq:url(data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAACwBACdASoYABgAPu1krVAppSQisBgIATAdiWkAAC51hvmVVs2fxxc/zDjh+SAAAP7tW9fA2l5nBF9NDytUc1HXT2xBrhVhCRWsv91LgKvjmzfARW3LFMQfKztc67KrBTbgyqck5QDLCF8eGwAAAA==)" data-full="media/pantai.webp" data-lc="data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAABwBACdASoUABQAPt1orVEopaQiqAgBEBuJYwAALmOxPGTAHEPECMuPUG480AD+5yiDgqgIVcqa+mavncK8ASWT3q9qwfbbQT9Znpd+0DXzqFMCXX/3vSy5BGPzNuQ/2J7OI83J5ap6b9JtBtBQq6aIpioAebrvNgw8x6IAAAA=" data-cursor="Lihat" aria-label="Perbesar foto. Seseorang berdiri di atas batu karang di tepi pantai saat matahari rendah, menunjuk ke kejauhan."><img class="g" src="media/pantai-640.webp" srcset="media/pantai-640.webp 640w, media/pantai.webp 1400w" sizes="(max-width:699px) 92vw, (max-width:1199px) and (max-aspect-ratio:5/6) 46vw, 23vw" alt="" width="640" height="640" loading="lazy" decoding="async"><img class="c" src="media/pantai-640.webp" srcset="media/pantai-640.webp 640w, media/pantai.webp 1400w" sizes="(max-width:699px) 92vw, (max-width:1199px) and (max-aspect-ratio:5/6) 46vw, 23vw" alt="Seseorang berdiri di atas batu karang di tepi pantai saat matahari rendah, menunjuk ke kejauhan." width="640" height="640" loading="lazy" decoding="async"></button><figcaption><span>Menunjuk ke arah yang belum punya nama.</span><time>2025</time></figcaption></figure>
+    <figure class="ph" data-sp=".06" style="--c:6/span 4;--mt:-6vh"><button class="ph-i" type="button" style="--lq:url(data:image/webp;base64,UklGRt4AAABXRUJQVlA4INIAAADwBQCdASoYACAAPu1qqlEppaOiqAqpMB2JaQAFFrxvrluk2IazjcXeY4VpXdbgTng9d5hz4XXO4AD+9omWSgOzsrvd0+wmskyPPYxxJb+XPKGWQ/997Me8r6cLM6vGD9SSl+xvdTK0bNQa+00UWspzKuA9LTxKbRXo19O8uk4Qx5IVtoDYzJys4m6fIfEICnIVpkeQuNS66gww5kEREg/r2XMR0M5jY4BWZe4+iK1HyWFIuUN2/27Tji5USvZ2musjawAFbFSx5yIK0u8k63kaAAA=)" data-full="media/motor-malam.webp" data-lc="data:image/webp;base64,UklGRuYAAABXRUJQVlA4INoAAADQBQCdASoUABsAPt1cpUyopSOiMAgBEBuJYwDE+NBgtReVo2ZeecZXDe0it/zeYwixS5zzUA64AP7o0EdOwHDrUIQm3Vl/Usvq4yPeOSfzT0r7Dran8Lp3eDnEqmPmIlT/09LCmP4gPkzaHRmEqGf+LtwW2/slTcwpfju+71plo51EyKC9zRjzJMPmftql5VyWLuaAebIKO3axvpHHbGFZYg1JrLkeON9PZ/Wpwolm7Vjhm7dLopufj3Vl1UMF8/GaGOZJPS+Y0r3THtwW8mCGl8M5ZoB4M9AAAA==" data-cursor="Lihat" aria-label="Perbesar foto. Seseorang di atas sepeda motor pada malam hari, gedung bercahaya di belakangnya."><img class="g" src="media/motor-malam-640.webp" srcset="media/motor-malam-640.webp 640w, media/motor-malam.webp 1050w" sizes="(max-width:699px) 45vw, (max-width:1199px) and (max-aspect-ratio:5/6) 46vw, 31vw" alt="" width="640" height="853" loading="lazy" decoding="async"><img class="c" src="media/motor-malam-640.webp" srcset="media/motor-malam-640.webp 640w, media/motor-malam.webp 1050w" sizes="(max-width:699px) 45vw, (max-width:1199px) and (max-aspect-ratio:5/6) 46vw, 31vw" alt="Seseorang di atas sepeda motor pada malam hari, gedung bercahaya di belakangnya." width="640" height="853" loading="lazy" decoding="async"></button><figcaption><span>Kota yang belum tidur.</span><time>2024</time></figcaption></figure>
+    <figure class="ph lo" data-sp=".11" style="--c:11/span 2;--mt:16vh"><button class="ph-i" type="button" style="--lq:url(data:image/webp;base64,UklGRhABAABXRUJQVlA4IAQBAADwBgCdASoYACMAPu1krVAppSQiqrgMATAdiWkACBvOoty+B+9IiqZQojfaQ1Ibdx0UPibTgEwHIa31f5mvVuAAAP6D/kEJEMEN1hApfN+dansftpRNzpJtVY/LhJ07uC/ePKLZxBj6307tIqxAmlucNhFfovY25kkoz2xcqeHhGbPektPcpylggP91jZmcq6hV0b+VBJA+OglWHyXMErJ0Zqkrt58QhLMV/JDYYICOJUSWj+ShiLffMJB6hODAUtnIl57/+cdNIc6qlH6XLiUhAQJQ4QAJ9AdStBxV7ZgQ0mwNOEZv2n9Ahtu8F0eIITR9zE43QY4yqgloOO+JO7K5G7wAAA==)" data-full="media/kopi-lagu-640.webp" data-lc="data:image/webp;base64,UklGRiABAABXRUJQVlA4IBQBAADQBQCdASoUAB4APt1kqU+opSOiKAqpEBuJaACdGaAFQz7t2bpghJ+VxTl1KK77H8GfqqSqTh0AAP7c/YAsWNHItgkP/hE27SCmeHd266SFMtmYlxlm07Ynvwx0UK+kUP4mQRS4DjfCPqOtEe0qfazhSuGjmlMAfJDreuCx83jj8/DFY9CL02v57vAwoNdfoUfuV1D/jSD1ofqJOpvN0ZczPDSw2TyjRrkagqWGMLyTg7SPqwHrPimdc4PGP3eiKpnOiH/FzC3eEzIs87+qizcO5nrPnUJZo+pPkLygGl2u8eYAM4k03fty4wu519wtUs5xP+PIiYqMoDcdLq+RBM8qyOXG9rcFlePSocv98ltaSD9NIAA=" data-cursor="Lihat" aria-label="Perbesar foto. Seseorang di kedai kopi dengan dinding bermotif anyaman."><img class="g" src="media/kopi-lagu-640.webp" alt="" width="640" height="944" loading="lazy" decoding="async"><img class="c" src="media/kopi-lagu-640.webp" alt="Seseorang di kedai kopi dengan dinding bermotif anyaman." width="640" height="944" loading="lazy" decoding="async"></button><figcaption><span>Kopi, lagu, dan sore yang pelan.</span><time>2025</time></figcaption></figure>
+    <a class="m-more" href="https://instagram.com/dafenka" style="--c:2/span 5" target="_blank" rel="noopener">Momen lainnya<br>ada di Instagram<span>instagram.com/dafenka</span></a>
+    <figure class="ph w" data-sp=".09" style="--c:8/span 4;--mt:0"><button class="ph-i" type="button" style="--lq:url(data:image/webp;base64,UklGRgQBAABXRUJQVlA4IPgAAAAQBgCdASoYACAAPu1kqk2ppaQiMAgBMB2JaQAFEoLdy9wbyh29zgaSbYqZPB3UG7CODegOkg7AEAAAyy78pdvxem/8oxXg99+8iFMmwgIjvi57rRZA2D8VlC4LxDuBn06/DNm8se8xg8WDFbux35DrSwS6rGEhaet8PPbN7XT4ELo5yOPVVrKrbX8TRJ4srFgzmaToi11ZOBNacSOpYg+HDDRQaPrVD+I8yX2P7knUhrBnBtE3JmQYLl3Olxqqw40Saaz3906zuqsxZZkG64rOhPITVPbv3h3B+dihyOSpCn6zBSJ2DcQeqydRK6Ssmaa+dxmLoAAAAA==)" data-full="media/kalimba.webp" data-lc="data:image/webp;base64,UklGRjIBAABXRUJQVlA4ICYBAABQBgCdASoUABsAPt1epkyopSOiMAgBEBuJbACdMtNBLb45dgCFKvTTxgNPbZtvqHx2GBT+AGEor/QgAAD4XprhXn54+bufJuUYyt5RhG9tbb5l3JVvi3ADgmqKRHfwHo7JgevG2d68txHZbxWx9C+dvEyMHEEpjrjYSf+yuThmyOuQwF6aZ0iIf9+oTNTF/fCER6CrNw6Zby8Chn8pR8l+a376MHs/tmdAc9/IWXRK3S1Egf05Tk7gy5qvMlK5JkG3K86bpQI3qAk++9I3isOWNc2CZ4qfz5dejAoGxxvNoPIdK62TrLs8WTxJewBAnGuP06VXy5CfB2bzilPD7uO4CiQnrvJfWdlClDyxF/EhAU/5i74UPmU3aTe5VrvRwumfF7lNAAA=" data-cursor="Lihat" aria-label="Perbesar foto. Seseorang duduk di kedai kopi kayu di antara pepohonan."><img class="g" src="media/kalimba-640.webp" srcset="media/kalimba-640.webp 640w, media/kalimba.webp 1050w" sizes="(max-width:699px) 92vw, (max-width:1199px) and (max-aspect-ratio:5/6) 46vw, 31vw" alt="" width="640" height="853" loading="lazy" decoding="async"><img class="c" src="media/kalimba-640.webp" srcset="media/kalimba-640.webp 640w, media/kalimba.webp 1050w" sizes="(max-width:699px) 92vw, (max-width:1199px) and (max-aspect-ratio:5/6) 46vw, 31vw" alt="Seseorang duduk di kedai kopi kayu di antara pepohonan." width="640" height="853" loading="lazy" decoding="async"></button><figcaption><span>Kopi di ketinggian, kalimba di tangan.</span><time>2025</time></figcaption></figure>
+  </div>
+</section>
+
+<section class="road" id="jalan" aria-labelledby="jalanH">
+  
+  <h2 class="road-h" id="jalanH">Pelajaran sepanjang jalan.<br><span>Tidak semua dicatat. Yang ini saya simpan.</span></h2>
+  <div class="road-list" id="road">
+    <button class="ri" type="button" data-t="Pertanyaan pertama yang mengubah banyak hal: bagaimana ini bekerja? Rasa ingin tahu ternyata awal dari segalanya.">Rasa ingin tahu<sup>2016</sup></button>
+    <button class="ri" type="button" data-t="Sesuatu yang saya buat akhirnya berhasil, setelah gagal berkali-kali. Dari situ saya belajar: sabar selalu dibayar.">Sabar selalu dibayar<sup>2019</sup></button>
+    <button class="ri" type="button" data-t="Mulai bekerja, dan belajar bahwa dipercaya lebih berharga daripada terlihat pintar.">Dipercaya<sup>2021</sup></button>
+    <button class="ri" type="button" data-t="Kahade lahir dari rasa penasaran yang tidak selesai. Beberapa hal memang harus dimulai sebelum terasa siap.">Mulai sebelum siap<sup>2023</sup></button>
+    <button class="ri" type="button" data-t="Patepang, bersama rekan pendiri. Tidak ada yang besar yang dibangun sendirian.">Tidak sendirian<sup>2024</sup></button>
+    <button class="ri" type="button" data-t="Halaman ini: tempat menyimpan hal-hal yang ingin saya ingat.">Ruang ini<sup>2026</sup></button>
+  </div>
+  <div class="road-ft">
+    <div class="road-l"><p class="road-cap" id="roadCap" aria-live="polite"></p><button class="tour" id="rTour" type="button" aria-pressed="false"><svg class="pl" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 2.6v10.8L13.2 8z" fill="currentColor"/></svg><svg class="ps" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5h2.6v11H4zM9.4 2.5H12v11H9.4z" fill="currentColor"/></svg><span>Putar perjalanan</span></button></div>
+    <canvas class="road-map" id="roadMap" aria-hidden="true"></canvas>
+    <p class="map-hint" aria-hidden="true">Geser peta untuk pindah tahun</p>
+  </div>
+</section>
+<canvas class="flt" aria-hidden="true"></canvas><canvas class="flt" aria-hidden="true"></canvas><canvas class="flt" aria-hidden="true"></canvas>
+
+<section class="quote" id="akar" aria-label="Pegangan">
+  <div class="q-st">
+    <canvas class="q-cv" id="qPlant" aria-hidden="true"></canvas><p class="q-tip" id="qTip" aria-hidden="true"><b></b><span></span><i></i></p>
+    <p class="q1"><span>Yang bertahan</span><span>jarang dibuat</span><span>terburu-buru.</span></p>
+    <div class="curtain" id="curtain"><canvas class="q-cv" id="qRoots" aria-hidden="true"></canvas><p class="q2"><span>Belajar</span><span>tumbuh</span><span>ke dalam.</span></p></div>
+  </div>
+</section>
+
+<section class="bisik" id="bisik" aria-labelledby="bisikH">
+  <div class="b-lampw" aria-hidden="true"><i class="b-lamp"></i></div>
+  <div class="b-light" aria-hidden="true"></div>
+  <button class="b-cord" id="bCord" type="button" aria-pressed="false" data-cursor="Tarik"><span class="sr">Lampu baca</span><span class="bc-l" aria-hidden="true"></span><span class="bc-k" aria-hidden="true"></span></button>
+  <span class="b-hi" id="bHi" aria-hidden="true"><span class="hi-t">Halo!</span><span class="hi-d"><i></i><i></i><i></i></span></span>
+  <div class="b-intro">
+    <img class="b-face" src="media/potret-200.webp" alt="Potret Dafenka Rythan" width="66" height="66" loading="lazy" decoding="async">
+    <h2 id="bisikH">Bisik<br>ke saya</h2>
+    <p class="b-desc">Tulis surat, lipat, lalu biarkan merpati yang mengantarnya. Pertanyaan, cerita, atau sekadar sapaan. Boleh tanpa nama.</p>
+    <div class="b-prompts" role="group" aria-labelledby="bpL">
+      <div class="bp-h"><span class="bp-l" id="bpL">Butuh pancingan?</span><button type="button" class="bp-sh" id="bpSh"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.8 4.6h2.4c1.5 0 2.4.7 3.1 1.9l1.5 3c.7 1.2 1.6 1.9 3.1 1.9h2.3M1.8 11.4h2.4c1.1 0 1.9-.4 2.5-1.1M9.3 5.7c.6-.7 1.4-1.1 2.5-1.1h2.4M12.3 2.6l2 2-2 2M12.3 9.4l2 2-2 2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Lainnya</button></div>
+      <button type="button" class="bp" data-k="pertanyaan" data-t="Apa yang sedang kamu bangun sekarang?">Lagi bangun apa?</button>
+      <button type="button" class="bp" data-k="pertanyaan" data-t="Lagu apa yang paling sering kamu putar minggu ini?">Lagu minggu ini</button>
+      <button type="button" class="bp" data-k="cerita" data-t="Aku mau cerita sedikit. ">Mau cerita</button>
+      <button type="button" class="bp" data-k="masukan" data-t="Masukan untuk situs ini: ">Masukan situs</button>
+    </div>
+    <div class="b-direct"><small>Atau langsung lewat email:</small><a href="mailto:hi@dafenka.com"><span class="ib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7.5l8 5.5 8-5.5"/></svg></span>hi@dafenka.com</a></div>
+  </div>
+  <div class="desk" id="desk">
+    <form class="paper" id="bForm" action="mailto:hi@dafenka.com" method="post" enctype="text/plain" novalidate aria-label="Surat untuk Dafenka">
+      <svg class="stamp" viewBox="0 0 84 100" aria-hidden="true"><defs><mask id="perf"><rect width="84" height="100" fill="#fff"/><g fill="#000"><circle cx="2" cy="0" r="3.2"/><circle cx="2" cy="100" r="3.2"/><circle cx="10" cy="0" r="3.2"/><circle cx="10" cy="100" r="3.2"/><circle cx="18" cy="0" r="3.2"/><circle cx="18" cy="100" r="3.2"/><circle cx="26" cy="0" r="3.2"/><circle cx="26" cy="100" r="3.2"/><circle cx="34" cy="0" r="3.2"/><circle cx="34" cy="100" r="3.2"/><circle cx="42" cy="0" r="3.2"/><circle cx="42" cy="100" r="3.2"/><circle cx="50" cy="0" r="3.2"/><circle cx="50" cy="100" r="3.2"/><circle cx="58" cy="0" r="3.2"/><circle cx="58" cy="100" r="3.2"/><circle cx="66" cy="0" r="3.2"/><circle cx="66" cy="100" r="3.2"/><circle cx="74" cy="0" r="3.2"/><circle cx="74" cy="100" r="3.2"/><circle cx="82" cy="0" r="3.2"/><circle cx="82" cy="100" r="3.2"/><circle cx="0" cy="2" r="3.2"/><circle cx="84" cy="2" r="3.2"/><circle cx="0" cy="10" r="3.2"/><circle cx="84" cy="10" r="3.2"/><circle cx="0" cy="18" r="3.2"/><circle cx="84" cy="18" r="3.2"/><circle cx="0" cy="26" r="3.2"/><circle cx="84" cy="26" r="3.2"/><circle cx="0" cy="34" r="3.2"/><circle cx="84" cy="34" r="3.2"/><circle cx="0" cy="42" r="3.2"/><circle cx="84" cy="42" r="3.2"/><circle cx="0" cy="50" r="3.2"/><circle cx="84" cy="50" r="3.2"/><circle cx="0" cy="58" r="3.2"/><circle cx="84" cy="58" r="3.2"/><circle cx="0" cy="66" r="3.2"/><circle cx="84" cy="66" r="3.2"/><circle cx="0" cy="74" r="3.2"/><circle cx="84" cy="74" r="3.2"/><circle cx="0" cy="82" r="3.2"/><circle cx="84" cy="82" r="3.2"/><circle cx="0" cy="90" r="3.2"/><circle cx="84" cy="90" r="3.2"/><circle cx="0" cy="98" r="3.2"/><circle cx="84" cy="98" r="3.2"/></g></mask></defs><rect width="84" height="100" fill="#fffaf0" mask="url(#perf)"/><rect x="8" y="8" width="68" height="84" fill="#161616"/><svg x="16" y="31.5" width="52" height="37" viewBox="1030 1170 928 661"><use href="#drPath" color="#f2f2f0"/></svg></svg>
+      <svg class="pmark" viewBox="0 0 124 70" aria-hidden="true"><g fill="none" stroke="#33509a" stroke-width="1.7" opacity=".5"><circle cx="35" cy="35" r="28"/><circle cx="35" cy="35" r="22"/><path d="M68 22c9-7 15 7 24 0s15 7 24 0M68 35c9-7 15 7 24 0s15 7 24 0M68 48c9-7 15 7 24 0s15 7 24 0"/></g><text x="35" y="38.5" text-anchor="middle" font-size="9.5" fill="#33509a" opacity=".6" font-family="Inter Tight,system-ui,sans-serif" id="pmDate">2026</text></svg>
+      <div class="pps" role="group" aria-label="Jenis kertas"><button class="pp" type="button" data-p="garis" aria-label="Kertas bergaris" aria-pressed="true"></button><button class="pp" type="button" data-p="polos" aria-label="Kertas polos" aria-pressed="false"></button><button class="pp" type="button" data-p="kotak" aria-label="Kertas kotak-kotak" aria-pressed="false"></button></div>
+      <p class="p-date" id="pDate">2026</p>
+      <p class="p-sub"><label for="bKind">Perihal:</label> <span class="sel"><select id="bKind" name="perihal"><option value="pertanyaan">pertanyaan</option><option value="cerita">cerita</option><option value="sapaan">sapaan</option><option value="masukan">masukan</option></select></span></p>
+      <p class="p-to">Untuk Dafenka,</p>
+      <label class="sr" for="bMsg">Isi surat</label>
+      <textarea id="bMsg" name="surat" rows="7" maxlength="280" aria-describedby="bErr" placeholder="Tulis suratmu di sini…"></textarea>
+      <p class="p-sal"><span>Salam,</span><span class="inks" role="group" aria-label="Warna tinta"><span class="ink-l" aria-hidden="true">tinta</span><button class="ink" type="button" style="--c:#1f45a8" data-c="#1f45a8" aria-label="Tinta biru" aria-pressed="true"></button><button class="ink" type="button" style="--c:#24211e" data-c="#24211e" aria-label="Tinta hitam" aria-pressed="false"></button><button class="ink" type="button" style="--c:#b3261e" data-c="#b3261e" aria-label="Tinta merah" aria-pressed="false"></button></span></p>
+      <label class="sr" for="bName">Nama pengirim</label>
+      <input id="bName" name="nama" type="text" maxlength="40" autocomplete="off" placeholder="namamu, boleh dikosongkan">
+      <svg class="sig" aria-hidden="true"><path pathLength="1"/></svg>
+      <input class="hp" id="bTrap" name="b_trap" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <span class="cnt" id="bCnt" aria-hidden="true">0/280</span>
+    </form>
+    <div class="d-act" id="dAct">
+      <p class="b-err" id="bErr" aria-live="polite"></p>
+      <button class="b-send arr" id="bSend" type="submit" form="bForm">Lipat dan kirim</button>
+      <button class="b-tool" id="bCopy" type="button" aria-label="Simpan salinan surat sebagai gambar" data-cursor="Simpan salinan" hidden><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3.2v9M6.2 8.6 10 12.4l3.8-3.8"/><path d="M3.6 13.2v2.2c0 .8.6 1.4 1.4 1.4h10c.8 0 1.4-.6 1.4-1.4v-2.2"/></svg></button>
+      <button class="b-tool" id="bToss" type="button" aria-label="Buang kertas ini" data-cursor="Buang kertas" hidden><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.8 5.6h12.4M8 5.4V3.8c0-.5.4-.8.8-.8h2.4c.5 0 .8.3.8.8v1.6M5.4 5.8l.8 10.4c.1.8.7 1.4 1.5 1.4h4.6c.8 0 1.4-.6 1.5-1.4l.8-10.4"/><path d="M8.4 9v5.4M11.6 9v5.4"/></svg></button>
+      <p class="b-note" id="bNote">Suratmu dikirim langsung ke Dafenka.</p>
+      <noscript><p class="b-note">JavaScript sedang mati, jadi tombol kirim akan membuka aplikasi email.</p></noscript>
+    </div>
+    <div class="mail" id="mail" aria-hidden="true">
+      <svg class="env-back" viewBox="0 0 300 190"><rect width="300" height="190" rx="8" fill="#e6dbc6"/><rect x="10" y="10" width="280" height="170" rx="4" fill="#ded2ba"/></svg>
+      <div class="env-flap" id="envFlap"><svg viewBox="0 0 300 122"><path d="M3 2L150 114L297 2Z" fill="#f1e9d9" stroke="#dacdb3" stroke-width="2" stroke-linejoin="round"/></svg></div>
+      <svg class="env-front" id="envFront" viewBox="0 0 300 190"><path d="M0 182V22L150 120L300 22V182A8 8 0 0 1 292 190H8A8 8 0 0 1 0 182Z" fill="#f6efe1"/><path d="M2 186L132 106M298 186L168 106" stroke="#e1d4ba" stroke-width="2"/><path d="M6 30V184H294V30" fill="none" stroke="url(#airm)" stroke-width="8"/></svg>
+      <div class="env-addr" aria-hidden="true"><span class="ea-to">Untuk Dafenka</span><span class="ea-fr" id="eaFr">dari seseorang</span></div>
+      <div class="env-seal" id="envSeal"><svg viewBox="0 0 60 60"><path d="M30 2C38 2 41 6 47 8S58 16 58 24 54 34 56 41 50 54 42 56 34 58 27 58 14 56 9 50 2 41 3 34 0 26 6 14 12 8 22 2Z" fill="#1b1b1b"/><circle cx="30" cy="30" r="19" fill="#272727" stroke="#0c0c0c" stroke-width="2"/><svg x="17" y="21" width="26" height="18" viewBox="1030 1170 928 661"><use href="#drPath" color="#e8e8e4"/></svg></svg></div>
+    </div>
+    <div class="b-hand" id="bHand" hidden>
+      <p class="b-hint" id="bHint" aria-live="polite">Seret amplopnya ke merpati.</p>
+      <button class="b-give" id="bGive" type="button">Serahkan ke merpati</button>
+    </div>
+    <div class="b-done" id="bDone" hidden>
+      <svg class="bd-fly" viewBox="0 0 320 120" aria-hidden="true"><path d="M8 112C80 104 150 72 222 46" fill="none" stroke="#5c5c59" stroke-width="2" stroke-dasharray="1 9" stroke-linecap="round"/><svg x="206" y="0" width="104" height="71" viewBox="-20 0 240 150"><use href="#pgSym"/><g transform="translate(-12.9 60.9) rotate(-12)"><use href="#envSym" width="44" height="30"/></g></svg></svg>
+      <h3 id="bDoneT" tabindex="-1">Merpatinya sudah terbang.</h3>
+      <p id="bDoneP">Sebentar, suratmu sedang diantar.</p>
+      <button class="b-again" id="bAgain" type="button">Tulis surat lagi</button>
+      <button class="b-again" id="bRetry" type="button" hidden>Coba kirim lagi</button>
+    </div>
+  </div>
+</section>
+<div class="sky" id="sky" aria-hidden="true"></div>
+<svg class="sr" aria-hidden="true" focusable="false"><defs>
+<symbol id="pgSym" viewBox="0 0 220 150">
+  <g class="pg-far"><path d="M112 66C116 46 128 28 148 14C154 10 160 8 168 7C164 13 160 17 155 21C163 19 172 19 179 21C173 27 165 31 157 35C164 35 170 37 175 40C161 48 145 57 126 68Z" fill="#d9dee6"/></g>
+  <path d="M168 70L204 63C208 70 208 82 204 89L168 84Z" fill="#e9ecf0"/>
+  <path d="M195 64.7L204 63C208 70 208 82 204 89L195 87.4Z" fill="#9aa5b2"/>
+  <path d="M58 58C70 51 98 52 126 57C148 61 166 66 176 73C166 84 144 92 116 94C90 96 68 90 57 78C52 71 52 63 58 58Z" fill="#f6f7f9"/>
+  <path d="M60 78C72 88 94 93 118 92C140 91 158 86 170 78C160 88 140 95 116 96C92 97 70 91 60 78Z" fill="#dde2e8"/>
+  <path d="M44 52C46 40 56 33 66 35C74 37 79 44 79 52C80 60 72 66 64 66C55 66 45 62 44 52Z" fill="#f6f7f9"/>
+  <path d="M60 59C66 64 74 66 82 64C76 70 66 71 58 67Z" fill="#b9c6c2" opacity=".55"/>
+  <path d="M45.5 49.5C38 50.5 32 52.6 26.5 55.6C33 57.6 39.5 58 46.5 57Z" fill="#e8a45a"/>
+  <ellipse cx="47.6" cy="50.6" rx="3.4" ry="2.4" fill="#fff"/>
+  <circle cx="57" cy="46" r="3" fill="#1b1b1b"/><circle cx="56" cy="45" r=".9" fill="#fff"/>
+  <path d="M98 92l-3 9M106 93l-1.5 9" stroke="#e2907f" stroke-width="3" stroke-linecap="round"/>
+  <g class="pg-near"><path d="M104 68C108 46 122 24 144 9C151 4 159 2 167 1C163 7 159 12 154 16C163 14 173 14 181 16C175 22 166 27 157 31C165 31 173 33 179 36C171 41 159 47 147 51C153 53 159 55 163 59C147 64 129 68 113 71Z" fill="#fff"/>
+  <path d="M144 9C151 4 159 2 167 1C163 7 159 12 154 16C163 14 173 14 181 16C175 22 166 27 157 31C165 31 173 33 179 36C171 41 159 47 147 51C139 44 136 27 144 9Z" fill="#c9d1db" opacity=".55"/>
+  <path d="M118 60C126 52 138 46 150 44M114 52C122 42 132 34 146 28" stroke="#d3dae3" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+</symbol>
+<path id="kMark" fill="currentColor" d="M407.19 523.88L515.8 415.27C527.86 403.21 542.48 394.04 558.59 388.43C574.69 382.82 591.85 380.93 608.78 382.89C617.25 383.87 625.5 385.78 633.54 388.63C649.61 394.32 664.18 403.57 676.18 415.69C688.17 427.8 697.27 442.48 702.79 458.61C703.62 461.02 704.36 463.45 705.02 465.9L756.7 485.97C763.52 488.61 769.19 494.04 772.14 500.74C774.73 506.6 775.21 513.34 773.49 519.51C771.7 525.93 767.53 531.64 761.97 535.31L725.47 559.39C728.96 562.67 731.7 565.27 733.69 567.19C738.27 571.61 742.29 575.63 745.72 579.26C750.02 583.8 753.82 588.13 757.11 592.25C761.06 597.18 764.43 602 767.24 606.71C774.48 618.85 778.35 630.94 778.84 642.97C779.42 657.16 775.32 670.97 766.68 683.78C752.01 705.53 734.83 725.08 715.16 742.43C695.48 759.78 673.93 774.37 650.51 786.2C627.09 798.03 602.56 806.72 576.92 812.26C551.28 817.81 525.35 820.03 499.14 818.93C472.92 817.83 447.27 813.45 422.18 805.78C397.09 798.11 373.38 787.4 351.03 773.65C328.69 759.9 308.43 743.56 290.28 724.63C272.12 705.69 256.64 684.77 243.84 661.87C231.04 638.97 221.33 614.82 214.72 589.44C208.11 564.05 204.8 538.24 204.8 512C204.8 485.76 208.11 459.95 214.72 434.56C221.33 409.18 231.04 385.03 243.84 362.13C256.64 339.23 272.12 318.31 290.28 299.37C308.43 280.44 328.69 264.1 351.03 250.35C373.38 236.6 397.09 225.89 422.18 218.22C447.27 210.55 472.92 206.17 499.14 205.07C525.35 203.97 551.28 206.19 576.92 211.74C602.56 217.28 627.09 225.97 650.51 237.8C673.93 249.63 695.48 264.22 715.16 281.57C734.83 298.92 752.01 318.47 766.68 340.22C770.77 346.28 772.34 353.98 770.94 361.16C769.55 368.34 765.21 374.89 759.14 378.99C753.08 383.08 745.38 384.64 738.2 383.25C731.02 381.85 724.47 377.52 720.37 371.45C708.37 353.65 694.32 337.66 678.22 323.46C662.12 309.27 644.49 297.33 625.33 287.65C606.17 277.97 586.1 270.87 565.12 266.33C544.13 261.79 522.92 259.98 501.47 260.88C480.03 261.77 459.04 265.36 438.51 271.64C417.99 277.91 398.58 286.67 380.3 297.92C362.02 309.17 345.45 322.54 330.59 338.03C315.73 353.53 303.07 370.64 292.6 389.38C282.12 408.12 274.18 427.87 268.77 448.64C263.36 469.42 260.65 490.53 260.65 512C260.65 533.47 263.36 554.58 268.77 575.36C274.18 596.13 282.12 615.88 292.59 634.62C303.07 653.36 315.73 670.47 330.59 685.97C345.45 701.46 362.02 714.83 380.3 726.08C398.58 737.33 417.99 746.09 438.51 752.36C459.04 758.64 480.03 762.23 501.47 763.12C522.92 764.02 544.13 762.21 565.12 757.67C586.1 753.13 606.17 746.03 625.33 736.35C644.49 726.67 662.12 714.73 678.22 700.54C694.32 686.34 708.37 670.35 720.37 652.55C722.24 649.78 723.13 647.52 723.03 645.27C722.79 639.45 716.81 629.96 705.18 617.68C702.32 614.67 698.91 611.24 694.92 607.4C692.44 605.01 688.61 601.38 683.4 596.51C678.4 591.82 674.65 588.28 672.16 585.89C667.88 581.79 664.12 578.05 660.87 574.69C655.86 569.5 652.99 562.33 653.03 555.12C653.08 547.8 656.13 540.57 661.33 535.42C662.63 534.14 664.06 532.98 665.58 531.97L686.07 518.46L670.39 512.37C665.63 510.53 661.4 507.35 658.31 503.3C655.21 499.25 653.25 494.33 652.72 489.26C651.37 476.39 645.58 464.17 636.48 454.97C627.37 445.77 615.22 439.86 602.36 438.37C593.79 437.38 585.1 438.34 576.95 441.18C568.8 444.02 561.4 448.66 555.3 454.76L446.69 563.37C441.51 568.55 434.26 571.55 426.94 571.55C419.62 571.55 412.37 568.55 407.19 563.37C402.02 558.2 399.01 550.94 399.01 543.63C399.01 536.31 402.02 529.05 407.19 523.88ZM620.92 495.24C620.92 509.13 609.66 520.38 595.78 520.38C581.9 520.38 570.65 509.13 570.65 495.24C570.65 481.36 581.9 470.11 595.78 470.11C609.66 470.11 620.92 481.36 620.92 495.24Z"/>
+<g id="pIcon"><rect width="1024" height="1024" rx="229" fill="#61A8DC"/><path d="M333.43 256L294.66 256Q285.11 256 276.29 259.66Q267.47 263.31 260.72 270.06Q253.97 276.81 250.31 285.63Q246.66 294.46 246.66 304Q246.66 313.55 250.31 322.37Q253.97 331.19 260.72 337.94Q267.47 344.7 276.29 348.35Q285.11 352 294.66 352L333.43 352Q338.86 352 343.77 354.34Q349.31 356.99 352.9 361.97Q356.49 366.95 357.25 373.05Q357.92 378.44 356.2 383.59L280.71 610.06Q272.12 635.82 275.47 662.77Q279.25 693.25 297.21 718.17Q315.16 743.09 342.89 756.31Q367.4 768 394.55 768L573.43 768Q591.84 768 609.41 762.48Q627.88 756.68 643.6 745.35Q659.31 734.03 670.66 718.33Q681.45 703.42 687.27 685.95L777.94 413.95Q786.53 388.19 783.19 361.24Q779.41 330.76 761.45 305.84Q743.49 280.92 715.77 267.7Q691.26 256 664.1 256L625.33 256Q615.78 256 606.96 259.66Q598.14 263.31 591.39 270.06Q584.63 276.81 580.98 285.63Q577.33 294.46 577.33 304Q577.33 313.55 580.98 322.37Q584.63 331.19 591.39 337.94Q598.14 344.7 606.96 348.35Q615.78 352 625.33 352L664.1 352Q669.53 352 674.43 354.34Q679.98 356.99 683.57 361.97Q687.16 366.95 687.92 373.05Q688.58 378.44 686.87 383.59L596.2 655.59Q593.75 662.94 587.47 667.47Q581.18 672 573.43 672L394.55 672Q389.12 672 384.22 669.66Q378.68 667.02 375.08 662.04Q371.49 657.05 370.74 650.96Q370.07 645.57 371.79 640.41L447.27 413.95Q455.86 388.19 452.52 361.24Q448.74 330.76 430.78 305.84Q412.82 280.92 385.1 267.7Q360.59 256 333.43 256Z" fill="#FFFFFF"/></g>
+<symbol id="envSym" viewBox="0 0 60 40"><rect x="1" y="1" width="58" height="38" rx="3" fill="#f4ecdc" stroke="#d6c7aa" stroke-width="1.4"/><path d="M2 3L30 22L58 3" fill="none" stroke="#d6c7aa" stroke-width="1.6" stroke-linejoin="round"/><circle cx="30" cy="22" r="4.6" fill="#1f1f1f"/></symbol>
+<pattern id="airm" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="22" height="22" fill="#fbf7ee"/><rect width="6" height="22" fill="#ff6a1a"/><rect x="11" width="6" height="22" fill="#263a78"/></pattern>
+</defs></svg>
+</main>
+<p class="sr" id="srLive" aria-live="polite"></p>
+<dialog class="kbs" id="kbs" aria-labelledby="kbsT"><div class="kbs-in"><h2 id="kbsT">Pintasan keyboard</h2><dl>
+<dt><kbd>M</kbd></dt><dd>Buka atau tutup menu</dd>
+<dt><kbd>B</kbd></dt><dd>Langsung ke Bisik</dd>
+<dt><kbd>J</kbd><kbd>K</kbd></dt><dd>Bagian berikutnya atau sebelumnya</dd>
+<dt><kbd>&larr;</kbd><kbd>&rarr;</kbd></dt><dd>Geser catatan atau foto</dd>
+<dt><kbd>Esc</kbd></dt><dd>Tutup menu, foto, atau jendela ini</dd>
+<dt><kbd>Ctrl</kbd>/<kbd>&#8984;</kbd><kbd>Enter</kbd></dt><dd>Lipat dan kirim surat</dd>
+<dt><kbd>?</kbd></dt><dd>Tampilkan pintasan ini</dd>
+</dl><div class="kbs-ft"><button class="calm-b" id="kbsOn" type="button" aria-pressed="true"><span class="sw" aria-hidden="true"><i></i></span>Pintasan satu huruf</button><button class="kbs-x" id="kbsX" type="button">Tutup</button></div></div></dialog>
+<div class="tpv" id="tpv" aria-hidden="true"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" width="200" height="250" decoding="async"><b class="tpv-c"></b></div>
+<div class="rtn" id="rtn"><span class="rtn-m" id="rtnM"></span><button class="rtn-go" id="rtnGo" type="button"><svg viewBox="0 0 16 16" aria-hidden="true"></svg><span id="rtnT">Kembali</span></button><button class="rtn-x" id="rtnX" type="button" aria-label="Tutup"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button><i class="rtn-bar" aria-hidden="true"></i></div>
+<div class="srail" id="srail" aria-hidden="true"><i></i><i></i><i></i></div>
+<dialog class="shs" id="shs" aria-label="Simpan gambar" aria-describedby="shsT"><div class="shs-in"><img class="shs-img" id="shsImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Pratinjau kartu catatan"><p class="shs-t" id="shsT"></p><div class="shs-act"><button class="shs-go" id="shsGo" type="button">Simpan gambar</button><button class="shs-x" id="shsX" type="button">Tutup</button></div></div></dialog>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-labelledby="lbCap" hidden>
+  <div class="lb-bg" id="lbBg"></div>
+  <figure class="lb-fig" id="lbFig"><img id="lbImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt=""></figure>
+  <div class="lb-th" id="lbTh"><button class="lb-pl" id="lbPl" type="button" aria-pressed="false" aria-label="Putar slideshow"><svg class="pl" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 2.6v10.8L13.2 8z" fill="currentColor"/></svg><svg class="ps" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5h2.6v11H4zM9.4 2.5H12v11H9.4z" fill="currentColor"/></svg></button></div>
+  <div class="lb-bar"><p class="lb-cap"><span id="lbCap"></span><time id="lbYr"></time></p><span class="lb-n" id="lbN"></span></div>
+  <button class="lb-btn lb-x" id="lbX" type="button" aria-label="Tutup foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button class="lb-btn lb-p" id="lbP" type="button" aria-label="Foto sebelumnya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+  <button class="lb-btn lb-nx" id="lbNx" type="button" aria-label="Foto berikutnya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+</div>
+
+<footer class="ft" id="ft">
+  <h2 class="sr">Tautan dan kontak</h2>
+  <div class="ft-top">
+    <a class="ft-logo" href="#top" aria-label="Kembali ke atas"><svg viewBox="1030 1170 928 661" aria-hidden="true"><use href="#drPath"/></svg></a>
+    <nav class="ft-col" aria-label="Jelajahi"><h3>Jelajahi</h3><a href="#siapa">Siapa saya</a><a href="#karya">Karya</a><a href="#catatan">Catatan</a><a href="#momen">Momen</a><a href="#jalan">Jalan</a><a href="#bisik">Bisik</a></nav>
+    <nav class="ft-col stk" aria-label="Ikuti"><h3>Ikuti</h3><a href="https://instagram.com/dafenka" style="--c:#f6f04d;--r:-4deg" target="_blank" rel="noopener">Instagram<span class="stk-i" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a><a href="https://github.com/dafenka" style="--c:#e7a6f7;--r:3deg;--x:14px" target="_blank" rel="noopener">GitHub<span class="stk-i" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a><a href="https://t.me/dafenka" style="--c:#8ec5ff;--r:-2deg;--x:4px" target="_blank" rel="noopener">Telegram<span class="stk-i" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a><a href="https://linkedin.com/in/dafenka" style="--c:#ff6b4a;--r:4deg;--x:18px" target="_blank" rel="noopener">LinkedIn<span class="stk-i" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a></nav>
+    <div class="ft-mail"><h3>Sapa</h3><a href="mailto:hi@dafenka.com">hi@dafenka.com</a><p>Biasanya membalas dalam beberapa hari.</p><button id="copyMail" type="button">Salin email</button></div>
+  </div>
+  <div class="ft-bot"><span>© <span id="ftYr">2026</span> Dafenka Rythan</span><span>Dirancang <span class="nw">pelan-pelan</span> di Bogor<span class="ft-now">, <span class="nw">sekarang pukul <b id="ftTime">--.--</b></span></span></span><a class="ft-up" href="#top">Kembali ke atas<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></div>
+  <div class="ft-word" id="ftWord" aria-hidden="true"><span><span class="fl">d</span><span class="fl">a</span><span class="fl">f</span><span class="fl">e</span><span class="fl">n</span><span class="fl">k</span><span class="fl">a</span></span></div>
+</footer>
 <div class="cur" id="cur" aria-hidden="true"><span class="arr" id="curT">Lihat proyek</span></div>
 <i class="dot" style="background:#f6f04d"></i><i class="dot" style="background:#ff8a4a"></i><i class="dot" style="background:#ff8fb1"></i><i class="dot" style="background:#8ec5ff"></i><i class="dot" style="background:#26d07c"></i>
 
-<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.8/dist/lenis.min.js"></script>
+<script defer src="vendor/lenis-1.3.8.min.js"></script>
 <script type="module">
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
@@ -1480,6 +1508,7 @@ $('#heroGo').addEventListener('click', () => go(scrollY + innerHeight));
   st.addEventListener('click', () => { const on = fine || !st.classList.contains('on'); show(on); clearTimeout(hideT); if (on) hideT = setTimeout(() => show(false), 3400); });
 }
 tick(); setInterval(tick, 15000);
+{ const yr = $('#ftYr'); if (yr) yr.textContent = String(new Date(Date.now() + 7 * 3600e3).getUTCFullYear()); }
 
 /* gulir halus */
 let lenis = null;
@@ -1497,7 +1526,6 @@ const T = 256, TR = 58;
 const DRP = new Path2D($('#drPath').getAttribute('d'));
 const mk = (w, h = w) => { const c = document.createElement('canvas'); c.width = w; c.height = h; return c; };
 function rr(g, x, y, w, h, r) { g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); }
-const circ = (g, x, y, r) => { g.beginPath(); g.arc(x, y, r, 0, TAU); g.fill(); };
 function drMark(g, col, wd) { const s = wd / 928; g.save(); g.translate(128 - wd / 2 - 1030 * s, 128 - 661 * s / 2 - 1170 * s); g.scale(s, s); g.fillStyle = col; g.fill(DRP); g.restore(); }
 const DEFS = [
   { c: '#151515', gl: '#bdbdbd', flat: true, d: g => drMark(g, '#fff', 150) },
@@ -1835,7 +1863,6 @@ function layoutDisc() {
   discEl._transform = discEl._visibility = undefined;
 }
 function drawLove(p, now, dt) {
-  const t = now / 1000;
   const R0 = Math.max(AW, AH) * .95, R1 = Math.hypot(AW, AH) * .62 + 260;
   const e1 = eio(seg(p, 0, .2)), x1 = eio(seg(p, .87, 1));
   let cy = AH / 2, R = 1e9, mode = 0;
@@ -1863,7 +1890,7 @@ function drawLove(p, now, dt) {
   const ma = seg(p, .57, .62) * (1 - seg(p, .96, 1));
   sv(more, 'opacity', ma.toFixed(3)); sv(more, 'visibility', ma > 0 ? '' : 'hidden'); sv(more, 'transform', ex ? `translate3d(0,${ex.toFixed(2)}px,0)` : '');
   let club = false;
-  if (ma > 0) {
+  if (ma > .01) {
     const vin = eo(seg(p, .59, .66)), arm = eio(seg(p, .645, .69)), st = seg(p, .7, .86), n = Math.floor(st * (mobile ? 10 : 16));
     if (n !== lastN) { lastN = n; moreTx.textContent = 'bany' + 'a'.repeat(1 + n) + 'k'; moreW = moreRow.offsetWidth; moreR = parseFloat(getComputedStyle(moreRow).right) || 0; }
     const mdx = st * AW * (mobile ? .03 : .08), mfit = Math.min(1, (AW - moreR + mdx - padPx - 6) / Math.max(1, moreW));
@@ -2024,6 +2051,7 @@ let kGx = 0, kGy = 0;
 const G = STG.find(o => o.el.classList.contains('stg-g'));
 const GZ = { on: false, el: $('#gZoom'), wins: G ? [...G.el.querySelectorAll('.g-win')] : [], z: -1, run: false };
 GZ.img = GZ.wins[0] && GZ.wins[0].querySelector(':scope>img');
+if (G) G.el.addEventListener('focusin', () => requestAnimationFrame(() => { if (!GZ.on) return; measure(); const yz = G.top - vh * .05 + vh * .8 + 2; if (scrollY < yz - 1) jumpNow(yz); }));
 const clr = (el, k) => { el.style[k] = ''; el['_' + k] = ''; };
 const mtx = t => { const m = /matrix\(([^)]+)\)/.exec(t || ''); const v = m ? m[1].split(',').map(Number) : [1, 0, 0, 1, 0, 0]; return { a: v[0], b: v[1], c: v[2], d: v[3], e: v[4], f: v[5] }; };
 /* Game stage: one game fills the stage, then shrinks into its window while the other two slide in. */
@@ -2143,7 +2171,7 @@ addEventListener('resize', () => resize(false));
     if (d >= 2) { sp.innerHTML = `<b class="odo"><span class="sr">${d}</span>${odo(String(d))}</b> hari lagi dibuka untuk umum`; odoSet(sp, cdSeen, false); }
     else if (d === 1) sp.textContent = 'Dibuka untuk umum besok';
     else if (now < LAUNCH + 864e5) sp.textContent = 'Dibuka untuk umum hari ini';
-    else sp.textContent = 'Sudah dibuka untuk umum';
+    else { sp.textContent = 'Sudah dibuka untuk umum'; const bl = $('#ptBell'); if (bl) bl.hidden = true; }
     cd.hidden = false;
   };
   put(); setInterval(put, 36e5);
@@ -2561,7 +2589,7 @@ if (!fine) {
 }
 
 const PVCAP = ['Tentang orang di balik halaman ini.', 'Kahade, Patepang, dan tiga game kecil.', 'Kata-kata yang tidak sempat saya ucapkan di tempat lain.', 'Potongan hari yang saya simpan.', 'Pelajaran sepanjang jalan.', 'Tulis surat, merpati yang mengantar.'];
-let pvK = 0, curK = 0, pvDrawn = false;
+let pvK = 0, curK = 0;
 function showPv(k) { if (k === pvK) return; pvK = k; pvs.forEach((e, i) => e.classList.toggle('on', i === k)); pvCap.textContent = PVCAP[k]; }
 /* the menu marks the same section the header pill names */
 function currentK() {
@@ -2673,11 +2701,22 @@ function lastOffer() {
   if (!d || !CH_ID[d.c] || !(Date.now() - d.t < 21 * 864e5)) return;
   setTimeout(() => { if (scrollY > vh * .2 || menuOpen || lbOn) return; rtnShow('on', 'Lanjutkan dari ' + d.c, () => { measure(); const y = anchorY(CH_ID[d.c]); if (y != null) travel(y, d.c === 'Bisik', true); }, 9000); }, 2400);
 }
+/* after an in-page jump keyboard focus lands on the new place too, so Tab carries on from there */
+function focusAt(id) {
+  const el = document.querySelector(id); if (!el) return;
+  if (!el.hasAttribute('tabindex')) { el.setAttribute('tabindex', '-1'); el.dataset.jump = ''; }
+  el.focus({ preventScroll: true });
+}
 function anchorY(id) {
   if (id === '#top') return 0;
   if (id === '#siapa') return M.intro.top + (M.intro.h - vh) * .97;
   if (id === '#catatan') return M.love.top + M.love.h - vh;
-  const el = document.querySelector(id); return el ? el.getBoundingClientRect().top + scrollY : null;
+  const el = document.querySelector(id); if (!el) return null;
+  const top = el.getBoundingClientRect().top, y = top + scrollY;
+  // the section's first heading stays clear of the fixed header
+  const h = el.querySelector('h2:not(.sr), h3'), hb = hd.getBoundingClientRect().bottom + 14;
+  if (h) { const off = h.getBoundingClientRect().top - top; if (off >= 0 && off < hb) return Math.max(0, y - (hb - off)); }
+  return y;
 }
 document.addEventListener('click', e => {
   const a = e.target.closest && e.target.closest('a[href^="#"]'); if (!a) return;
@@ -2688,24 +2727,26 @@ document.addEventListener('click', e => {
   // from the menu: land while the curtain still covers the page, then the curtain lifts on the place itself
   const fromY = scrollY, fromDk = dark;
   if (fromMenu) { jumpNow(y); pctRoll(y); backOffer(fromY, fromDk, y); } else travel(y, id === '#bisik' || id === '#ft');
+  focusAt(id);
 });
 /* keyboard: M opens the menu, B goes to the letter */
+let keysOn = true; try { keysOn = localStorage.getItem('dafenka-pintasan') !== 'mati'; } catch (_) {}
 addEventListener('keydown', e => {
-  if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey || e.repeat || lbOn) return;
+  if (!keysOn || e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey || e.repeat || lbOn || document.querySelector('dialog[open]')) return;
   const t = e.target; if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
   const k = (e.key || '').toLowerCase();
   if (k === 'm') { e.preventDefault(); setMenu(!menuOpen, true); }
-  else if (k === 'b') { e.preventDefault(); if (menuOpen) setMenu(false); measure(); travel(anchorY('#bisik'), true); }
+  else if (k === 'b') { e.preventDefault(); if (menuOpen) setMenu(false); measure(); travel(anchorY('#bisik'), true); focusAt('#bisik'); }
   else if (k === 'j' || k === 'k') {
     e.preventDefault(); if (menuOpen) setMenu(false); measure();
     const ids = ['#siapa', '#karya', '#catatan', '#momen', '#jalan', '#bisik'], ys = ids.map(i => anchorY(i)), y = scrollY;
-    if (k === 'j') { const i = ys.findIndex(v => v != null && v > y + 12); if (i >= 0) travel(ys[i], ids[i] === '#bisik', true); }
-    else { let i = -1; ys.forEach((v, j) => { if (v != null && v < y - 12) i = j; }); travel(i >= 0 ? ys[i] : 0, i >= 0 && ids[i] === '#bisik', true); }
+    if (k === 'j') { const i = ys.findIndex(v => v != null && v > y + 12); if (i >= 0) { travel(ys[i], ids[i] === '#bisik', true); focusAt(ids[i]); } }
+    else { let i = -1; ys.forEach((v, j) => { if (v != null && v < y - 12) i = j; }); travel(i >= 0 ? ys[i] : 0, i >= 0 && ids[i] === '#bisik', true); focusAt(i >= 0 ? ids[i] : '#top'); }
   }
 });
 /* skip the opening */
 const skipBtn = $('#skipBtn'); let skipOn = false, skipP = -1;
-skipBtn.addEventListener('click', () => { measure(); travel(anchorY('#siapa'), false, true); skipBtn.blur(); });
+skipBtn.addEventListener('click', () => { measure(); travel(anchorY('#siapa'), false, true); focusAt('#siapa'); });
 /* calm motion: remembered on this device, applied after a quiet reload */
 const calmB = $('#calmB');
 calmB.setAttribute('aria-pressed', String(reduce));
@@ -2802,7 +2843,7 @@ if (!reduce) {
   }, { passive: true });
 }
 const CPY = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></svg>';
-function copy(text, btn, label) { return navigator.clipboard.writeText(text).then(() => { btn.lastChild.textContent = 'Tersalin'; btn.classList.add('ok'); buzz(12); }, () => { btn.lastChild.textContent = 'Tidak bisa menyalin'; }).finally(() => setTimeout(() => { btn.lastChild.textContent = label; btn.classList.remove('ok'); }, 1600)); }
+function copy(text, btn, label) { const live = $('#srLive'), say = m => { btn.lastChild.textContent = m; if (live) live.textContent = m; }; return (navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject(new Error('clipboard'))).then(() => { say('Tersalin'); btn.classList.add('ok'); buzz(12); }, () => { say('Tidak bisa menyalin'); }).finally(() => setTimeout(() => { btn.lastChild.textContent = label; btn.classList.remove('ok'); }, 1600)); }
 $$('.note h3').forEach(h => { const mk = document.createElement('span'); mk.className = 'mk'; while (h.firstChild) mk.appendChild(h.firstChild); h.appendChild(mk); });
 $$('.note .copy').forEach(b => { b.innerHTML = CPY; b.append('Salin'); b.addEventListener('click', () => { const n = b.closest('.note'); copy(n.querySelector('h3').textContent, b, 'Salin'); n.classList.add('marked'); clearTimeout(n._mk); n._mk = setTimeout(() => n.classList.remove('marked'), 2200); }); });
 {
@@ -2817,15 +2858,17 @@ $$('.note .copy').forEach(b => { b.innerHTML = CPY; b.append('Salin'); b.addEven
   const ICO = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.36 0l3.18-3.18a4.5 4.5 0 0 0-6.36-6.36L11.5 6.1M14 10a4.5 4.5 0 0 0-6.36 0l-3.18 3.18a4.5 4.5 0 0 0 6.36 6.36l1.68-1.64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>';
   L.forEach(([hid, sec, name]) => {
     const h = document.getElementById(hid); if (!h) return;
+    if (!h.hasAttribute('aria-label')) { const c = h.cloneNode(true); c.querySelectorAll('br').forEach(x => x.replaceWith(' ')); h.setAttribute('aria-label', c.textContent.replace(/\s+/g, ' ').trim()); }
     const b = document.createElement('button'); b.type = 'button'; b.className = 'hl-a'; b.innerHTML = ICO; b.dataset.cursor = 'Salin tautan'; b.setAttribute('aria-label', 'Salin tautan ke bagian ' + name);
     const br = h.querySelector('br'); if (hid === 'jalanH' && br) h.insertBefore(b, br); else h.appendChild(b);
     b.addEventListener('click', () => {
-      if (!navigator.clipboard) return;
+      const no = () => { b.dataset.cursor = 'Tidak bisa disalin'; if (b.matches(':hover')) curT.textContent = 'Tidak bisa disalin'; if (live) live.textContent = 'Tautan tidak bisa disalin.'; setTimeout(() => { b.dataset.cursor = 'Salin tautan'; }, 1600); };
+      if (!navigator.clipboard) { no(); return; }
       navigator.clipboard.writeText('https://dafenka.com/#' + sec).then(() => {
         b.classList.add('ok'); b.dataset.cursor = 'Tautan disalin'; if (b.matches(':hover')) curT.textContent = 'Tautan disalin';
         if (live) live.textContent = 'Tautan ke bagian ' + name + ' disalin.'; buzz(10);
         setTimeout(() => { b.classList.remove('ok'); b.dataset.cursor = 'Salin tautan'; if (b.matches(':hover')) curT.textContent = 'Salin tautan'; }, 1600);
-      }, () => {});
+      }, no);
     });
   });
 }
@@ -3073,7 +3116,7 @@ function rmGo(i) {
 function act(i) {
   if (tourOn && !tourAuto) tourStop();
   if (i === roadI) return; const first = roadI < 0; roadI = i; rmGo(i);
-  items.forEach((el, k) => el.classList.toggle('on', k === i));
+  items.forEach((el, k) => { el.classList.toggle('on', k === i); if (k === i) el.setAttribute('aria-current', 'true'); else el.removeAttribute('aria-current'); });
   const fill = () => { const el = items[i], anim = !first && !reduce; let k = 0; cap.textContent = ''; const b = document.createElement('b'); b.textContent = el.querySelector('sup').textContent + '. '; cap.append(b);
     el.dataset.t.split(/(\s+)/).forEach(x => { if (!x) return; if (/^\s+$/.test(x)) { cap.append(x); return; } const w = document.createElement('span'); w.textContent = x; if (/[A-Za-z]-[A-Za-z]/.test(x)) w.className = 'nw'; if (anim) { w.classList.add('cw'); w.style.setProperty('--d', Math.min(k++ * 34, 900) + 'ms'); } cap.append(w); });
     cap.classList.remove('out'); };
@@ -3120,7 +3163,7 @@ const mail = $('#mail'), envFront = $('#envFront'), sky = $('#sky');
 const BULAN = ['Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni', 'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember'];
 { const d = new Date(); $('#pDate').textContent = d.getDate() + ' ' + BULAN[d.getMonth()] + ' ' + d.getFullYear(); $('#pmDate').textContent = two(d.getDate()) + '.' + two(d.getMonth() + 1) + '.' + String(d.getFullYear()).slice(2); }
 const cnt = () => { const n = bMsg.value.length; bCnt.textContent = n + '/280'; bCnt.style.setProperty('--cp', (n / 2.8).toFixed(1)); bCnt.classList.toggle('warn', n > 250); };
-bMsg.addEventListener('input', () => { cnt(); if (bErr.textContent && bMsg.value.trim()) bErr.textContent = ''; });
+bMsg.addEventListener('input', () => { cnt(); if (bErr.textContent && bMsg.value.trim()) { bErr.textContent = ''; bMsg.removeAttribute('aria-invalid'); } });
 /* the draft stays on this device until it is sent */
 const DRAFT = 'dafenka-bisik-draft';
 try { const d = JSON.parse(localStorage.getItem(DRAFT) || 'null'); if (d) { bMsg.value = String(d.m || '').slice(0, 280); bName.value = String(d.n || '').slice(0, 40); if (d.k && [...bKind.options].some(o => o.value === d.k)) bKind.value = d.k; } } catch (_) {}
@@ -3289,7 +3332,7 @@ function perchBlink() {
 function perchShow() {
   const el = PCH.el; if (!el || PCH.on || paper.hidden || flying) return; PCH.on = true; perchPlace(); el.classList.add('on');
   if (!reduce && el.animate) el.animate([{ opacity: 0, transform: 'translate(-30px,-56px) rotate(-16deg)' }, { opacity: 1, transform: 'translate(0,3px) scale(1.04,.9)', offset: .72 }, { opacity: 1, transform: 'none' }], { duration: 640, easing: 'cubic-bezier(.3,.7,.3,1)' });
-  clearInterval(PCH.idle); PCH.idle = setInterval(() => { if (!PCH.on || document.hidden) return; const r = Math.random(); if (r < .55) perchBlink(); else if (r < .8) { headTo(10, 260); setTimeout(() => headTo(0, 320), 900); } }, 2600);
+  clearInterval(PCH.idle); PCH.idle = setInterval(() => { if (!PCH.on || document.hidden) return; { const pr = PCH.el.getBoundingClientRect(); if (pr.bottom < 0 || pr.top > innerHeight) return; } const r = Math.random(); if (r < .55) perchBlink(); else if (r < .8) { headTo(10, 260); setTimeout(() => headTo(0, 320), 900); } }, 2600);
 }
 function perchOff(quick) {
   const el = PCH.el; if (!el || !PCH.on) return; PCH.on = false; clearInterval(PCH.idle);
@@ -3436,7 +3479,7 @@ async function doneLive() {
   if (r.ok) { post = null; dropDraft(); doneSet('ok'); $('#srLive').textContent = 'Suratmu sudah sampai.'; }
   else { doneSet('fail', r.code); $('#srLive').textContent = 'Suratmu belum terkirim. ' + (FAIL[r.code] || FAIL.server); }
 }
-if (LIVE) { const n = $('#bNote'); if (n) n.textContent = 'Suratmu dikirim langsung ke Dafenka.'; }
+if (!LIVE) { const n = $('#bNote'), q = $('#bDoneP'); if (n) n.innerHTML = 'Di pratinjau Claude ini, surat belum <span class="nw">benar-benar</span> terkirim.'; if (q) q.innerHTML = 'Ini pratinjau di Claude, jadi suratmu belum terkirim ke mana pun. Di dafenka.com nanti, surat akan sampai <span class="nw">sungguhan</span>.'; }
 $('#bRetry').addEventListener('click', () => {
   post = null; bDone.hidden = true; delete bDone.dataset.st;
   paper.style.visibility = ''; paper.hidden = false; dAct.hidden = false; dAct.classList.remove('gone'); bSend.disabled = false;
@@ -3445,7 +3488,7 @@ $('#bRetry').addEventListener('click', () => {
 /* the portrait says hello once the section shows, and again on hover */
 {
   const face = $('.b-face'), hi = $('#bHi'), bs = $('#bisik'); let t = 0;
-  const say = typ => { hi.classList.toggle('typ', typ === true); const r = face.getBoundingClientRect(), sr = bs.getBoundingClientRect(); hi.style.left = (r.right - sr.left - 14).toFixed(0) + 'px'; hi.style.top = (r.top - sr.top - hi.offsetHeight + 10).toFixed(0) + 'px'; hi.classList.add('on'); clearTimeout(t); t = setTimeout(() => hi.classList.remove('on'), typ === true ? 1700 : 2400); };
+  const say = typ => { hi.classList.toggle('typ', typ === true); const r = face.getBoundingClientRect(), sr = bs.getBoundingClientRect(); hi.style.left = (innerWidth <= 899 ? r.left - sr.left : r.right - sr.left - 14).toFixed(0) + 'px'; hi.style.top = (r.top - sr.top - hi.offsetHeight + 10).toFixed(0) + 'px'; hi.classList.add('on'); clearTimeout(t); t = setTimeout(() => hi.classList.remove('on'), typ === true ? 1700 : 2400); };
   if (face && hi && !reduce) bMsg.addEventListener('input', () => { const r = face.getBoundingClientRect(); if (r.bottom > 0 && r.top < innerHeight) say(true); });
   if (face && hi && !reduce) {
     if ('IntersectionObserver' in window) { const io = new IntersectionObserver(es => { if (!es[0].isIntersecting) return; io.disconnect(); setTimeout(say, 350); }, { threshold: .9 }); io.observe(face); }
@@ -3460,7 +3503,7 @@ $('#bRetry').addEventListener('click', () => {
 /* at 280 characters the counter shakes instead of the letter silently refusing */
 bMsg.addEventListener('beforeinput', e => {
   if (!/^insert/.test(e.inputType || '') || bMsg.value.length < 280 || bMsg.selectionStart !== bMsg.selectionEnd) return;
-  buzz(12); bCnt.classList.add('max'); clearTimeout(bCnt._mx); bCnt._mx = setTimeout(() => bCnt.classList.remove('max'), 900);
+  buzz(12); bCnt.classList.add('max'); clearTimeout(bCnt._mx); bCnt._mx = setTimeout(() => bCnt.classList.remove('max'), 900); $('#srLive').textContent = 'Batas 280 karakter tercapai.';
   if (!reduce && bCnt.animate) bCnt.animate([{ transform: 'none' }, { transform: 'translateX(-4px)' }, { transform: 'translateX(4px)' }, { transform: 'translateX(-2px)' }, { transform: 'none' }], { duration: 320 });
 });
 /* the printed lines write themselves the first time the letter comes into view */
@@ -3485,7 +3528,6 @@ paper.addEventListener('submit', () => paper.classList.remove('peek'), true);
   const mark = () => { if (!(bMsg.value.trim() || bName.value.trim())) return; bCnt.classList.remove('saved'); void bCnt.offsetWidth; bCnt.classList.add('saved'); clearTimeout(svH); svH = setTimeout(() => bCnt.classList.remove('saved'), 1400); };
   for (const el of [bMsg, bName]) el.addEventListener('input', () => { clearTimeout(svT); svT = setTimeout(mark, 900); });
 }
-bMsg.addEventListener('keydown', e => { if (e.key === 'Enter' && (e.metaKey || e.ctrlKey)) { e.preventDefault(); paper.requestSubmit(); } });
 $('.p-sal').addEventListener('click', e => { if (!e.target.closest('.inks')) bName.focus(); });
 $$('.bp').forEach(b => b.addEventListener('click', () => {
   if (flying || !bDone.hidden) return; buzz(8);
@@ -3636,7 +3678,7 @@ function staticCopy() {
   });
   return c;
 }
-const bHand = $('#bHand'), bHint = $('#bHint'), bGive = $('#bGive');
+const bHand = $('#bHand'), bGive = $('#bGive');
 const line = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
 line.setAttribute('class', 'sky-line'); line.innerHTML = '<path/>'; sky.insertBefore(line, pg);
 const lineP = line.firstChild;
@@ -3768,8 +3810,8 @@ function send() {
 }
 paper.addEventListener('submit', e => {
   e.preventDefault();
-  if (flying) return;
-  if (!bMsg.value.trim()) { bErr.textContent = 'Tulis dulu isi suratnya, ya.'; bMsg.focus();
+  if (flying || !bDone.hidden) return;
+  if (!bMsg.value.trim()) { bErr.textContent = 'Tulis dulu isi suratnya, ya.'; bMsg.setAttribute('aria-invalid', 'true'); bMsg.focus();
     if (!reduce && paper.animate) paper.animate([{ transform: 'none' }, { transform: 'translateX(-11px) rotate(-.7deg)' }, { transform: 'translateX(9px) rotate(.5deg)' }, { transform: 'translateX(-6px) rotate(-.2deg)' }, { transform: 'translateX(3px)' }, { transform: 'none' }], { duration: 520, easing: 'ease-out', composite: 'add' });
     buzz([18, 40, 18]); return; }
   bErr.textContent = ''; buzz([10, 50, 16]);
@@ -3832,12 +3874,15 @@ if (!reduce) {
 }
 /* ? opens the list of shortcuts */
 {
-  const d = $('#kbs'), x = $('#kbsX');
+  const d = $('#kbs'), x = $('#kbsX'), sw = $('#kbsOn'), kbB = $('#keysB');
+  sw.setAttribute('aria-pressed', String(keysOn));
+  sw.addEventListener('click', () => { keysOn = !keysOn; sw.setAttribute('aria-pressed', String(keysOn)); try { keysOn ? localStorage.removeItem('dafenka-pintasan') : localStorage.setItem('dafenka-pintasan', 'mati'); } catch (_) {} });
   const open = () => { if (d.open || lbOn) return; if (menuOpen) setMenu(false); d.showModal(); if (lenis) lenis.stop(); x.focus(); };
   d.addEventListener('close', () => { if (lenis) lenis.start(); });
+  if (kbB) kbB.addEventListener('click', () => open());
   x.addEventListener('click', () => d.close()); d.addEventListener('click', e => { if (e.target === d) d.close(); });
-  addEventListener('keydown', e => { if (e.key === 'Escape' && d.open) { e.preventDefault(); d.close(); return; } if (e.key !== '?' || e.metaKey || e.ctrlKey || e.altKey) return; const t = e.target; if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return; e.preventDefault(); d.open ? d.close() : open(); });
-  const kb = $('.menu-opt .keys'); if (kb) kb.insertAdjacentHTML('beforeend', '<kbd>?</kbd><span>pintasan</span>');
+  addEventListener('keydown', e => { if (e.key === 'Escape' && d.open) { e.preventDefault(); d.close(); return; } if (e.key !== '?' || e.metaKey || e.ctrlKey || e.altKey || (!keysOn && !d.open)) return; const t = e.target; if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return; e.preventDefault(); d.open ? d.close() : open(); });
+  if (kbB) kbB.insertAdjacentHTML('beforeend', '<kbd>?</kbd><span>pintasan</span>');
 }
 (document.fonts ? document.fonts.ready : Promise.resolve()).then(begin);
 setTimeout(begin, 1400);
@@ -3924,6 +3969,5 @@ function frame(now) {
 }
 requestAnimationFrame(frame);
 </script>
-<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
