@@ -22,7 +22,7 @@ const foto = (m, i, n, awal) => {
 const lain = {
   video: m => `<video controls playsinline preload="${m.sampul ? 'none' : 'metadata'}" src="${berkas(m.berkas)}"${m.sampul ? ` poster="${berkas(m.sampul)}"` : ''}${ukur(m)}${m.alt ? ` aria-label="${aman(m.alt)}"` : ' aria-label="Video"'}></video>`,
   audio: m => `<figure class="suara"${angka(m.durasi) ? ` data-durasi="${Number(m.durasi)}"` : ''}><figcaption>${aman(m.judul || 'Rekaman suara')}${m.durasi ? ` <small>${jam(m.durasi)}</small>` : ''}</figcaption><audio controls preload="none" src="${berkas(m.berkas)}"></audio></figure>`,
-  youtube: m => `<a class="yt" href="https://www.youtube.com/watch?v=${aman(m.video)}" data-yt="${aman(m.video)}" target="_blank" rel="noopener">${m.sampul ? `<img src="${berkas(m.sampul)}"${ukur(m)} alt="" loading="lazy" decoding="async">` : ''}<span class="yt-p" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13L19 12z"/></svg></span><span class="yt-j">${aman(m.judul || 'Putar video')}<small>YouTube</small></span></a>`,
+  youtube: m => `<a class="yt" href="https://www.youtube.com/watch?v=${aman(m.video)}" data-yt="${aman(m.video)}" target="_blank" rel="noopener">${m.sampul ? `<img src="${berkas(m.sampul)}"${ukur(m)} alt="" loading="lazy" decoding="async">` : ''}<span class="yt-p" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13L19 12z"/></svg></span><span class="yt-j"><b>${aman(m.judul || 'Putar video')}</b> <small>YouTube</small></span></a>`,
   tautan: m => {
     let tuan = '';
     try { tuan = new URL(m.url).hostname.replace(/^www\./, ''); } catch { return ''; }

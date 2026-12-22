@@ -168,21 +168,21 @@ dialog::backdrop{background:rgba(13,13,13,.55)}
 .kecil .baris{margin-top:4px}
 #tulis{width:100%;max-width:none;height:100vh;height:100dvh;max-height:none;margin:0}
 #fTulis{display:grid;grid-template-rows:auto minmax(0,1fr) auto;height:100%}
-#fTulis>header{position:relative;display:flex;align-items:center;gap:8px;padding:max(10px,env(safe-area-inset-top)) var(--tepi) 10px calc(var(--tepi) - 10px);border-bottom:1px solid var(--line)}
-#fTulis>header h2{flex:1;font-size:19px}
+#fTulis>.atas-tulis{position:relative;display:flex;align-items:center;gap:8px;padding:max(10px,env(safe-area-inset-top)) var(--tepi) 10px calc(var(--tepi) - 10px);border-bottom:1px solid var(--line)}
+#fTulis>.atas-tulis h2{flex:1;font-size:19px}
 .badan{display:flex;flex-direction:column;gap:10px;overflow-y:auto;overscroll-behavior:contain;padding:20px max(var(--tepi),calc((100% - 660px)/2)) 28px}
 .badan>*{flex:none}
 #tJudul{min-height:0;padding:2px 0;border:0;border-radius:4px;background:none;font:600 30px/1.15 var(--fd);letter-spacing:-.035em}
 #tJudul:focus,#tTeks:focus{outline:0;background:linear-gradient(#bdbdb6,#bdbdb6) 0 100%/100% 1px no-repeat}
 #tTeks{min-height:130px;padding:4px 0;border:0;border-radius:4px;background:none;font-size:18px;line-height:1.55;resize:none;overflow:hidden}
-#fTulis>footer{padding:8px var(--tepi) max(8px,var(--bawah));border-top:1px solid var(--line);background:var(--bg)}
+#fTulis>.alat-tulis{padding:8px var(--tepi) max(8px,var(--bawah));border-top:1px solid var(--line);background:var(--bg)}
 .alat{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:2px;width:min(100%,460px);margin:0 auto}
 .alat button{display:grid;justify-items:center;gap:3px;min-height:52px;padding:6px 2px;border:0;border-radius:14px;background:none;font-size:12.5px;font-weight:500;line-height:1.2}
 .alat svg{width:22px;height:22px}
 .alat [aria-expanded=true]{background:var(--card)}
 @media (hover:hover){.alat button:hover{background:var(--card)}}
-@media (max-width:479px){#tulisJudul{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#fTulis>header .ik{margin-right:auto}#fTulis>header .tbl{padding:0 16px}}
-@media (min-width:760px){#tulis{width:min(100% - 48px,760px);height:min(100dvh - 48px,860px);margin:auto;border-radius:28px;overflow:hidden}#fTulis>header{padding:12px 16px}}
+@media (max-width:479px){#tulisJudul{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#fTulis>.atas-tulis .ik{margin-right:auto}#fTulis>.atas-tulis .tbl{padding:0 16px}}
+@media (min-width:760px){#tulis{width:min(100% - 48px,760px);height:min(100dvh - 48px,860px);margin:auto;border-radius:28px;overflow:hidden}#fTulis>.atas-tulis{padding:12px 16px}}
 .lampiran{display:grid;gap:12px;margin:0;padding:0;list-style:none}
 .lampiran:empty{display:none}
 .lampiran>li{display:grid;grid-template-columns:96px minmax(0,1fr);grid-template-rows:auto 1fr;gap:12px;padding:12px;border-radius:18px;background:var(--putih);box-shadow:0 0 0 1px var(--line)}

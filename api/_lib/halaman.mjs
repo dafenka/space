@@ -63,7 +63,7 @@ ${robot || status !== 200 ? `<meta name="robots" content="${robot || 'noindex'}"
 <header class="atas">
   <a class="cap" href="/" aria-label="Dafenka Rythan, halaman utama"><svg viewBox="1030 1170 928 661" aria-hidden="true"><path fill="currentColor" d="${LOGO}"/></svg></a>
   <nav class="tab" aria-label="Halaman">${tab('kiriman', 'Kiriman')}${tab('bisikan', 'Bisikan')}</nav>
-  <a class="ajak" href="/${gelap ? '?dinding' : ''}#bisik" aria-label="Kirim bisikan">${PANAH}<span class="pjg">Kirim bisikan</span><span class="pdk">Bisik</span></a>
+  <a class="ajak" href="/${gelap ? '?dinding' : ''}#bisik">${PANAH}<span class="pjg">Kirim bisikan</span><span class="pdk">Bisik</span></a>
 </header>
 <main id="isi" tabindex="-1">
 ${isi}

@@ -584,7 +584,6 @@ const catat = () => { clearTimeout(jamSimpan); jamSimpan = setTimeout(simpanNask
 $('#tTeks').addEventListener('input', () => { tinggiTeks(); catat(); });
 $('#tJudul').addEventListener('input', catat);
 $('#tJudul').addEventListener('keydown', e => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); $('#tTeks').focus(); } });
-$('#fTulis').addEventListener('submit', e => e.preventDefault());
 
 const milik = m => [m.data.berkas, m.data.kecil, m.data.sampul].filter(p => p && !naskah.tersimpan.has(p));
 function buangFile(paths) {
