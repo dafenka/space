@@ -2,12 +2,13 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [{ "type": "host", "value": "www.dafenka.com" }],
-      "destination": "https://dafenka.com/:path*",
+      "destination": "https://dafenka.com/$1",
       "permanent": true
     }
   ],
+  "crons": [{ "path": "/api/denyut", "schedule": "23 21 * * *" }],
   "headers": [
     {
       "source": "/(.*)",
