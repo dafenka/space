@@ -717,9 +717,7 @@ for (const b of $$('[data-pilih]')) b.addEventListener('click', () => {
   i.accept = PILIH[b.dataset.pilih];
   i.click();
 });
-$('#pilihMedia').addEventListener('change', async e => {
-  const files = [...e.target.files];
-  e.target.value = '';
+async function tambahBanyak(files) {
   for (const f of files) { // satu per satu supaya memori HP tidak penuh
     try {
       await tambahFile(f, f.name);
@@ -728,6 +726,23 @@ $('#pilihMedia').addEventListener('change', async e => {
     }
     if (!$('#tulis').open) return;
   }
+}
+$('#pilihMedia').addEventListener('change', e => {
+  const files = [...e.target.files];
+  e.target.value = '';
+  tambahBanyak(files);
+});
+/* di laptop, file juga bisa ditempel atau diseret. Di luar lembar tulis, file yang jatuh diabaikan supaya halaman ini tidak tertinggalkan */
+$('#tulis').addEventListener('paste', e => {
+  const files = [...e.clipboardData?.files || []];
+  if (!files.length || e.clipboardData.getData('text/plain')) return;
+  e.preventDefault();
+  tambahBanyak(files);
+});
+for (const n of ['dragover', 'drop']) addEventListener(n, e => {
+  if (!e.dataTransfer?.types.includes('Files')) return;
+  e.preventDefault();
+  if (n === 'drop' && $('#tulis').open && !$('#tanya').open) tambahBanyak([...e.dataTransfer.files]);
 });
 
 /* rekam suara */
