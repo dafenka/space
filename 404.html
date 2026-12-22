@@ -19,12 +19,14 @@ body{min-height:100%;margin:0;display:grid;place-items:center;padding:32px 22px;
 main{width:min(100%,560px)}
 .mark{display:block;width:56px;height:56px;margin:0 0 34px}
 .code{margin:0 0 10px;font-size:13px;letter-spacing:.08em;color:#5f5f5a}
-h1{margin:0 0 14px;font:600 clamp(40px,9vw,72px)/.95 "Bricolage Grotesque","Inter Tight",system-ui,sans-serif;letter-spacing:-.04em}
+h1{margin:0 0 14px;font:600 clamp(40px,9vw,72px)/.95 "Bricolage Grotesque","Inter Tight",system-ui,sans-serif;letter-spacing:-.04em;text-wrap:balance}
 p{margin:0 0 30px;max-width:40ch;font-size:17px;color:#3a3a37}
 a.home{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:99px;background:#0d0d0d;color:#f2f2f0;font-weight:600;font-size:15px;text-decoration:none}
 a.home:hover{background:#2a2a27}
 a.home svg{width:16px;height:16px}
 :focus-visible{outline:2px solid #0d0d0d;outline-offset:3px}
+/* a phone on its side: the whole message fits without scrolling */
+@media (max-height:480px){body{padding:14px 22px}main{width:min(100%,640px);display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:22px;align-items:start}.mark{grid-row:1/span 4;width:48px;height:48px;margin:4px 0 0}.code,h1,p,a.home{grid-column:2;justify-self:start}.code{margin:0 0 4px}h1{margin:0 0 8px;font-size:clamp(28px,11vh,44px)}p{margin:0 0 14px;font-size:16px}}
 </style>
 </head>
 <body>
