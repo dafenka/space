@@ -200,7 +200,7 @@ Semua temuan di bawah sudah diperbaiki.
 6. ~~Keterangan selisih waktu di jam hero hanya muncul saat diarahkan mouse.~~ Diperbaiki di putaran 2 (P7).
 7. CSP masih mengizinkan skrip dan gaya inline (`'unsafe-inline'`), karena seluruh situs ada di satu file. Hash akan rusak setiap kali halaman diperbarui.
 8. Tanggal rilis Patepang (8 Januari 2027, 00.00 WIB) ditulis langsung di kode. Ubah bila jadwalnya bergeser. Putaran 4 menemukan patepang.com menulis tanggalnya belum ditentukan (S138).
-9. Surat uji "Claude (tes)" (`d133b968-…`) masih ada di tabel `bisik`, menunggu konfirmasi untuk dihapus.
+9. ~~Surat uji "Claude (tes)" (`d133b968-…`) masih ada di tabel `bisik`, menunggu konfirmasi untuk dihapus.~~ Sudah dihapus pada 22 Desember 2026 atas izinmu.
 10. ~~Tautan keluar (subdomain game, kahade.id, patepang.com, Instagram, GitHub, Telegram, LinkedIn) tidak bisa saya cek, karena host-host itu diblokir dari lingkungan audit.~~ Di putaran 3, kahade.id, patepang.com, dan ketiga game sudah dicek dan menjawab 200. Instagram, GitHub, Telegram, dan LinkedIn masih belum bisa dicek dari sini, jadi sebaiknya diklik manual sekali.
 11. Saat halaman mulai berjalan ada tugas JavaScript dan layout sekitar 300–400 ms di ponsel (simulasi). Tugas itu sudah ada di versi lama juga. Saya membuktikannya dengan Lighthouse pada versi lama dan baru dengan Lenis aktif di keduanya. Bedanya, dulu tugas itu terjadi sebelum halaman tampil (detik 5,4) sehingga tidak dihitung di Total Blocking Time. Sekarang halaman tampil lebih cepat (detik 1,9 di produksi), jadi tugas yang sama ikut terhitung. Memecah tugas itu butuh merombak animasi gulir, jadi tidak saya kerjakan di audit ini.
 
@@ -523,7 +523,7 @@ Skor performa berubah-ubah antar pengukuran, jadi versi putaran 2 dan 3 saya uku
 
 ### Supaya perbaikan game ikut live
 
-Ketiga game diunggah langsung ke Cloudflare Pages, dan saya tidak punya akses ke sana. Perbaikannya ada di cabang `claude/beautiful-newton-8senso` di repo `dafenka/ludo`, `dafenka/ular-tangga`, dan `dafenka/congklak`.
+Ketiga game diunggah langsung ke Cloudflare Pages, dan saya tidak punya akses ke sana. Perbaikannya ada di `main` di repo `dafenka/ludo`, `dafenka/ular-tangga`, dan `dafenka/congklak`.
 
 1. Buka Cloudflare, Workers & Pages, lalu proyek game-nya.
 2. Buat deployment baru dan unggah isi folder yang tepat: `dist/` untuk ludo (setelah `npm ci` dan `npm run build`), `public/` untuk ular tangga dan congklak (setelah `node scripts/restore-assets.mjs`).
@@ -718,7 +718,7 @@ Unduhannya jauh lebih ringan, tetapi skornya setara. Selisih beberapa poin dan s
 
 ### Daftar temuan: game
 
-Perbaikannya ada di cabang `claude/beautiful-newton-8senso` di repo masing-masing.
+Perbaikannya ada di `main` di repo masing-masing.
 
 #### Ular tangga
 
