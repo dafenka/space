@@ -1,6 +1,15 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "regions": ["dub1"],
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/bisikan", "destination": "/api/bisikan" },
+    { "source": "/kiriman", "destination": "/api/kiriman" },
+    { "source": "/kiriman/:kode", "destination": "/api/kiriman?kode=:kode" }
+  ],
   "redirects": [
+    { "source": "/admin", "destination": "https://admin.dafenka.com/", "permanent": false },
+    { "source": "/admin/(.*)", "destination": "https://admin.dafenka.com/", "permanent": false },
     {
       "source": "/(.*)",
       "has": [{ "type": "host", "value": "www.dafenka.com" }],
@@ -21,12 +30,22 @@
       ]
     },
     {
-      "source": "/(.*)",
+      "source": "/(bisikan|kiriman|kiriman/[^/]+)",
       "has": [{ "type": "host", "value": "dafenka.com" }],
       "headers": [
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://wyrcglvlpvzekqhxieke.supabase.co; media-src 'self'; manifest-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-ancestors 'none'; upgrade-insecure-requests"
+          "value": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' https://wyrcglvlpvzekqhxieke.supabase.co; media-src https://wyrcglvlpvzekqhxieke.supabase.co; font-src 'self'; connect-src https://wyrcglvlpvzekqhxieke.supabase.co; frame-src https://www.youtube-nocookie.com; manifest-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
+        }
+      ]
+    },
+    {
+      "source": "/((?!bisikan$|kiriman$|kiriman/[^/]+$).*)",
+      "has": [{ "type": "host", "value": "dafenka.com" }],
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://wyrcglvlpvzekqhxieke.supabase.co; font-src 'self'; connect-src 'self' https://wyrcglvlpvzekqhxieke.supabase.co; media-src 'self'; manifest-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-ancestors 'none'; upgrade-insecure-requests"
         }
       ]
     },

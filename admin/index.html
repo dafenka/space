@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ruang admin · Dafenka</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f2f2f0">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/ikon/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/ikon/icon-180.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/font/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/font/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/gaya.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<svg class="lambang" aria-hidden="true">
+  <symbol id="i-logo" viewBox="0 0 64 64"><rect width="64" height="64" rx="15" fill="#0d0d0d"/><svg x="11" y="17.2" width="42" height="29.6" viewBox="1030 1170 928 661"><path fill="#f2f2f0" d="M 1281.320312 1189.539062 L 1050 1810.460938 L 1136.179688 1810.460938 L 1337.390625 1270.300781 L 1738.828125 1270.300781 C 1762.5 1270.300781 1774.058594 1278.679688 1778.550781 1285.550781 C 1783.039062 1292.410156 1785.609375 1301.339844 1774.289062 1320.828125 C 1768.320312 1331.101562 1761.121094 1340.898438 1754.601562 1350.980469 L 1386.890625 1350.929688 L 1215.730469 1810.460938 L 1291.570312 1789.898438 C 1469.828125 1741.550781 1636.308594 1629.339844 1756.46875 1485.578125 L 1646.078125 1485.578125 C 1561.320312 1571.53125 1457.980469 1642.21875 1348.359375 1685.769531 L 1443 1431.691406 L 1798.289062 1431.738281 L 1819.769531 1431.738281 C 1850.449219 1431.738281 1863.441406 1442.101562 1867.351562 1448.960938 C 1871.269531 1455.808594 1873.621094 1467.429688 1855.941406 1491.46875 C 1814.160156 1548.300781 1765.890625 1601.140625 1712.800781 1648.601562 L 1681.910156 1676.230469 L 1808.441406 1810.460938 L 1919.410156 1810.460938 L 1796.109375 1679.640625 C 1841.398438 1636.070312 1883.960938 1589.691406 1921.011719 1539.289062 C 1951.230469 1498.179688 1959.679688 1447.789062 1937.488281 1408.921875 C 1919.511719 1377.421875 1886.109375 1359.570312 1847.429688 1353.691406 C 1866.28125 1316.070312 1867 1273.261719 1846.160156 1241.378906 C 1823.929688 1207.359375 1783.21875 1189.539062 1738.828125 1189.539062 L 1281.320312 1189.539062"/></svg></symbol>
+  <symbol id="i-surat" viewBox="0 0 24 24"><path d="M4 6.5h16v11H4zM4.4 7l7.6 6 7.6-6"/></symbol>
+  <symbol id="i-kiriman" viewBox="0 0 24 24"><path d="M5 4.5h14v15H5zM8.5 9h7M8.5 12.5h7M8.5 16h4"/></symbol>
+  <symbol id="i-kunci" viewBox="0 0 24 24"><circle cx="8" cy="15.5" r="4"/><path d="m11 12.7 7.8-7.9M15.6 8l3 3"/></symbol>
+  <symbol id="i-tempel" viewBox="0 0 24 24"><path d="M12 21v-6M7.5 15h9l-1.7-3.4V5.5H9.2v6.1zM8 5.5h8"/></symbol>
+  <symbol id="i-tutupmata" viewBox="0 0 24 24"><path d="M4 4.5 20 20M9.8 6.2A9.8 9.8 0 0 1 12 6c5 0 8.2 4.2 9 6-.4 1-1.4 2.5-3 3.8M6.2 8A12.5 12.5 0 0 0 3 12c.8 1.8 4 6 9 6 1.4 0 2.7-.3 3.8-.8M10.2 10.3a2.5 2.5 0 0 0 3.5 3.5"/></symbol>
+  <symbol id="i-mata" viewBox="0 0 24 24"><path d="M3 12c.8-1.8 4-6 9-6s8.2 4.2 9 6c-.8 1.8-4 6-9 6s-8.2-4.2-9-6z"/><circle cx="12" cy="12" r="2.6"/></symbol>
+  <symbol id="i-balas" viewBox="0 0 24 24"><path d="M6 5v6a4 4 0 0 0 4 4h9M15 11l4 4-4 4"/></symbol>
+  <symbol id="i-hapus" viewBox="0 0 24 24"><path d="M4.5 7h15M9.5 7V4.5h5V7M6.5 7l.9 12.5h9.2L17.5 7M10.3 10.5v5.5M13.7 10.5v5.5"/></symbol>
+  <symbol id="i-ubah" viewBox="0 0 24 24"><path d="m5 19 .8-3.8L16.2 4.8l3 3L8.8 18.2z"/></symbol>
+  <symbol id="i-salin" viewBox="0 0 24 24"><path d="M9 9h10.5v10.5H9zM15 9V4.5H4.5V15H9"/></symbol>
+  <symbol id="i-unduh" viewBox="0 0 24 24"><path d="M12 4.5v10.5M7.5 11l4.5 4.5 4.5-4.5M5 19.5h14"/></symbol>
+  <symbol id="i-luar" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></symbol>
+  <symbol id="i-tambah" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-tutup" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="i-foto" viewBox="0 0 24 24"><path d="M4 5h16v14H4zM4.5 16l4.5-4.5 4 4 2.5-2.5 4 4"/><circle cx="15.5" cy="9" r="1.5"/></symbol>
+  <symbol id="i-video" viewBox="0 0 24 24"><path d="M3.5 6.5h11.5v11H3.5zM15 10.5l5.5-3v9l-5.5-3"/></symbol>
+  <symbol id="i-audio" viewBox="0 0 24 24"><path d="M9 17V5.5l10-2V15"/><circle cx="6.5" cy="17" r="2.5"/><circle cx="16.5" cy="15" r="2.5"/></symbol>
+  <symbol id="i-rekam" viewBox="0 0 24 24"><rect x="9" y="3.5" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v2.5"/></symbol>
+  <symbol id="i-tautan" viewBox="0 0 24 24"><path d="M10 14a3.8 3.8 0 0 0 5.4 0l3-3A3.8 3.8 0 0 0 13 5.6l-1.2 1.2M14 10a3.8 3.8 0 0 0-5.4 0l-3 3A3.8 3.8 0 0 0 11 18.4l1.2-1.2"/></symbol>
+  <symbol id="i-naik" viewBox="0 0 24 24"><path d="M12 19V5M6.5 10.5 12 5l5.5 5.5"/></symbol>
+  <symbol id="i-turun" viewBox="0 0 24 24"><path d="M12 5v14M6.5 13.5 12 19l5.5-5.5"/></symbol>
+  <symbol id="i-segar" viewBox="0 0 24 24"><path d="M19 12a7 7 0 1 1-2.2-5.1M17 3.5v3.7h-3.7"/></symbol>
+</svg>
+
+<p id="muat" class="muat" role="status">Membuka ruang admin…</p>
+<noscript><p class="muat">Ruang admin butuh JavaScript. Nyalakan dulu di pengaturan browser.</p></noscript>
+
+<main id="pintu" class="pintu" hidden>
+  <svg class="cap" aria-hidden="true"><use href="#i-logo"/></svg>
+
+  <form id="fMasuk" hidden>
+    <h1>Ruang admin</h1>
+    <p>Masuk dengan private key yang kamu simpan.</p>
+    <input class="vh" type="text" name="username" autocomplete="username" value="dafenka" tabindex="-1" aria-hidden="true" readonly>
+    <label class="lbl" for="kunci">Private key</label>
+    <span class="isian"><input id="kunci" name="password" type="password" autocomplete="current-password" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="dafenka_…" aria-describedby="kunciGalat" required><button type="button" class="ik" id="lihat" aria-pressed="false" aria-label="Tampilkan private key"><svg aria-hidden="true"><use href="#i-mata"/></svg></button></span>
+    <p id="kunciGalat" class="galat" role="alert"></p>
+    <label class="centang"><input type="checkbox" id="ingat" checked><span>Ingat perangkat ini selama 30 hari</span></label>
+    <div class="baris"><button class="tbl hitam" type="submit">Masuk</button><button class="tbl" type="button" id="pilihFile">Pilih file kunci</button></div>
+    <input id="fileKunci" type="file" accept=".txt,text/plain" hidden>
+    <details class="bantu"><summary>Private key hilang?</summary>
+      <ol>
+        <li>Buka <a href="https://supabase.com/dashboard/project/wyrcglvlpvzekqhxieke/sql/new" target="_blank" rel="noopener">SQL Editor di Supabase</a>, lalu jalankan <code>select private.buat_kode_admin();</code></li>
+        <li>Buka alamat <code>admin.dafenka.com/#siapkan=</code> dan sambung langsung dengan kode yang keluar.</li>
+        <li>Buat private key baru. Kunci lama langsung tidak berlaku dan semua perangkat keluar.</li>
+      </ol>
+    </details>
+  </form>
+
+  <form id="fSiapkan" hidden>
+    <h1>Private key kamu</h1>
+    <p>Kunci ini baru saja dibuat di perangkat ini dan belum dikirim ke mana pun. Siapa pun yang memegangnya bisa masuk, jadi simpan di pengelola sandi atau tempat lain yang hanya kamu yang tahu.</p>
+    <input class="vh" type="text" name="username" autocomplete="username" value="dafenka" tabindex="-1" aria-hidden="true" readonly>
+    <input class="vh" type="password" name="password" id="kunciBaru" autocomplete="new-password" tabindex="-1" aria-hidden="true" readonly>
+    <output id="kunciTeks" class="kunci" aria-label="Private key"></output>
+    <div class="baris"><button class="tbl" type="button" id="salinKunci"><svg aria-hidden="true"><use href="#i-salin"/></svg><span>Salin</span></button><button class="tbl" type="button" id="unduhKunci"><svg aria-hidden="true"><use href="#i-unduh"/></svg><span>Unduh</span></button></div>
+    <label class="centang"><input type="checkbox" id="sudahSimpan"><span>Private key ini sudah kusimpan</span></label>
+    <p id="siapkanGalat" class="galat" role="alert"></p>
+    <div class="baris"><button class="tbl hitam" type="submit">Pakai kunci ini</button></div>
+  </form>
+
+  <div id="belumSiap" hidden>
+    <h1>Ruang admin</h1>
+    <p>Private key-nya belum dibuat. Buka tautan penyiapan yang kamu terima, lalu kunci pertamamu dibuat di sana.</p>
+  </div>
+
+  <div id="tidakTersambung" hidden>
+    <h1>Belum tersambung</h1>
+    <p id="putusSebab"></p>
+    <button class="tbl hitam" type="button" id="cobaLagi">Coba lagi</button>
+  </div>
+</main>
+
+<div id="ruang" hidden>
+  <header class="atas">
+    <a class="lewati" href="#isi">Langsung ke isi</a>
+    <a class="cap-kecil" href="https://dafenka.com/" target="_blank" rel="noopener" aria-label="Buka dafenka.com"><svg aria-hidden="true"><use href="#i-logo"/></svg></a>
+    <nav class="tab" aria-label="Bagian ruang admin">
+      <a href="#bisikan"><svg aria-hidden="true"><use href="#i-surat"/></svg><span>Bisikan</span><b id="lencana" hidden></b></a>
+      <a href="#kiriman"><svg aria-hidden="true"><use href="#i-kiriman"/></svg><span>Kiriman</span></a>
+      <a href="#kunci"><svg aria-hidden="true"><use href="#i-kunci"/></svg><span>Kunci</span></a>
+    </nav>
+    <button class="tbl hitam" type="button" id="tulisBaru"><svg aria-hidden="true"><use href="#i-tambah"/></svg><span>Tulis kiriman</span></button>
+  </header>
+
+  <main id="isi" tabindex="-1">
+    <section id="v-bisikan" aria-labelledby="h-bisikan" hidden>
+      <h1 id="h-bisikan">Bisikan</h1>
+      <div class="saring" role="group" aria-label="Pilih bisikan">
+        <button type="button" data-saring="baru" aria-pressed="false">Baru <b></b></button>
+        <button type="button" data-saring="dinding" aria-pressed="false">Di dinding <b></b></button>
+        <button type="button" data-saring="semua" aria-pressed="false">Semua <b></b></button>
+        <button type="button" class="ik" id="segarkan" aria-label="Muat ulang"><svg aria-hidden="true"><use href="#i-segar"/></svg></button>
+      </div>
+      <div id="surat" class="tumpukan" aria-busy="false"></div>
+      <button type="button" class="tbl lagi" id="suratLagi" hidden>Muat lagi</button>
+    </section>
+
+    <section id="v-kiriman" aria-labelledby="h-kiriman" hidden>
+      <h1 id="h-kiriman">Kiriman</h1>
+      <p class="ket" id="kirimanKet"></p>
+      <div id="kiriman" class="tumpukan" aria-busy="false"></div>
+      <button type="button" class="tbl lagi" id="kirimanLagi" hidden>Muat lagi</button>
+    </section>
+
+    <section id="v-kunci" aria-labelledby="h-kunci" hidden>
+      <h1 id="h-kunci">Kunci</h1>
+      <div class="kotak">
+        <h2>Perangkat yang sedang masuk</h2>
+        <ul id="perangkat" class="daftar"></ul>
+        <div class="baris"><button type="button" class="tbl" id="keluarLain" hidden>Keluarkan yang lain</button><button type="button" class="tbl" id="keluar">Keluar dari perangkat ini</button></div>
+      </div>
+      <div class="kotak">
+        <h2>Private key</h2>
+        <p id="kunciKet"></p>
+        <button type="button" class="tbl" id="gantiKunci">Ganti private key</button>
+      </div>
+      <div class="kotak">
+        <h2>Penyimpanan foto, audio, dan video</h2>
+        <p id="ruangKet"></p>
+        <progress id="ruangBar" max="100" value="0" aria-labelledby="ruangKet"></progress>
+      </div>
+    </section>
+  </main>
+</div>
+
+<dialog id="tulis" aria-labelledby="tulisJudul">
+  <form id="fTulis" method="dialog">
+    <header>
+      <button type="button" class="ik" id="tulisTutup" aria-label="Tutup"><svg aria-hidden="true"><use href="#i-tutup"/></svg></button>
+      <h2 id="tulisJudul">Kiriman baru</h2>
+      <button type="button" class="tbl" id="simpanDraf">Simpan draf</button>
+      <button type="button" class="tbl hitam" id="terbitkan">Terbitkan</button>
+    </header>
+    <div class="badan">
+      <label class="vh" for="tJudul">Judul</label>
+      <input id="tJudul" type="text" maxlength="120" placeholder="Judul, boleh kosong" autocomplete="off">
+      <label class="vh" for="tTeks">Tulisan</label>
+      <textarea id="tTeks" maxlength="5000" rows="5" placeholder="Apa yang mau kamu ceritakan?"></textarea>
+      <ol id="tMedia" class="lampiran" aria-label="Lampiran"></ol>
+      <div id="tRekam" class="rekam" hidden><span class="titik" aria-hidden="true"></span><span id="rekamDetik" role="timer">0:00</span><button type="button" class="tbl hitam" id="rekamSelesai">Selesai</button><button type="button" class="tbl" id="rekamBatal">Batal</button></div>
+      <div id="tTautan" class="tautan" hidden><label class="lbl" for="tAlamat">Tautan YouTube atau halaman lain</label><span class="isian"><input id="tAlamat" type="url" inputmode="url" autocapitalize="off" autocomplete="off" placeholder="https://"><button type="button" class="tbl hitam" id="tautanTambah">Tambah</button></span></div>
+    </div>
+    <footer>
+      <div class="alat" role="group" aria-label="Tambah lampiran">
+        <button type="button" data-pilih="foto"><svg aria-hidden="true"><use href="#i-foto"/></svg>Foto</button>
+        <button type="button" data-pilih="video"><svg aria-hidden="true"><use href="#i-video"/></svg>Video</button>
+        <button type="button" data-pilih="audio"><svg aria-hidden="true"><use href="#i-audio"/></svg>Audio</button>
+        <button type="button" id="rekamMulai"><svg aria-hidden="true"><use href="#i-rekam"/></svg>Rekam</button>
+        <button type="button" id="tautanBuka" aria-expanded="false" aria-controls="tTautan"><svg aria-hidden="true"><use href="#i-tautan"/></svg>Tautan</button>
+      </div>
+    </footer>
+    <input type="file" id="pilihMedia" multiple hidden>
+  </form>
+</dialog>
+
+<dialog id="tanya" class="kecil" aria-labelledby="tanyaJudul" aria-describedby="tanyaIsi">
+  <form method="dialog">
+    <h2 id="tanyaJudul"></h2>
+    <p id="tanyaIsi"></p>
+    <div class="baris" id="tanyaTombol"></div>
+  </form>
+</dialog>
+
+<dialog id="ganti" class="kecil" aria-labelledby="gantiJudul">
+  <form id="fGanti" method="dialog">
+    <h2 id="gantiJudul">Ganti private key</h2>
+    <div id="gantiLama">
+      <p>Masukkan kunci yang sekarang dulu.</p>
+      <label class="lbl" for="kunciLama">Private key sekarang</label>
+      <input id="kunciLama" type="password" autocomplete="current-password" autocapitalize="off" autocorrect="off" spellcheck="false">
+    </div>
+    <div id="gantiBaru" hidden>
+      <p>Simpan kunci baru ini. Begitu dipakai, kunci lama tidak berlaku dan perangkat lain keluar.</p>
+      <output id="gantiTeks" class="kunci" aria-label="Private key baru"></output>
+      <div class="baris"><button class="tbl" type="button" id="gantiSalin"><svg aria-hidden="true"><use href="#i-salin"/></svg><span>Salin</span></button><button class="tbl" type="button" id="gantiUnduh"><svg aria-hidden="true"><use href="#i-unduh"/></svg><span>Unduh</span></button></div>
+      <label class="centang"><input type="checkbox" id="gantiSimpan"><span>Private key baru ini sudah kusimpan</span></label>
+    </div>
+    <p id="gantiGalat" class="galat" role="alert"></p>
+    <div class="baris"><button class="tbl hitam" type="submit" id="gantiLanjut">Lanjut</button><button class="tbl" type="button" id="gantiBatal">Batal</button></div>
+  </form>
+</dialog>
+
+<div id="kabar" role="status"></div>
+</body>
+</html>

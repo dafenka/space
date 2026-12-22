@@ -162,7 +162,7 @@ button.keys:hover{color:var(--ink)}
 .menu:focus{outline:none}
 .menu.open{visibility:visible;transform:none;transition:transform .78s cubic-bezier(.23,1,.32,1)}
 .menu nav{display:grid;justify-items:start}
-.menu nav a{display:block;font-size:clamp(40px,min(7.6vw,10.4vh),108px);font-weight:500;letter-spacing:-.055em;line-height:1.04;text-decoration:none;opacity:0;transform:translateY(36px);transition:transform .4s cubic-bezier(.4,0,1,1),opacity .18s ease-out,color .2s}
+.menu nav a{display:block;font-size:clamp(40px,min(7.6vw,9.2vh),108px);font-weight:500;letter-spacing:-.055em;line-height:1.04;text-decoration:none;opacity:0;transform:translateY(36px);transition:transform .4s cubic-bezier(.4,0,1,1),opacity .18s ease-out,color .2s}
 .menu.open nav a{opacity:1;transform:none;transition:transform .9s cubic-bezier(.22,1,.36,1),opacity .5s ease-out,color .2s;transition-delay:calc(var(--i)*45ms + 110ms),calc(var(--i)*45ms + 110ms),0s}
 .menu.open nav:hover a:not(:hover),.menu.open nav:has(a:focus-visible) a:not(:focus-visible){color:#868681}
 .menu nav a.here::after{content:"";display:inline-block;width:.13em;height:.13em;margin-left:.16em;border-radius:50%;background:currentColor;vertical-align:.55em}
@@ -1191,6 +1191,46 @@ button.st-cd:active{scale:.97}
 .b-done[data-st=wait] .bd-fly>path{animation:bdWait 1s linear infinite}
 @keyframes bdWait{to{stroke-dashoffset:-10}}
 .b-again[hidden]{display:none}
+/* bisik: who may read the letter, the way to the wall, and the secret link to the reply */
+.b-wall{display:inline-flex;align-items:center;gap:7px;min-height:44px;margin:-8px 0 -6px;font-size:15px;font-weight:500;text-underline-offset:4px;text-decoration-thickness:1px;text-decoration-color:#6a6a66;transition:text-decoration-color .18s}
+.b-wall:hover{text-decoration-color:currentColor}
+.b-wall svg{width:14px;height:14px}
+.b-izin{flex-basis:100%;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin-bottom:6px}
+.b-izin>span{font-size:14px;color:#a6a6a1}
+.b-izin label{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:0 17px 0 13px;border:1px solid #3a3a3a;border-radius:99px;color:#c9c9c4;font-size:14.5px;font-weight:500;cursor:pointer;transition:border-color .18s,color .18s}
+.b-izin label:hover{border-color:#888;color:#fff}
+.b-izin input{-webkit-appearance:none;appearance:none;flex:none;box-sizing:border-box;width:16px;height:16px;margin:0;border:1.5px solid #8c8c88;border-radius:50%;cursor:pointer;transition:border-width .15s}
+.b-izin input:checked{border:5px solid #f2f2f0}
+.b-izin label:has(:checked){border-color:#f2f2f0;color:#fff}
+.b-izin label:has(:focus-visible){outline:2px solid #f2f2f0;outline-offset:3px}
+.b-izin label:has(:focus-visible) input{outline:0}
+.b-done .b-kunci{border-color:#f2f2f0;background:#f2f2f0;color:#0d0d0d;font-weight:600}
+.b-done .b-kunci:hover{border-color:#fff;background:#fff}
+.b-done .b-buka{display:inline-flex;align-items:center;min-height:44px;margin:-8px 0 -6px;color:#a6a6a1;font-size:14px;text-underline-offset:4px}
+.b-done .b-buka[hidden]{display:none}
+@media (max-width:899px){.b-wall{grid-column:1/-1;justify-self:start;margin:8px 0 -14px}}
+@media (max-width:479px){.b-izin>span{flex-basis:100%;text-align:center}}
+/* menu: the two pages beside this one */
+.menu-hal{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:10px;margin:-10px 0 -14px;opacity:0;transform:translateY(16px);transition:opacity .18s,transform .4s}
+.menu.open .menu-hal{opacity:1;transform:none;transition:opacity .5s ease-out .36s,transform .9s cubic-bezier(.22,1,.36,1) .36s}
+.menu-hal a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:99px;background:var(--card);font-size:16px;font-weight:500;letter-spacing:-.01em;text-decoration:none;transition:background-color .18s}
+.menu-hal a:hover{background:#d9d9d5}
+@media (max-height:720px){.menu-in{gap:26px;padding-top:84px;padding-bottom:20px}.menu-hal{margin:0 0 -8px}}
+@media (max-height:520px){.menu-in{gap:18px;padding-top:70px;padding-bottom:14px}.menu-hal{flex:none;margin:0}.menu-hal a{min-height:44px}}
+/* momen: the newest posts */
+.kir{position:relative;margin-top:clamp(64px,11vh,130px)}
+.kir[hidden]{display:none}
+.kir-hd{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:0 24px;margin-bottom:18px}
+.kir-hd h3{margin:0;font:500 clamp(28px,2.6vw,42px)/1.05 var(--fd);font-stretch:96%;letter-spacing:-.035em}
+.kir-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,30px)}
+.kir-k{display:grid;align-content:start;gap:4px;text-decoration:none}
+.kir-f{display:grid;aspect-ratio:4/3;margin-bottom:8px;overflow:hidden;border-radius:8px;background:var(--card)}
+.kir-f img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
+.kir-t{align-content:start;padding:clamp(16px,1.6vw,26px);font-size:clamp(17px,1.4vw,21px);font-weight:500;line-height:1.35;letter-spacing:-.015em;overflow-wrap:anywhere}
+.kir-k time{color:#75684f;font:500 23px/1.2 Caveat,"Comic Sans MS",cursive;letter-spacing:0}
+.kir-k b{font:500 clamp(19px,1.5vw,23px)/1.2 var(--fd);font-stretch:96%;letter-spacing:-.025em;overflow-wrap:anywhere}
+@media (hover:hover) and (pointer:fine){.kir-k:hover img{transform:scale(1.03)}.kir-k:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}}
+@media (max-width:699px){.kir-g{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:min(74vw,320px);margin:0 calc(-1*var(--pad));padding:0 var(--pad) 4px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-padding:0 var(--pad);scrollbar-width:none}.kir-g::-webkit-scrollbar{display:none}.kir-k{scroll-snap-align:start}.kir-g:not(:has(:nth-child(2))){grid-auto-columns:100%}}
 /* looping hints rest while they are out of view */
 .hero-go.zz .hg-i i,.st-cd.zz i::after{animation-play-state:paused}
 /* Windows high contrast: keep the letter tools, the switches and the counter visible */
@@ -1210,6 +1250,7 @@ html,body{background:#fff!important;color:#111!important}
 body{opacity:1!important}
 a{color:inherit!important}
 h2,h3{break-after:avoid;break-inside:avoid}
+.b-wall,.b-izin,.kir{display:none!important}
 /* what only works on a screen */
 .bgd,.skip,.hd,.veil,.lewati,.menu,.sky,.tpv,.rtn,.srail,.cur,.dot,.qsel,.lb,dialog,.flt,.mq,canvas,.hero-go,.k-glow,.k-big,.stg-dim,.stg-gap,.disc,.club,.lglow,.more,.q-tip,.b-lampw,.b-light,.b-cord,.b-hi,.b-prompts,.desk,.n-btns,.n-prog,.n-act,.tour,.road-ft,.ft-word,.ft-now,.ft-up,.ft-logo,#copyMail,.hl-a,.st-cd,.st-bell,.g-roll,.g-zoom,.p-vis,.g-vis,.mail,.pch,.tz-tip,.k-note,.cic,.stk-i{display:none!important}
 /* every scene laid flat, in reading order */
@@ -1289,7 +1330,7 @@ h2,h3{break-after:avoid;break-inside:avoid}
 /* the header cannot change colour on its own here, so it stays with the opening instead of riding over the dark scenes */
 .hd{position:absolute;grid-template-columns:1fr auto}
 .gap{width:.28em}
-.stats .stat:first-child,.ft-now,#heroGo,#menuBtn,.st-bell,.st-cd,.g-dice,#copyMail,.note .n-act,.n-btns,.n-prog,.tour,.road-map,.map-hint,.b-prompts,.b-cord,.pps,.inks,.cnt,.cic,.q-cv,.love canvas,#bNote,.mq-c[aria-hidden]{display:none}
+.stats .stat:first-child,.ft-now,#heroGo,#menuBtn,.st-bell,.st-cd,.g-dice,#copyMail,.note .n-act,.n-btns,.n-prog,.tour,.road-map,.map-hint,.b-prompts,.b-cord,.b-izin,.pps,.inks,.cnt,.cic,.q-cv,.love canvas,#bNote,.mq-c[aria-hidden]{display:none}
 .intro,.love,.quote{height:auto}
 .stage,.love-st,.q-st{position:relative;height:auto}
 .hero{position:relative;inset:auto;min-height:100vh;min-height:100svh}
@@ -1352,6 +1393,7 @@ h2,h3{break-after:avoid;break-inside:avoid}
     <div class="pv pv-b"><svg viewBox="-20 0 240 150"><use href="#pgSym"/><g transform="translate(-12.9 60.9) rotate(-12)"><use href="#envSym" width="44" height="30"/></g></svg></div>
     <p class="pv-cap" id="pvCap">Tentang orang di balik halaman ini.</p>
   </div>
+  <div class="menu-hal"><a href="/kiriman">Kiriman</a><a href="/bisikan">Dinding bisikan</a></div>
   <div class="menu-ft"><a href="mailto:hi@dafenka.com">hi@dafenka.com</a><a href="https://instagram.com/dafenka" target="_blank" rel="noopener">Instagram</a><a href="https://github.com/dafenka" target="_blank" rel="noopener">GitHub</a><a href="https://t.me/dafenka" target="_blank" rel="noopener">Telegram</a><a href="https://linkedin.com/in/dafenka" target="_blank" rel="noopener">LinkedIn</a><div class="menu-opt"><button class="calm-b" id="calmB" type="button" aria-pressed="false"><span class="sw" aria-hidden="true"><i></i></span>Gerak tenang</button><button class="share-b" id="shareB" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3M7.5 7.5 12 3l4.5 4.5M5 12v6.5A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5V12"/></svg><span>Bagikan situs</span></button><button class="keys" id="keysB" type="button" aria-haspopup="dialog"><span class="sr">Lihat semua pintasan keyboard: </span><kbd>M</kbd><span>menu</span><kbd>B</kbd><span>bisik</span></button></div></div>
  </div>
 </div>
@@ -1503,6 +1545,10 @@ h2,h3{break-after:avoid;break-inside:avoid}
     <a class="m-more" href="https://instagram.com/dafenka" style="--c:2/span 5" target="_blank" rel="noopener">Momen lainnya<br>ada di Instagram<span>instagram.com/dafenka</span></a>
     <figure class="ph w" data-sp=".09" style="--c:8/span 4;--mt:0"><button class="ph-i" type="button" style="--lq:url(data:image/webp;base64,UklGRgQBAABXRUJQVlA4IPgAAAAQBgCdASoYACAAPu1kqk2ppaQiMAgBMB2JaQAFEoLdy9wbyh29zgaSbYqZPB3UG7CODegOkg7AEAAAyy78pdvxem/8oxXg99+8iFMmwgIjvi57rRZA2D8VlC4LxDuBn06/DNm8se8xg8WDFbux35DrSwS6rGEhaet8PPbN7XT4ELo5yOPVVrKrbX8TRJ4srFgzmaToi11ZOBNacSOpYg+HDDRQaPrVD+I8yX2P7knUhrBnBtE3JmQYLl3Olxqqw40Saaz3906zuqsxZZkG64rOhPITVPbv3h3B+dihyOSpCn6zBSJ2DcQeqydRK6Ssmaa+dxmLoAAAAA==)" data-full="media/kalimba.webp" data-lc="data:image/webp;base64,UklGRjIBAABXRUJQVlA4ICYBAABQBgCdASoUABsAPt1epkyopSOiMAgBEBuJbACdMtNBLb45dgCFKvTTxgNPbZtvqHx2GBT+AGEor/QgAAD4XprhXn54+bufJuUYyt5RhG9tbb5l3JVvi3ADgmqKRHfwHo7JgevG2d68txHZbxWx9C+dvEyMHEEpjrjYSf+yuThmyOuQwF6aZ0iIf9+oTNTF/fCER6CrNw6Zby8Chn8pR8l+a376MHs/tmdAc9/IWXRK3S1Egf05Tk7gy5qvMlK5JkG3K86bpQI3qAk++9I3isOWNc2CZ4qfz5dejAoGxxvNoPIdK62TrLs8WTxJewBAnGuP06VXy5CfB2bzilPD7uO4CiQnrvJfWdlClDyxF/EhAU/5i74UPmU3aTe5VrvRwumfF7lNAAA=" data-cursor="Lihat" aria-label="Perbesar foto. Seseorang duduk di kedai kopi kayu di antara pepohonan."><img class="g" src="media/kalimba-640.webp" srcset="media/kalimba-640.webp 640w, media/kalimba.webp 1050w" sizes="(max-width:699px) 92vw, (max-width:1199px) and (max-aspect-ratio:5/6) 46vw, 31vw" alt="" width="640" height="853" loading="lazy" decoding="async"><img class="c" src="media/kalimba-640.webp" srcset="media/kalimba-640.webp 640w, media/kalimba.webp 1050w" sizes="(max-width:699px) 92vw, (max-width:1199px) and (max-aspect-ratio:5/6) 46vw, 31vw" alt="Seseorang duduk di kedai kopi kayu di antara pepohonan." width="640" height="853" loading="lazy" decoding="async"></button><figcaption><span>Kopi di ketinggian, kalimba di tangan.</span><time>2025</time></figcaption></figure>
   </div>
+  <div class="kir" id="kir" hidden>
+    <div class="kir-hd"><h3>Kiriman terbaru</h3><a class="all" href="/kiriman">Lihat semua</a></div>
+    <div class="kir-g" id="kirG"></div>
+  </div>
 </section>
 
 <section class="road" id="jalan" aria-labelledby="jalanH">
@@ -1541,6 +1587,7 @@ h2,h3{break-after:avoid;break-inside:avoid}
     <img class="b-face" src="media/potret-200.webp" alt="Potret Dafenka Rythan" width="66" height="66" loading="lazy" decoding="async">
     <h2 id="bisikH">Bisik<br>ke saya</h2>
     <p class="b-desc">Tulis surat, lipat, lalu biarkan merpati yang mengantarnya. Pertanyaan, cerita, atau sekadar sapaan. Boleh tanpa nama.</p>
+    <a class="b-wall" href="/bisikan"><span id="bWall">Lihat dinding bisikan</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5l7-7M5.5 4.5h6v6"/></svg></a>
     <div class="b-prompts" role="group" aria-labelledby="bpL">
       <div class="bp-h"><span class="bp-l" id="bpL">Butuh pancingan?</span><button type="button" class="bp-sh" id="bpSh"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.8 4.6h2.4c1.5 0 2.4.7 3.1 1.9l1.5 3c.7 1.2 1.6 1.9 3.1 1.9h2.3M1.8 11.4h2.4c1.1 0 1.9-.4 2.5-1.1M9.3 5.7c.6-.7 1.4-1.1 2.5-1.1h2.4M12.3 2.6l2 2-2 2M12.3 9.4l2 2-2 2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Lainnya</button></div>
       <button type="button" class="bp" data-k="pertanyaan" data-t="Apa yang sedang kamu bangun sekarang?">Lagi bangun apa?</button>
@@ -1569,10 +1616,11 @@ h2,h3{break-after:avoid;break-inside:avoid}
     </form>
     <div class="d-act" id="dAct">
       <p class="b-err" id="bErr" aria-live="polite"></p>
+      <div class="b-izin" role="radiogroup" aria-labelledby="bIzinL"><span id="bIzinL">Siapa yang boleh baca?</span><label><input type="radio" name="boleh-dibaca" value="Dafenka saja" form="bForm" checked>Dafenka saja</label><label><input type="radio" name="boleh-dibaca" value="Semua orang" form="bForm">Semua orang</label></div>
       <button class="b-send arr" id="bSend" type="submit" form="bForm">Lipat dan kirim</button>
       <button class="b-tool" id="bCopy" type="button" aria-label="Simpan salinan surat sebagai gambar" data-cursor="Simpan salinan" hidden><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3.2v9M6.2 8.6 10 12.4l3.8-3.8"/><path d="M3.6 13.2v2.2c0 .8.6 1.4 1.4 1.4h10c.8 0 1.4-.6 1.4-1.4v-2.2"/></svg></button>
       <button class="b-tool" id="bToss" type="button" aria-label="Buang kertas ini" data-cursor="Buang kertas" hidden><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.8 5.6h12.4M8 5.4V3.8c0-.5.4-.8.8-.8h2.4c.5 0 .8.3.8.8v1.6M5.4 5.8l.8 10.4c.1.8.7 1.4 1.5 1.4h4.6c.8 0 1.4-.6 1.5-1.4l.8-10.4"/><path d="M8.4 9v5.4M11.6 9v5.4"/></svg></button>
-      <p class="b-note" id="bNote">Suratmu dikirim langsung ke Dafenka.</p>
+      <p class="b-note" id="bNote">Hanya Dafenka yang bisa membaca suratmu.</p>
       <noscript><p class="b-note">JavaScript sedang mati, jadi tombol kirim akan membuka aplikasi email.</p></noscript>
     </div>
     <div class="mail" id="mail" aria-hidden="true">
@@ -1591,6 +1639,8 @@ h2,h3{break-after:avoid;break-inside:avoid}
       <svg class="bd-fly" viewBox="0 0 320 120" aria-hidden="true"><path d="M8 112C80 104 150 72 222 46" fill="none" stroke="#5c5c59" stroke-width="2" stroke-dasharray="1 9" stroke-linecap="round"/><svg x="206" y="0" width="104" height="71" viewBox="-20 0 240 150"><use href="#pgSym"/><g transform="translate(-12.9 60.9) rotate(-12)"><use href="#envSym" width="44" height="30"/></g></svg></svg>
       <h3 id="bDoneT" tabindex="-1">Merpatinya sudah terbang.</h3>
       <p id="bDoneP">Sebentar, suratmu sedang diantar.</p>
+      <button class="b-again b-kunci" id="bLink" type="button" hidden>Salin tautan rahasia</button>
+      <a class="b-buka" id="bOpen" href="/bisikan" hidden>Buka halamannya</a>
       <button class="b-again" id="bAgain" type="button">Tulis surat lagi</button>
       <button class="b-again" id="bRetry" type="button" hidden>Coba kirim lagi</button>
     </div>
@@ -1649,7 +1699,7 @@ h2,h3{break-after:avoid;break-inside:avoid}
   <h2 class="sr">Tautan dan kontak</h2>
   <div class="ft-top">
     <a class="ft-logo" href="#top" aria-label="Kembali ke atas"><svg viewBox="1030 1170 928 661" aria-hidden="true"><use href="#drPath"/></svg></a>
-    <nav class="ft-col" aria-label="Jelajahi"><h3>Jelajahi</h3><a href="#siapa">Siapa saya</a><a href="#karya">Karya</a><a href="#catatan">Catatan</a><a href="#momen">Momen</a><a href="#jalan">Jalan</a><a href="#bisik">Bisik</a></nav>
+    <nav class="ft-col" aria-label="Jelajahi"><h3>Jelajahi</h3><a href="#siapa">Siapa saya</a><a href="#karya">Karya</a><a href="#catatan">Catatan</a><a href="#momen">Momen</a><a href="#jalan">Jalan</a><a href="#bisik">Bisik</a><a href="/kiriman">Kiriman</a><a href="/bisikan">Dinding bisikan</a></nav>
     <nav class="ft-col stk" aria-label="Ikuti"><h3>Ikuti</h3><a href="https://instagram.com/dafenka" style="--c:#f6f04d;--r:-4deg" target="_blank" rel="noopener">Instagram<span class="stk-i" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a><a href="https://github.com/dafenka" style="--c:#e7a6f7;--r:3deg;--x:14px" target="_blank" rel="noopener">GitHub<span class="stk-i" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a><a href="https://t.me/dafenka" style="--c:#8ec5ff;--r:-2deg;--x:4px" target="_blank" rel="noopener">Telegram<span class="stk-i" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a><a href="https://linkedin.com/in/dafenka" style="--c:#ff6b4a;--r:4deg;--x:18px" target="_blank" rel="noopener">LinkedIn<span class="stk-i" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a></nav>
     <div class="ft-mail"><h3>Sapa</h3><a href="mailto:hi@dafenka.com">hi@dafenka.com</a><p>Biasanya membalas dalam beberapa hari.</p><button id="copyMail" type="button">Salin email</button></div>
   </div>
@@ -3593,13 +3643,20 @@ addEventListener('resize', () => { clearTimeout(sheetRows.t); sheetRows.t = setT
 if (document.fonts) document.fonts.ready.then(() => sheetRows());
 const cnt = () => { sheetRows(); const n = bMsg.value.length; bCnt.textContent = n + '/280'; bCnt.style.setProperty('--cp', (n / 2.8).toFixed(1)); bCnt.classList.toggle('warn', n > 250); };
 bMsg.addEventListener('input', () => { cnt(); if (bErr.textContent && bMsg.value.trim()) { bErr.textContent = ''; bMsg.removeAttribute('aria-invalid'); } });
+/* who may read the letter: the sender decides, and only Dafenka unless they say otherwise */
+const izin = $$('.b-izin input'), semua = () => izin[1].checked; let noteHold = '';
+const noteSet = () => { $('#bNote').textContent = noteHold || (semua() ? 'Kalau dipilih Dafenka, suratmu tampil di dinding bisikan beserta nama yang kamu isi.' : 'Hanya Dafenka yang bisa membaca suratmu.'); };
+izin.forEach(r => r.addEventListener('change', () => { noteHold = ''; noteSet(); saveDraft(); buzz(8); }));
+paper.addEventListener('reset', () => setTimeout(noteSet));
 /* the draft stays on this device until it is sent */
 const DRAFT = 'dafenka-bisik-draft';
 const readDraft = () => { try { return JSON.parse(localStorage.getItem(DRAFT) || 'null'); } catch (_) { return null; } };
-const putDraft = d => { bMsg.value = String(d.m || '').slice(0, 280); bName.value = String(d.n || '').slice(0, 40); if (d.k && [...bKind.options].some(o => o.value === d.k)) bKind.value = d.k; };
+const putDraft = d => { bMsg.value = String(d.m || '').slice(0, 280); bName.value = String(d.n || '').slice(0, 40); if (d.k && [...bKind.options].some(o => o.value === d.k)) bKind.value = d.k; izin[d.u ? 1 : 0].checked = true; noteSet(); };
 { const d = readDraft(); if (d) putDraft(d); }
+/* the wall's own button leads here with the letter already set to be read by everyone */
+if (/[?&]dinding\b/.test(location.search)) { izin[1].checked = true; noteSet(); }
 let inkC = '#1f45a8', syncing = false;
-const saveDraft = () => { if (syncing) return; try { if (bMsg.value.trim() || bName.value.trim()) localStorage.setItem(DRAFT, JSON.stringify({ m: bMsg.value, n: bName.value, k: bKind.value, c: inkC })); else localStorage.removeItem(DRAFT); } catch (_) {} draftDot(); };
+const saveDraft = () => { if (syncing) return; try { if (bMsg.value.trim() || bName.value.trim()) localStorage.setItem(DRAFT, JSON.stringify({ m: bMsg.value, n: bName.value, k: bKind.value, c: inkC, u: semua() ? 1 : 0 })); else localStorage.removeItem(DRAFT); } catch (_) {} draftDot(); };
 const setInk = (c, anim) => { inkC = c; paper.style.setProperty('--ink-c', c); paper.dataset.ink = c === '#24211e' ? 'k' : c === '#b3261e' ? 'r' : 'b'; $$('.ink').forEach(b => { const on = b.dataset.c === c; b.setAttribute('aria-pressed', String(on)); if (on && anim && !reduce && b.animate) b.animate([{ transform: 'none' }, { transform: 'translateY(-4px)' }, { transform: 'none' }], { duration: 380, easing: 'cubic-bezier(.3,1.6,.5,1)' }); }); };
 $$('.ink').forEach(b => b.addEventListener('click', () => { setInk(b.dataset.c, true); buzz(8); saveDraft(); }));
 const putInk = d => { if (d && d.c && $$('.ink').some(b => b.dataset.c === d.c)) setInk(d.c, false); };
@@ -3893,24 +3950,31 @@ $$('.ink').forEach(b => b.addEventListener('click', () => {
   });
 }
 /* ── bisik sungguhan ──
-   The letter goes to Supabase through one function, send_bisik. */
-const BISIK = { url: 'https://wyrcglvlpvzekqhxieke.supabase.co/rest/v1/rpc/send_bisik', key: 'sb_publishable_j5JZtCs4xn3iqkBHhxtrbw_RsmcU9H3' };
+   The letter goes to Supabase through one function, kirim_bisik. */
+const BISIK = { url: 'https://wyrcglvlpvzekqhxieke.supabase.co/rest/v1/rpc/kirim_bisik', key: 'sb_publishable_j5JZtCs4xn3iqkBHhxtrbw_RsmcU9H3' };
 const INK_N = { b: 'biru', k: 'hitam', r: 'merah' };
 let post = null;
+/* every letter has a secret of its own: the reply is read with it, and sending the same letter again does not store it twice */
+let kept = null;
+const secret = d => {
+  const id = JSON.stringify([d.k, d.m, d.n, d.i, d.p, d.u]);
+  if (!kept || kept.id !== id) kept = { id, t: btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(24)))).replace(/\+/g, '-').replace(/\//g, '_') };
+  return kept.t;
+};
 /* the letter still arrives when the tab closes right after the pigeon left: a mark says so, and the next visit does not offer it as unsent */
 const SENT = 'dafenka-bisik-jalan';
-const sentMark = d => { try { if (d) localStorage.setItem(SENT, JSON.stringify({ m: d.m, n: d.n })); else localStorage.removeItem(SENT); } catch (_) {} };
+const sentMark = d => { try { if (d) localStorage.setItem(SENT, JSON.stringify({ m: d.m, n: d.n, r: kept })); else localStorage.removeItem(SENT); } catch (_) {} };
 function postGo() { const job = post; if (!job || job.p) return; sentMark(job.d); job.p = postBisik(job.d).then(r => { sentMark(null); if (r.ok) dropDraft(); job.r = r; return r; }); }
 {
   let s = null; try { s = JSON.parse(localStorage.getItem(SENT) || 'null'); } catch (_) {}
-  if (s) { const n = $('#bNote'), t0 = n.textContent, same = () => bMsg.value.trim() === s.m && bName.value.trim() === s.n;
+  if (s) { const same = () => bMsg.value.trim() === s.m && bName.value.trim() === s.n;
     if (!same()) sentMark(null);
-    else { n.textContent = 'Surat ini sedang diantar waktu halaman ditutup, jadi mungkin sudah sampai.'; bMsg.addEventListener('input', () => { if (same()) return; n.textContent = t0; sentMark(null); }); } }
+    else { kept = s.r || null; noteHold = 'Surat ini sedang diantar waktu halaman ditutup, jadi mungkin sudah sampai.'; noteSet(); bMsg.addEventListener('input', () => { if (same()) return; noteHold = ''; noteSet(); sentMark(null); }); } }
 }
 async function postBisik(d) {
   const ctl = 'AbortController' in window ? new AbortController() : null, t = setTimeout(() => ctl && ctl.abort(), 15000);
   try {
-    const r = await fetch(BISIK.url, { method: 'POST', headers: { 'Content-Type': 'application/json', apikey: BISIK.key }, body: JSON.stringify({ p_kind: d.k, p_body: d.m, p_sender: d.n || null, p_ink: d.i, p_paper: d.p, p_website: d.h || null }), signal: ctl ? ctl.signal : undefined, keepalive: 'inert' in HTMLElement.prototype });
+    const r = await fetch(BISIK.url, { method: 'POST', headers: { 'Content-Type': 'application/json', apikey: BISIK.key }, body: JSON.stringify({ p_kind: d.k, p_body: d.m, p_sender: d.n || null, p_ink: d.i, p_paper: d.p, p_website: d.h || null, p_boleh_tampil: d.u, p_tautan: d.t }), signal: ctl ? ctl.signal : undefined, keepalive: 'inert' in HTMLElement.prototype });
     if (r.ok) return { ok: true };
     let msg = ''; try { const j = await r.json(); msg = (j && j.message) || ''; } catch (_) {}
     return { ok: false, code: /too_many/.test(msg) ? 'pelan' : /full/.test(msg) ? 'penuh' : /^bad_/.test(msg) ? 'isi' : 'server' };
@@ -3922,22 +3986,27 @@ const FAIL = {
   penuh: 'Kotak suratnya sedang penuh untuk hari ini. Coba lagi besok, atau kirim email ke hi@dafenka.com.',
   isi: 'Ada bagian surat yang belum sesuai. Periksa lagi, lalu kirim ulang.',
   jaringan: 'Sambungan internetnya terputus. Periksa koneksimu, lalu coba lagi.',
-  lama: 'Kotak suratnya terlalu lama menjawab. Bisa jadi suratmu sudah sampai, jadi kalau dikirim lagi mungkin tiba dua kali.',
+  lama: 'Kotak suratnya terlalu lama menjawab. Bisa jadi suratmu sudah sampai. Kalau dikirim lagi tanpa diubah, suratnya tidak akan masuk dua kali.',
   server: 'Kotak suratnya sedang bermasalah. Coba lagi sebentar lagi.'
 };
 const failHead = code => code === 'lama' ? 'Belum pasti suratmu sampai.' : 'Suratmu belum terkirim.';
-function doneSet(st, code) {
+function doneSet(st, code, d) {
   const T = $('#bDoneT'), P = $('#bDoneP'); bDone.dataset.st = st;
   if (st === 'wait') { T.textContent = 'Merpatinya masih di jalan.'; P.textContent = 'Sebentar, suratmu sedang diantar.'; }
-  else if (st === 'ok') { T.textContent = 'Suratmu sudah sampai.'; P.textContent = 'Terima kasih sudah menulis. Kalau ingin dibalas, sertakan kontakmu di dalam surat atau kirim email ke hi@dafenka.com.'; }
+  else if (st === 'ok') { T.textContent = 'Suratmu sudah sampai.'; P.textContent = (d.u ? 'Dafenka membacanya dulu sebelum menempelnya di dinding.' : 'Hanya Dafenka yang bisa membacanya.') + ' Balasannya muncul di tautan rahasia suratmu, jadi simpan tautannya sebelum halaman ini ditutup.'; $('#bOpen').href = '/bisikan#balas=' + d.t; }
   else { T.textContent = failHead(code); P.textContent = (FAIL[code] || FAIL.server) + ' Tulisanmu masih tersimpan.'; }
-  $('#bAgain').hidden = st !== 'ok'; $('#bRetry').hidden = st !== 'fail';
+  $('#bAgain').hidden = $('#bLink').hidden = $('#bOpen').hidden = st !== 'ok'; $('#bRetry').hidden = st !== 'fail';
 }
+$('#bLink').addEventListener('click', async e => {
+  const b = e.currentTarget, t0 = 'Salin tautan rahasia';
+  try { await navigator.clipboard.writeText($('#bOpen').href); b.textContent = 'Tautan tersalin'; tell('Tautan tersalin.'); buzz(10); } catch (_) { b.textContent = 'Tidak bisa disalin'; tell('Tautan tidak bisa disalin. Buka halamannya, lalu simpan alamatnya.'); }
+  clearTimeout(b._say); b._say = setTimeout(() => { b.textContent = t0; }, 2200);
+});
 async function doneLive(here) {
   const job = post; if (!job) return; postGo(); const had = !!job.r;
   if (!had) { doneSet('wait'); doneSee(here); }
   const r = job.r || await job.p; if (job !== post) return;
-  if (r.ok) { post = null; dropDraft(); doneSet('ok'); tell('Suratmu sudah sampai.'); }
+  if (r.ok) { post = kept = null; dropDraft(); doneSet('ok', '', job.d); tell('Suratmu sudah sampai.'); }
   else { doneSet('fail', r.code); tell(failHead(r.code) + ' ' + (FAIL[r.code] || FAIL.server)); }
   doneSee(had ? here : null);
 }
@@ -4322,7 +4391,8 @@ paper.addEventListener('submit', e => {
     if (!reduce && paper.animate) paper.animate([{ transform: 'none' }, { transform: 'translateX(-11px) rotate(-.7deg)' }, { transform: 'translateX(9px) rotate(.5deg)' }, { transform: 'translateX(-6px) rotate(-.2deg)' }, { transform: 'translateX(3px)' }, { transform: 'none' }], { duration: 520, easing: 'ease-out', composite: 'add' });
     buzz([18, 40, 18]); return; }
   bErr.textContent = ''; buzz([10, 50, 16]);
-  post = { r: null, p: null, d: { k: bKind.value, m: bMsg.value.trim(), n: bName.value.trim(), i: INK_N[paper.dataset.ink] || 'biru', p: paper.dataset.pp || 'garis', h: ($('#bTrap') || {}).value || '' } };
+  post = { r: null, p: null, d: { k: bKind.value, m: bMsg.value.trim(), n: bName.value.trim(), i: INK_N[paper.dataset.ink] || 'biru', p: paper.dataset.pp || 'garis', h: ($('#bTrap') || {}).value || '', u: semua() } };
+  post.d.t = secret(post.d);
   if (reduce) { finish(); return; }
   send();
 });
@@ -4378,6 +4448,25 @@ if (!reduce) {
     clearTimeout(b._say); b._say = setTimeout(() => { lab.textContent = 'Bagikan situs'; b.classList.remove('ok'); }, 1600);
   });
 }
+/* the newest posts from /kiriman and the number of letters on the wall. The posts only appear while their place is still below the window and the page is at rest, so nothing on the screen moves */
+addEventListener('load', async () => {
+  let d; try { const r = await fetch('/api/cuplikan'); if (!r.ok) return; d = await r.json(); } catch (_) { return; }
+  if (d.bisikan > 0) $('#bWall').textContent = `Baca ${d.bisikan} surat di dinding bisikan`;
+  const kir = $('#kir'), grid = $('#momen .m-grid'), day = new Intl.DateTimeFormat('id-ID', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' }), jenis = { audio: 'Suara', video: 'Video', youtube: 'Video' };
+  if (!d.kiriman.length) return;
+  for (const k of d.kiriman) {
+    const a = document.createElement('a'), f = document.createElement('span'), t = document.createElement('time');
+    a.className = 'kir-k'; a.href = '/kiriman/' + k.kode; f.className = 'kir-f';
+    if (k.gambar) { const i = new Image(); i.alt = ''; i.loading = 'lazy'; i.decoding = 'async'; i.onload = i.onerror = () => i.classList.add('ld'); i.src = k.gambar; f.append(i); } else { f.classList.add('kir-t'); f.textContent = k.teks || jenis[k.jenis] || k.judul; }
+    t.dateTime = k.terbit_at; t.textContent = day.format(new Date(k.terbit_at)) + (jenis[k.jenis] ? ', ' + jenis[k.jenis].toLowerCase() : '');
+    a.append(f, t);
+    if (k.judul) { const b = document.createElement('b'); b.textContent = k.judul; a.append(b); }
+    $('#kirG').append(a);
+  }
+  let w = 0;
+  const show = () => { clearTimeout(w); w = setTimeout(() => { if (grid.getBoundingClientRect().bottom < innerHeight) return; kir.hidden = false; removeEventListener('scroll', show); }, 260); };
+  addEventListener('scroll', show, { passive: true }); show();
+});
 /* ? opens the list of shortcuts */
 {
   const d = $('#kbs'), x = $('#kbsX'), sw = $('#kbsOn'), kbB = $('#keysB');
