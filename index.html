@@ -51,7 +51,7 @@ html{-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
 html.lenis,html.lenis body{height:auto}
 .lenis.lenis-smooth{scroll-behavior:auto!important}
 .lenis.lenis-stopped{overflow:clip}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 "Inter Tight",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:-.01em;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 "Inter Tight",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:-.01em;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:clip;text-rendering:optimizeLegibility}
 .js body{opacity:0}
 .js.loaded body{opacity:1;transition:opacity .8s ease}
 .js::after{content:"";position:fixed;inset:0;z-index:100;pointer-events:none;background:#f2f2f0 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='1000 1140 988 721'%3E%3Cpath d='M 1281.320312 1189.539062 L 1050 1810.460938 L 1136.179688 1810.460938 L 1337.390625 1270.300781 L 1738.828125 1270.300781 C 1762.5 1270.300781 1774.058594 1278.679688 1778.550781 1285.550781 C 1783.039062 1292.410156 1785.609375 1301.339844 1774.289062 1320.828125 C 1768.320312 1331.101562 1761.121094 1340.898438 1754.601562 1350.980469 L 1386.890625 1350.929688 L 1215.730469 1810.460938 L 1291.570312 1789.898438 C 1469.828125 1741.550781 1636.308594 1629.339844 1756.46875 1485.578125 L 1646.078125 1485.578125 C 1561.320312 1571.53125 1457.980469 1642.21875 1348.359375 1685.769531 L 1443 1431.691406 L 1798.289062 1431.738281 L 1819.769531 1431.738281 C 1850.449219 1431.738281 1863.441406 1442.101562 1867.351562 1448.960938 C 1871.269531 1455.808594 1873.621094 1467.429688 1855.941406 1491.46875 C 1814.160156 1548.300781 1765.890625 1601.140625 1712.800781 1648.601562 L 1681.910156 1676.230469 L 1808.441406 1810.460938 L 1919.410156 1810.460938 L 1796.109375 1679.640625 C 1841.398438 1636.070312 1883.960938 1589.691406 1921.011719 1539.289062 C 1951.230469 1498.179688 1959.679688 1447.789062 1937.488281 1408.921875 C 1919.511719 1377.421875 1886.109375 1359.570312 1847.429688 1353.691406 C 1866.28125 1316.070312 1867 1273.261719 1846.160156 1241.378906 C 1823.929688 1207.359375 1783.21875 1189.539062 1738.828125 1189.539062 L 1281.320312 1189.539062' fill='%230d0d0d' fill-opacity='0' stroke='%230d0d0d' stroke-width='12' stroke-linejoin='round' pathLength='1' stroke-dasharray='1' stroke-dashoffset='1'%3E%3Canimate attributeName='stroke-dashoffset' values='1%3B0' dur='1.2s' fill='freeze' calcMode='spline' keyTimes='0%3B1' keySplines='.55 0 .2 1'/%3E%3Canimate attributeName='fill-opacity' values='0%3B1' begin='1s' dur='.45s' fill='freeze'/%3E%3C/path%3E%3C/svg%3E") center/76px auto no-repeat;opacity:0;visibility:hidden}
@@ -258,7 +258,7 @@ button.keys:hover{color:var(--ink)}
 .sec-hd h2{grid-row:1;margin:0;font-size:clamp(44px,calc(24px + 3.3vw),70px);line-height:1;font-weight:500;letter-spacing:-.05em}
 .yr{grid-row:1;grid-column:2;justify-self:start;font-size:13.5px;color:var(--mute)}
 .sec-hd .all{grid-row:1;grid-column:2;justify-self:end}
-.all{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.28em;text-decoration-color:color-mix(in srgb,currentColor 35%,transparent);font-size:13.5px;display:inline-flex;align-items:center;text-decoration:none;min-height:44px;transition:color .18s}
+.all{font-size:13.5px;display:inline-flex;align-items:center;text-decoration:none;min-height:44px;transition:color .18s}
 .all:hover{color:inherit}
 .sec-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,520px);margin:24px 0 0}
 .sec-in p{grid-column:2;margin:0;font-size:clamp(18px,calc(14.6px + .52vw),22px);line-height:1.3;font-weight:500;letter-spacing:-.02em}
@@ -527,13 +527,13 @@ button.keys:hover{color:var(--ink)}
 .paper textarea{height:calc(var(--lh) * 7);overflow:hidden}
 .paper input{height:var(--lh)}
 .p-sal{cursor:text}
-.paper ::placeholder{color:#b6a98f;opacity:1}
+.paper ::placeholder{color:#8a7a5e;opacity:1}
 .paper :focus-visible,.bisik .paper :focus-visible{outline:2px dashed var(--ink-c);outline-offset:3px;border-radius:4px}
 .paper .ta{display:block;height:calc(var(--lh) * 7);overflow:hidden;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--ink-c)}
 .paper .in{display:block;height:var(--lh);color:var(--ink-c)}
 .paper .sv{color:var(--ink-c);padding:0 24px 0 4px}
-.cnt{position:absolute;right:var(--pr);bottom:16px;font-size:.7em;line-height:var(--lh);color:#b6a98f;font-variant-numeric:tabular-nums}
-.cnt.warn{color:#d1471d}
+.cnt{position:absolute;right:var(--pr);bottom:16px;font-size:.7em;line-height:var(--lh);color:#7a6d57;font-variant-numeric:tabular-nums}
+.cnt.warn{color:#b8400f}
 .stamp{position:absolute;top:22px;right:24px;width:clamp(60px,6.6vw,84px);height:auto;transform:rotate(4deg);filter:drop-shadow(0 2px 2px rgba(0,0,0,.2))}
 .pmark{position:absolute;top:74px;right:clamp(54px,7vw,92px);width:clamp(92px,9.6vw,122px);height:auto;transform:rotate(-10deg);pointer-events:none}
 .d-act{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 18px;width:min(100%,560px);transition:opacity .4s}
@@ -1117,6 +1117,92 @@ button.st-cd:active{scale:.97}
 .b-done[data-st=wait] .bd-fly>path{animation:bdWait 1s linear infinite}
 @keyframes bdWait{to{stroke-dashoffset:-10}}
 .b-again[hidden]{display:none}
+/* looping hints rest while they are out of view */
+.hero-go.zz .hg-i i,.st-cd.zz i::after{animation-play-state:paused}
+/* Windows high contrast: keep the letter tools, the switches and the counter visible */
+@media (forced-colors:active){.calm-b .sw{forced-color-adjust:none;box-sizing:border-box;background:Canvas;border:1px solid ButtonText}.calm-b .sw i{left:2px;top:2px;background:ButtonText;box-shadow:none}.calm-b[aria-pressed=true] .sw{background:Highlight;border-color:Highlight}.calm-b[aria-pressed=true] .sw i{background:HighlightText}.ink::before,.pp::before{forced-color-adjust:none;box-shadow:0 0 0 1px CanvasText}.ink[aria-pressed=true]::before,.pp[aria-pressed=true]::before{box-shadow:0 0 0 2px Canvas,0 0 0 4px Highlight}.cnt::before{forced-color-adjust:none;background:conic-gradient(CanvasText calc(var(--cp) * 1%),GrayText 0)}.tz-tip{border:1px solid CanvasText}}
+/* printing: the scroll scenes laid flat into a readable document */
+@media print{
+@page{size:A4;margin:14mm 13mm}
+*,*::before,*::after{animation:none!important;transition:none!important;will-change:auto!important}
+html,body{background:#fff!important;color:#111!important}
+body{opacity:1!important}
+a{color:inherit!important}
+h2,h3{break-after:avoid;break-inside:avoid}
+/* what only works on a screen */
+.bgd,.skip,.hd,.veil,.lewati,.menu,.sky,.tpv,.rtn,.srail,.cur,.dot,.qsel,.lb,dialog,.flt,.mq,canvas,.hero-go,.k-glow,.k-big,.stg-dim,.stg-gap,.disc,.club,.lglow,.more,.q-tip,.b-lampw,.b-light,.b-cord,.b-hi,.b-prompts,.desk,.n-btns,.n-prog,.n-act,.tour,.road-ft,.ft-word,.ft-now,.ft-up,.ft-logo,#copyMail,.hl-a,.st-cd,.st-bell,.g-roll,.g-zoom,.p-vis,.g-vis,.mail,.pch,.tz-tip,.k-note,.cic,.stk-i{display:none!important}
+/* every scene laid flat, in reading order */
+.intro,.stage,.hero,.who,.works,.stack,.stg,.stg-in,.st-txt,.st-vis,.love,.love-st,.make,.notes,.quote,.q-st,.curtain,.moments,.ph,.ph-in,.road,.bisik,.ft,.ft-top,#catH{position:static!important;inset:auto!important;height:auto!important;min-height:0!important;overflow:visible!important;transform:none!important;translate:none!important;scale:none!important;opacity:1!important;visibility:visible!important;filter:none!important;box-shadow:none!important}
+.intro,.stage,.hero,.who,.works,.stg,.love,.love-st,.notes,.quote,.q-st,.curtain,.moments,.road,.bisik,.ft{background:none!important;color:#111!important}
+.love,.notes{margin-top:0!important}
+.bisik::before,.ft::before,.curtain::before,.curtain::after,.note::before,.make::before,.make::after{display:none!important}
+.js .br-pre{opacity:1!important;font-stretch:96%!important;font-weight:500!important;letter-spacing:-.035em!important}
+.sec-hd::after{transform:none!important}
+/* opening */
+.hero{display:block!important;padding:0!important}
+.word{display:block!important;font-size:44pt!important;color:#111!important}
+.word .ch{transform:none!important;opacity:1!important}
+.w-l,.w-r{display:inline!important}
+.gap{display:inline-block!important;width:.28em!important;height:auto!important}
+.hero-bar{position:static!important;display:block!important;margin-top:7mm}
+.stats{display:flex!important;flex-wrap:wrap;gap:4mm 12mm;margin-bottom:5mm}
+.stats .stat{display:flex!important}
+.stmt,.stmt *{visibility:visible!important}
+.stmt{max-width:none!important;font-size:14pt!important}
+.who{display:block!important;padding:7mm 0 0!important;text-align:left!important;pointer-events:auto}
+.who-p{max-width:none!important;color:#111!important;font-size:14pt!important;visibility:visible!important}
+/* work */
+.works{padding:11mm 0 0!important}
+.w-head{padding:0 0 3mm!important}
+.stg{break-inside:avoid;padding:6mm 0 0;margin-top:5mm;border-top:1px solid #bbb}
+.stg-in{display:grid!important;grid-template-columns:minmax(0,1fr) 34mm!important;gap:8mm!important;padding:0!important;align-items:start!important}
+.p-brand,.st-t,.st-d,.st-m{color:#111!important}
+.st-d{opacity:1!important;max-width:none!important}
+.k-vis{display:block!important}
+.k-phone{position:static!important;inset:auto!important;transform:none!important;width:30mm!important;margin:0 auto}
+.st-cta{color:#111!important;background:none!important;box-shadow:none!important;padding:0!important;min-height:0!important;text-decoration:underline}
+.st-cta::after{display:none!important}
+/* what it should feel like */
+.love-st{display:block!important;padding:9mm 0 0}
+.make{display:block!important;font-size:20pt!important;line-height:1.25!important;text-align:left!important;padding:0!important;color:#111!important}
+.make p,.mk1{display:inline!important;white-space:normal!important;text-wrap:wrap!important}
+.make p+p::before{content:" "}
+.chip{display:inline!important;height:auto!important;padding:0!important;font-size:1em!important;background:none!important;color:inherit!important;vertical-align:baseline!important;box-shadow:none!important}
+/* notes */
+.notes{padding:9mm 0 0!important}
+.ghost{color:#111!important;text-align:left!important;font-size:28pt!important;line-height:1!important}
+.n-body{display:block!important;margin:2mm 0 0!important;padding:0!important}
+.n-l{padding:0!important}
+.n-track{display:grid!important;grid-template-columns:1fr 1fr;gap:5mm!important;overflow:visible!important;padding:4mm 0 0!important;scroll-snap-type:none!important}
+.note{flex:none!important;min-height:0!important;break-inside:avoid;border:1px solid #bbb!important;box-shadow:none!important;background:#fff!important;transform:none!important;opacity:1!important}
+/* moments */
+.moments{padding:9mm 0 0!important}
+.m-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:6mm!important;margin-top:5mm!important}
+.ph{grid-column:auto!important;margin-top:0!important;break-inside:avoid}
+.ph-i{background:none!important}
+.ph-i .c{opacity:1!important}
+.m-more{grid-column:auto!important;color:#111!important}
+/* the road, with every lesson written out */
+.road{padding:9mm 0 0!important}
+.ri{color:#111!important;flex-wrap:wrap;break-inside:avoid;font-weight:500!important}
+.ri::after{content:attr(data-t)!important;position:static!important;flex-basis:100%;height:auto!important;transform:none!important;opacity:1!important;background:none!important;font:400 10.5pt/1.45 "Inter Tight",system-ui,sans-serif;letter-spacing:0;color:#333;padding:1mm 0 2.5mm}
+/* the two sayings */
+.quote{padding:9mm 0 0!important;break-inside:avoid}
+.q-st{display:block!important}
+.q1,.q2{position:static!important;display:block!important;margin:0 0 5mm!important;width:auto!important;font-size:22pt!important;line-height:1.15!important;text-align:left!important;padding:0!important;text-wrap:wrap!important}
+.q1 span,.q2 span{display:inline!important;opacity:1!important;transform:none!important;filter:none!important;text-align:left!important;padding:0!important}
+.q1 span+span::before,.q2 span+span::before{content:" "}
+/* letters */
+.bisik{display:block!important;padding:9mm 0 0!important;break-inside:avoid}
+.bisik h2,.b-desc,.b-direct,.b-direct a{color:#111!important}
+/* footer */
+.ft{padding:8mm 0 0!important;margin-top:8mm;border-top:1px solid #bbb}
+.ft-top{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:6mm!important;padding:0!important}
+.ft h3,.ft p,.ft a,.ft-bot{color:#111!important}
+.stk a{display:block!important;width:auto!important;min-height:0!important;margin:0 0 1.5mm!important;padding:0!important;transform:none!important;background:none!important;box-shadow:none!important;font:inherit!important}
+.stk a::after{content:" · " attr(href)!important;position:static!important;display:inline!important;transform:none!important;background:none!important;width:auto!important;height:auto!important;font-weight:400}
+.ft-bot{display:flex!important;flex-wrap:wrap;gap:2mm 8mm;margin-top:6mm}
+}
 </style>
 <noscript><style>.gap{width:.28em}.stats .stat:first-child,.ft-now,#heroGo,#menuBtn,.st-bell,#copyMail,.note .n-act{display:none}</style></noscript>
 </head>
@@ -1125,14 +1211,14 @@ button.st-cd:active{scale:.97}
 <a class="skip" href="#karya">Lewati ke isi</a>
 <header class="hd" id="hd">
   <a class="logo" href="#top" aria-label="Dafenka Rythan, kembali ke atas"><span class="lg-in"><svg viewBox="1030 1170 928 661" aria-hidden="true"><path id="drPath" fill="currentColor" d="M 1281.320312 1189.539062 L 1050 1810.460938 L 1136.179688 1810.460938 L 1337.390625 1270.300781 L 1738.828125 1270.300781 C 1762.5 1270.300781 1774.058594 1278.679688 1778.550781 1285.550781 C 1783.039062 1292.410156 1785.609375 1301.339844 1774.289062 1320.828125 C 1768.320312 1331.101562 1761.121094 1340.898438 1754.601562 1350.980469 L 1386.890625 1350.929688 L 1215.730469 1810.460938 L 1291.570312 1789.898438 C 1469.828125 1741.550781 1636.308594 1629.339844 1756.46875 1485.578125 L 1646.078125 1485.578125 C 1561.320312 1571.53125 1457.980469 1642.21875 1348.359375 1685.769531 L 1443 1431.691406 L 1798.289062 1431.738281 L 1819.769531 1431.738281 C 1850.449219 1431.738281 1863.441406 1442.101562 1867.351562 1448.960938 C 1871.269531 1455.808594 1873.621094 1467.429688 1855.941406 1491.46875 C 1814.160156 1548.300781 1765.890625 1601.140625 1712.800781 1648.601562 L 1681.910156 1676.230469 L 1808.441406 1810.460938 L 1919.410156 1810.460938 L 1796.109375 1679.640625 C 1841.398438 1636.070312 1883.960938 1589.691406 1921.011719 1539.289062 C 1951.230469 1498.179688 1959.679688 1447.789062 1937.488281 1408.921875 C 1919.511719 1377.421875 1886.109375 1359.570312 1847.429688 1353.691406 C 1866.28125 1316.070312 1867 1273.261719 1846.160156 1241.378906 C 1823.929688 1207.359375 1783.21875 1189.539062 1738.828125 1189.539062 L 1281.320312 1189.539062"/></svg><svg class="lg2" viewBox="1030 1170 928 661" aria-hidden="true"><use href="#drPath"/></svg></span></a>
-  <button class="pill" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="burger" aria-hidden="true"></span><span id="menuT">Menu</span><span class="pct" id="pct" aria-hidden="true">Siapa saya</span></button>
+  <button class="pill" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-haspopup="dialog"><span class="burger" aria-hidden="true"></span><span id="menuT">Menu</span><span class="pct" id="pct" aria-hidden="true">Siapa saya</span></button>
   <div class="hd-r">
     <a class="cta arr" href="#bisik"><span class="l">Kirim bisikan</span><span class="s">Bisik</span><i class="cta-dot" aria-hidden="true"></i></a>
   </div>
 </header>
 <div class="veil" id="veil" aria-hidden="true"></div>
 <button class="lewati" id="skipBtn" type="button">Lewati intro<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 3.5l4 3.5 4-3.5M3 7.5l4 3.5 4-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-<div class="menu" id="menu" tabindex="-1">
+<div class="menu" id="menu" tabindex="-1" role="dialog" aria-label="Menu">
  <div class="menu-in">
   <svg class="menu-mk" viewBox="1020 1160 948 681" aria-hidden="true"><path id="menuMk"/></svg>
   <nav aria-label="Bagian halaman">
@@ -1152,7 +1238,7 @@ button.st-cd:active{scale:.97}
     <div class="pv pv-b"><svg viewBox="-20 0 240 150"><use href="#pgSym"/><g transform="translate(-12.9 60.9) rotate(-12)"><use href="#envSym" width="44" height="30"/></g></svg></div>
     <p class="pv-cap" id="pvCap">Tentang orang di balik halaman ini.</p>
   </div>
-  <div class="menu-ft"><a href="mailto:hi@dafenka.com">hi@dafenka.com</a><a href="https://instagram.com/dafenka" target="_blank" rel="noopener">Instagram</a><a href="https://github.com/dafenka" target="_blank" rel="noopener">GitHub</a><a href="https://t.me/dafenka" target="_blank" rel="noopener">Telegram</a><a href="https://linkedin.com/in/dafenka" target="_blank" rel="noopener">LinkedIn</a><div class="menu-opt"><button class="calm-b" id="calmB" type="button" aria-pressed="false"><span class="sw" aria-hidden="true"><i></i></span>Gerak tenang</button><button class="share-b" id="shareB" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3M7.5 7.5 12 3l4.5 4.5M5 12v6.5A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5V12"/></svg><span>Bagikan situs</span></button><button class="keys" id="keysB" type="button" aria-label="Pintasan keyboard" aria-haspopup="dialog"><kbd>M</kbd><span>menu</span><kbd>B</kbd><span>bisik</span></button></div></div>
+  <div class="menu-ft"><a href="mailto:hi@dafenka.com">hi@dafenka.com</a><a href="https://instagram.com/dafenka" target="_blank" rel="noopener">Instagram</a><a href="https://github.com/dafenka" target="_blank" rel="noopener">GitHub</a><a href="https://t.me/dafenka" target="_blank" rel="noopener">Telegram</a><a href="https://linkedin.com/in/dafenka" target="_blank" rel="noopener">LinkedIn</a><div class="menu-opt"><button class="calm-b" id="calmB" type="button" aria-pressed="false"><span class="sw" aria-hidden="true"><i></i></span>Gerak tenang</button><button class="share-b" id="shareB" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3M7.5 7.5 12 3l4.5 4.5M5 12v6.5A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5V12"/></svg><span>Bagikan situs</span></button><button class="keys" id="keysB" type="button" aria-haspopup="dialog"><span class="sr">Lihat semua pintasan keyboard: </span><kbd>M</kbd><span>menu</span><kbd>B</kbd><span>bisik</span></button></div></div>
  </div>
 </div>
 
@@ -1275,14 +1361,14 @@ button.st-cd:active{scale:.97}
     <div class="n-l"><p><span class="nw">Kata-kata</span> yang tidak sempat<br>saya ucapkan di tempat lain.</p><div class="n-btns"><button class="nb" id="nPrev" type="button" aria-label="Catatan sebelumnya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button class="nb dk" id="nNext" type="button" aria-label="Catatan berikutnya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><button class="nb" id="nRnd" type="button" aria-label="Catatan acak"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><g fill="currentColor" stroke="none"><circle cx="9" cy="9" r="1.3"/><circle cx="15" cy="9" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="9" cy="15" r="1.3"/><circle cx="15" cy="15" r="1.3"/></g></svg></button></div></div>
     <div>
     <section class="n-track" id="nTrack" tabindex="0" aria-label="Catatan, geser ke samping" data-cursor="Geser">
-      <article class="note" style="--t1:#ff6b4a;--t2:#f6f04d"><div class="n-top"><time>Okt 2026</time></div><h3>Yang tenang bukan berarti tidak bergerak. Ia hanya tahu ke mana.</h3><div class="n-ft"><ul class="n-tags"><li>tenang</li><li>arah</li></ul><span class="n-act"><button class="copy" type="button">Salin</button><button class="share" type="button" aria-label="Simpan catatan sebagai gambar" data-cursor="Simpan gambar"></button></span></div></article>
-      <article class="note" style="--t1:#b07a45;--t2:#2a1a10"><div class="n-top"><time>Sep 2026</time></div><h3>Kopi pagi adalah <span class="nw">satu-satunya</span> rapat yang tidak pernah saya tunda.</h3><div class="n-ft"><ul class="n-tags"><li>kopi</li><li>pagi</li></ul><span class="n-act"><button class="copy" type="button">Salin</button><button class="share" type="button" aria-label="Simpan catatan sebagai gambar" data-cursor="Simpan gambar"></button></span></div></article>
-      <article class="note" style="--t1:#8ec5ff;--t2:#2f8a52"><div class="n-top"><time>Agu 2026</time></div><h3>Pergi jauh untuk pulang dengan mata yang baru.</h3><div class="n-ft"><ul class="n-tags"><li>jalan</li><li>pulang</li></ul><span class="n-act"><button class="copy" type="button">Salin</button><button class="share" type="button" aria-label="Simpan catatan sebagai gambar" data-cursor="Simpan gambar"></button></span></div></article>
-      <article class="note" style="--t1:#151515;--t2:#e7a6f7"><div class="n-top"><time>Jul 2026</time></div><h3>Diam itu bukan kosong. Diam itu penuh, cuma belum diucapkan.</h3><div class="n-ft"><ul class="n-tags"><li>diam</li></ul><span class="n-act"><button class="copy" type="button">Salin</button><button class="share" type="button" aria-label="Simpan catatan sebagai gambar" data-cursor="Simpan gambar"></button></span></div></article>
-      <article class="note" style="--t1:#26d07c;--t2:#0d1117"><div class="n-top"><time>Jun 2026</time></div><h3>Lebih baik satu hal selesai daripada lima hal setengah jalan.</h3><div class="n-ft"><ul class="n-tags"><li>fokus</li><li>selesai</li></ul><span class="n-act"><button class="copy" type="button">Salin</button><button class="share" type="button" aria-label="Simpan catatan sebagai gambar" data-cursor="Simpan gambar"></button></span></div></article>
-      <article class="note" style="--t1:#ffb547;--t2:#ff6a1a"><div class="n-top"><time>Mei 2026</time></div><h3>Matahari terbit tidak pernah tergesa. Tapi selalu tepat waktu.</h3><div class="n-ft"><ul class="n-tags"><li>sabar</li><li>matahari</li></ul><span class="n-act"><button class="copy" type="button">Salin</button><button class="share" type="button" aria-label="Simpan catatan sebagai gambar" data-cursor="Simpan gambar"></button></span></div></article>
-      <article class="note" style="--t1:#6f52ff;--t2:#a593ff"><div class="n-top"><time>Apr 2026</time></div><h3>Yang paling layak dijaga bukan citra, tapi hati yang tetap jujur.</h3><div class="n-ft"><ul class="n-tags"><li>jujur</li></ul><span class="n-act"><button class="copy" type="button">Salin</button><button class="share" type="button" aria-label="Simpan catatan sebagai gambar" data-cursor="Simpan gambar"></button></span></div></article>
-      <article class="note" style="--t1:#ff8fb1;--t2:#f6f04d"><div class="n-top"><time>Mar 2026</time></div><h3>Saya tidak takut gagal. Saya takut tidak mencoba dengan <span class="nw">sungguh-sungguh</span>.</h3><div class="n-ft"><ul class="n-tags"><li>mencoba</li><li>gagal</li></ul><span class="n-act"><button class="copy" type="button">Salin</button><button class="share" type="button" aria-label="Simpan catatan sebagai gambar" data-cursor="Simpan gambar"></button></span></div></article>
+      <article class="note" style="--t1:#ff6b4a;--t2:#f6f04d"><div class="n-top"><time datetime="2026-10">Okt 2026</time></div><h3>Yang tenang bukan berarti tidak bergerak. Ia hanya tahu ke mana.</h3><div class="n-ft"><ul class="n-tags"><li>tenang</li><li>arah</li></ul><span class="n-act"><button class="copy" type="button">Salin</button><button class="share" type="button" aria-label="Simpan catatan sebagai gambar" data-cursor="Simpan gambar"></button></span></div></article>
+      <article class="note" style="--t1:#b07a45;--t2:#2a1a10"><div class="n-top"><time datetime="2026-09">Sep 2026</time></div><h3>Kopi pagi adalah <span class="nw">satu-satunya</span> rapat yang tidak pernah saya tunda.</h3><div class="n-ft"><ul class="n-tags"><li>kopi</li><li>pagi</li></ul><span class="n-act"><button class="copy" type="button">Salin</button><button class="share" type="button" aria-label="Simpan catatan sebagai gambar" data-cursor="Simpan gambar"></button></span></div></article>
+      <article class="note" style="--t1:#8ec5ff;--t2:#2f8a52"><div class="n-top"><time datetime="2026-08">Agu 2026</time></div><h3>Pergi jauh untuk pulang dengan mata yang baru.</h3><div class="n-ft"><ul class="n-tags"><li>jalan</li><li>pulang</li></ul><span class="n-act"><button class="copy" type="button">Salin</button><button class="share" type="button" aria-label="Simpan catatan sebagai gambar" data-cursor="Simpan gambar"></button></span></div></article>
+      <article class="note" style="--t1:#151515;--t2:#e7a6f7"><div class="n-top"><time datetime="2026-07">Jul 2026</time></div><h3>Diam itu bukan kosong. Diam itu penuh, cuma belum diucapkan.</h3><div class="n-ft"><ul class="n-tags"><li>diam</li></ul><span class="n-act"><button class="copy" type="button">Salin</button><button class="share" type="button" aria-label="Simpan catatan sebagai gambar" data-cursor="Simpan gambar"></button></span></div></article>
+      <article class="note" style="--t1:#26d07c;--t2:#0d1117"><div class="n-top"><time datetime="2026-06">Jun 2026</time></div><h3>Lebih baik satu hal selesai daripada lima hal setengah jalan.</h3><div class="n-ft"><ul class="n-tags"><li>fokus</li><li>selesai</li></ul><span class="n-act"><button class="copy" type="button">Salin</button><button class="share" type="button" aria-label="Simpan catatan sebagai gambar" data-cursor="Simpan gambar"></button></span></div></article>
+      <article class="note" style="--t1:#ffb547;--t2:#ff6a1a"><div class="n-top"><time datetime="2026-05">Mei 2026</time></div><h3>Matahari terbit tidak pernah tergesa. Tapi selalu tepat waktu.</h3><div class="n-ft"><ul class="n-tags"><li>sabar</li><li>matahari</li></ul><span class="n-act"><button class="copy" type="button">Salin</button><button class="share" type="button" aria-label="Simpan catatan sebagai gambar" data-cursor="Simpan gambar"></button></span></div></article>
+      <article class="note" style="--t1:#6f52ff;--t2:#a593ff"><div class="n-top"><time datetime="2026-04">Apr 2026</time></div><h3>Yang paling layak dijaga bukan citra, tapi hati yang tetap jujur.</h3><div class="n-ft"><ul class="n-tags"><li>jujur</li></ul><span class="n-act"><button class="copy" type="button">Salin</button><button class="share" type="button" aria-label="Simpan catatan sebagai gambar" data-cursor="Simpan gambar"></button></span></div></article>
+      <article class="note" style="--t1:#ff8fb1;--t2:#f6f04d"><div class="n-top"><time datetime="2026-03">Mar 2026</time></div><h3>Saya tidak takut gagal. Saya takut tidak mencoba dengan <span class="nw">sungguh-sungguh</span>.</h3><div class="n-ft"><ul class="n-tags"><li>mencoba</li><li>gagal</li></ul><span class="n-act"><button class="copy" type="button">Salin</button><button class="share" type="button" aria-label="Simpan catatan sebagai gambar" data-cursor="Simpan gambar"></button></span></div></article>
     </section>
     <div class="n-prog" aria-hidden="true"><i id="nBar"></i></div>
     </div>
@@ -1436,7 +1522,7 @@ button.st-cd:active{scale:.97}
   <div class="lb-bg" id="lbBg"></div>
   <figure class="lb-fig" id="lbFig"><img id="lbImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt=""></figure>
   <div class="lb-th" id="lbTh"><button class="lb-pl" id="lbPl" type="button" aria-pressed="false" aria-label="Putar slideshow"><svg class="pl" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 2.6v10.8L13.2 8z" fill="currentColor"/></svg><svg class="ps" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5h2.6v11H4zM9.4 2.5H12v11H9.4z" fill="currentColor"/></svg></button></div>
-  <div class="lb-bar"><p class="lb-cap"><span id="lbCap"></span><time id="lbYr"></time></p><span class="lb-n" id="lbN"></span></div>
+  <div class="lb-bar"><p class="lb-cap"><span id="lbCap"></span><time id="lbYr" datetime="2025">2025</time></p><span class="lb-n" id="lbN"></span></div>
   <button class="lb-btn lb-x" id="lbX" type="button" aria-label="Tutup foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
   <button class="lb-btn lb-p" id="lbP" type="button" aria-label="Foto sebelumnya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
   <button class="lb-btn lb-nx" id="lbNx" type="button" aria-label="Foto berikutnya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
@@ -1495,17 +1581,27 @@ const rollText = (el, s) => {
 };
 const tick = () => { { const t = bogor(); rollText($('#heroTime'), t); rollText($('#ftTime'), t); } hands(); const p = dayPart(); $('#heroSky').textContent = p + ' di Bogor'; if (p !== skyNow) { skyNow = p; try { if (AU.width > 2) buildAura(); } catch (_) {} } };
 $('#heroGo').addEventListener('click', () => go(scrollY + innerHeight));
+if ('IntersectionObserver' in window) { const zz = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('zz', !e.isIntersecting))); [$('#heroGo'), $('#ptCd')].forEach(el => { if (el) zz.observe(el); }); }
 /* the hero clock also tells the visitor their own time and how far it is from Bogor */
 {
   const st = $('#heroTime').closest('.stat'), tip = document.createElement('span'); let hideT = 0;
-  tip.className = 'tz-tip'; tip.setAttribute('aria-hidden', 'true'); st.classList.add('tz'); st.appendChild(tip);
+  tip.className = 'tz-tip'; tip.id = 'tzTip'; tip.setAttribute('aria-hidden', 'true'); st.classList.add('tz'); st.appendChild(tip);
+  st.tabIndex = 0; st.setAttribute('role', 'button'); st.setAttribute('aria-describedby', 'tzTip');
   const fill = () => {
     const n = new Date(), d = (-n.getTimezoneOffset() - 420) / 60, t = two(n.getHours()) + '.' + two(n.getMinutes()), dd = Math.abs(d).toLocaleString('id-ID', { maximumFractionDigits: 2 });
-    tip.innerHTML = d === 0 ? '<b>Waktumu sama dengan Bogor</b><span>WIB, UTC+7</span>' : `<b>Di tempatmu pukul ${t}</b><span>${dd} jam ${d > 0 ? 'lebih dulu dari' : 'di belakang'} Bogor</span>`;
+    tip.innerHTML = d === 0 ? '<b>Waktumu sama dengan Bogor<i class="sr">,</i></b><span>WIB, UTC+7</span>' : `<b>Di tempatmu pukul ${t}<i class="sr">,</i></b><span>${dd} jam ${d > 0 ? 'lebih dulu dari' : 'di belakang'} Bogor</span>`;
   };
   const show = on => { if (on) fill(); st.classList.toggle('on', on); };
   if (fine) { st.addEventListener('pointerenter', () => show(true)); st.addEventListener('pointerleave', () => show(false)); }
   st.addEventListener('click', () => { const on = fine || !st.classList.contains('on'); show(on); clearTimeout(hideT); if (on) hideT = setTimeout(() => show(false), 3400); });
+  const kbFocus = () => { try { return st.matches(':focus-visible'); } catch (_) { return fine; } };
+  st.addEventListener('focus', () => { if (kbFocus()) { clearTimeout(hideT); show(true); } });
+  st.addEventListener('blur', () => { clearTimeout(hideT); show(false); });
+  st.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && st.classList.contains('on')) { e.stopPropagation(); clearTimeout(hideT); show(false); }
+    else if ((e.key === 'Enter' || e.key === ' ') && !e.repeat) { e.preventDefault(); clearTimeout(hideT); show(!st.classList.contains('on')); }
+  });
+  fill(); setInterval(fill, 15000);
 }
 tick(); setInterval(tick, 15000);
 { const yr = $('#ftYr'); if (yr) yr.textContent = String(new Date(Date.now() + 7 * 3600e3).getUTCFullYear()); }
@@ -1744,7 +1840,7 @@ function drawIntro(P, now, dt) {
   if (ghostDirty && splitAt && now - splitAt > 1300) buildGhost();
   if (mobile && DPRhi > 1.5) { const d = P > .12 ? 1.5 : P < .08 ? DPRhi : DPR; if (d !== DPR) { DPR = d; cv.width = Math.round(W * DPR); cv.height = Math.round(H * DPR); } }
   ctx.setTransform(DPR, 0, 0, DPR, 0, 0); ctx.clearRect(0, 0, W, H);
-  ppx = damp(ppx, pnx, 3, dt); ppy = damp(ppy, pny, 3, dt);
+  if (!reduce) { ppx = damp(ppx, pnx, 3, dt); ppy = damp(ppy, pny, 3, dt); }
   const eA = eio(seg(P, .04, .2)), eC = seg(P, .34, .54), D = seg(P, .54, .72), E = eio(seg(P, .71, .8));
   const cxs = W / 2 + (mobile ? 0 : ppx * 24), cys = H / 2 + (mobile ? 0 : ppy * 14);
   const Rr = Math.min(W, H) * .34, f = mobile ? 700 : 900, rX = mobile ? W * .44 : Rr, rY = mobile ? H * .27 : Rr * .56;
@@ -1756,7 +1852,7 @@ function drawIntro(P, now, dt) {
   const cxg = (gapR ? gapR.x + gapR.w / 2 : W / 2) + (mobile ? 0 : ppx * 8), cyg = gapR ? gapR.y + gapR.h / 2 : H / 2;
   const au = intro * lerp(.5, .8, eA) * (1 - seg(P, .32, .42));
   sv(AU, 'opacity', au > .01 ? au.toFixed(3) : '0');
-  if (au > .01) sv(AU, 'transform', `translate3d(${(ppx * -18 + Math.sin(t * .23) * W * .02).toFixed(1)}px,${(ppy * -10 + Math.cos(t * .19) * H * .02).toFixed(1)}px,0)`);
+  if (au > .01) sv(AU, 'transform', `translate3d(${(ppx * -18 + (reduce ? 0 : Math.sin(t * .23) * W * .02)).toFixed(1)}px,${(ppy * -10 + (reduce ? 0 : Math.cos(t * .19) * H * .02)).toFixed(1)}px,0)`);
   const ga = intro * (1 - seg(P, .02, .1));
   sv(GH, 'opacity', ga > .01 && !ghostDirty ? ga.toFixed(3) : '0');
   if (ga > .01 && !mobile) sv(GH, 'transform', `translate3d(${(ppx * -16).toFixed(1)}px,${(ppy * -8).toFixed(1)}px,0)`);
@@ -2162,7 +2258,7 @@ addEventListener('resize', () => resize(false));
 /* ── 11. hitung mundur Patepang ── */
 {
   const cd = $('#ptCd'), LAUNCH = Date.UTC(2027, 0, 7, 17, 0, 0); // 8 Januari 2027, 00.00 WIB
-  let cdSeen = reduce, cdOpen = false, cdTk = 0, cdTm = 0;
+  let cdSeen = reduce, cdOpen = false, cdTk = 0, cdTm = 0, cdDay = 0;
   const odo = s => [...s].map(c => `<span class="od" aria-hidden="true" data-d="${c}"><span class="od-s">${[...'0123456789'].map(x => `<span>${x}</span>`).join('')}</span></span>`).join('');
   const odoSet = (root, on, roll) => root.querySelectorAll('.od').forEach((o, j) => { const sp = o.firstChild; sp.style.transition = roll ? `transform 1.6s cubic-bezier(.2,.75,.1,1) ${(j * .14).toFixed(2)}s` : 'none'; sp.style.transform = `translateY(${-(on ? +o.dataset.d : 9) * 10}%)`; });
   const put = () => {
@@ -2174,7 +2270,8 @@ addEventListener('resize', () => resize(false));
     else { sp.textContent = 'Sudah dibuka untuk umum'; const bl = $('#ptBell'); if (bl) bl.hidden = true; }
     cd.hidden = false;
   };
-  put(); setInterval(put, 36e5);
+  const daily = () => { clearTimeout(cdDay); const ms = LAUNCH - Date.now(); if (ms < -864e5) return; cdDay = setTimeout(() => { put(); daily(); }, ((ms % 864e5) + 864e5) % 864e5 + 1000); };
+  put(); daily(); document.addEventListener('visibilitychange', () => { if (!document.hidden) { put(); daily(); } });
   if (!cdSeen && 'IntersectionObserver' in window) { const io = new IntersectionObserver(es => { if (!es[0].isIntersecting) return; cdSeen = true; io.disconnect(); odoSet(cd, true, true); }, { threshold: .8 }); io.observe(cd); }
   else { cdSeen = true; odoSet(cd, true, false); }
   /* opened, it counts down to the second */
@@ -2674,23 +2771,33 @@ function greet() {
 /* a chip: back to where you were before a long jump, or on from where you stopped last time */
 const RT = { el: $('#rtn'), go: $('#rtnGo'), t: $('#rtnT'), m: $('#rtnM'), x: $('#rtnX'), bar: $('#rtn .rtn-bar'), fn: null, mode: '', at: 0, an: null, tm: 0 };
 const RT_IC = { back: '<path d="M6.2 3.2L2.6 6.8l3.6 3.6M3 6.8h6.4a3.7 3.7 0 0 1 0 7.4H8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>', on: '<path d="M2.6 8h10M9 4.2L12.8 8 9 11.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>', undo: '<path d="M5.6 3.4 2.4 6.6l3.2 3.2M2.8 6.6h6.9a3.9 3.9 0 0 1 0 7.8H7.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>' };
-function rtnHide() { clearTimeout(RT.tm); if (RT.an) { RT.an.cancel(); RT.an = null; } RT.el.classList.remove('on'); RT.fn = null; RT.mode = ''; }
-function rtnShow(mode, label, fn, ms, msg) {
-  rtnHide(); RT.mode = mode; RT.fn = fn; RT.at = scrollY; RT.t.textContent = label; RT.m.textContent = msg || '';
+const RTH = { p: false, f: false };
+function rtnHide() { clearTimeout(RT.tm); if (RT.an) { RT.an.cancel(); RT.an = null; } RT.el.classList.remove('on'); RT.fn = null; RT.mode = ''; RT.dest = null; RTH.p = RTH.f = false; }
+function rtHold(k, on) {
+  if (RTH[k] === on) return; RTH[k] = on; if (!RT.mode) return; const h = RTH.p || RTH.f;
+  if (RT.an) { if (h) RT.an.pause(); else if (RT.an.playState === 'paused') RT.an.play(); }
+  else { clearTimeout(RT.tm); if (!h) RT.tm = setTimeout(rtnHide, 4000); }
+}
+function rtnShow(mode, label, fn, ms, msg, dest) {
+  rtnHide(); RT.mode = mode; RT.fn = fn; RT.dest = dest || null; RT.at = scrollY; RT.t.textContent = label; RT.m.textContent = msg || '';
   RT.go.querySelector('svg').innerHTML = RT_IC[mode]; RT.el.classList.toggle('top', mode === 'on');
   void RT.el.offsetWidth; RT.el.classList.add('on');
   if (!reduce && RT.bar.animate) { RT.an = RT.bar.animate([{ transform: 'scaleX(1)' }, { transform: 'scaleX(0)' }], { duration: ms, easing: 'linear', fill: 'forwards' }); RT.an.onfinish = rtnHide; }
   else RT.tm = setTimeout(rtnHide, ms);
 }
-RT.go.addEventListener('click', () => { const f = RT.fn; rtnHide(); buzz(8); if (f) f(); });
-RT.x.addEventListener('click', () => { rtnHide(); buzz(6); });
-RT.el.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse' && RT.an) RT.an.pause(); });
-RT.el.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse' && RT.an && RT.an.playState === 'paused') RT.an.play(); });
-addEventListener('scroll', () => { if (!RT.mode) return; if (RT.mode === 'on' ? scrollY > vh * .35 : Math.abs(scrollY - RT.at) > vh * 1.4) rtnHide(); }, { passive: true });
+const rtTo = d => { if (!d) return; if (typeof d === 'string') focusAt(d); else d.focus({ preventScroll: true }); };
+RT.go.addEventListener('click', () => { const f = RT.fn, d = RT.dest, k = RT.el.contains(document.activeElement); rtnHide(); buzz(8); if (f) f(); if (k) rtTo(d); });
+RT.x.addEventListener('click', () => { const k = RT.el.contains(document.activeElement), m = RT.mode, b = RT.from; rtnHide(); buzz(6); if (!k) return; if (m === 'undo') rtTo(bMsg); else if (b && b.isConnected && b.getClientRects().length) b.focus({ preventScroll: true }); });
+RT.el.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') rtHold('p', true); });
+RT.el.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') rtHold('p', false); });
+RT.el.addEventListener('focusin', e => { if (e.relatedTarget && !RT.el.contains(e.relatedTarget)) RT.from = e.relatedTarget; rtHold('f', true); });
+RT.el.addEventListener('focusout', e => { if (!RT.el.contains(e.relatedTarget)) rtHold('f', false); });
+addEventListener('scroll', () => { if (!RT.mode || RTH.f) return; if (RT.mode === 'on' ? scrollY > vh * .35 : Math.abs(scrollY - RT.at) > vh * 1.4) rtnHide(); }, { passive: true });
 function backOffer(fromY, fromDk, toY) {
   if (fromY < vh * .6 || toY < vh * .5 || Math.abs(toY - fromY) < vh * 2.5) return;
   const lab = chAt(fromY); if (!lab) return;
-  setTimeout(() => rtnShow('back', 'Kembali ke ' + lab, () => { measure(); travel(fromY, fromDk, true); }, 7000), 280);
+  let k = 0; CHAP.forEach((c, i) => { if (fromY + vh * .45 >= c[0]) k = i; }); const dest = mLinks[k] ? mLinks[k].getAttribute('href') : null;
+  setTimeout(() => rtnShow('back', 'Kembali ke ' + lab, () => { measure(); travel(fromY, fromDk, true); }, 7000, '', dest), 280);
 }
 /* the last section seen is kept on this device; a returning visitor can go on from there */
 const LAST = 'dafenka-terakhir', CH_ID = { Karya: '#karya', Catatan: '#catatan', Momen: '#momen', Jalan: '#jalan', Bisik: '#bisik' };
@@ -2699,7 +2806,7 @@ addEventListener('pagehide', lastSave); document.addEventListener('visibilitycha
 function lastOffer() {
   let d = null; try { d = JSON.parse(localStorage.getItem(LAST) || 'null'); } catch (_) {}
   if (!d || !CH_ID[d.c] || !(Date.now() - d.t < 21 * 864e5)) return;
-  setTimeout(() => { if (scrollY > vh * .2 || menuOpen || lbOn) return; rtnShow('on', 'Lanjutkan dari ' + d.c, () => { measure(); const y = anchorY(CH_ID[d.c]); if (y != null) travel(y, d.c === 'Bisik', true); }, 9000); }, 2400);
+  setTimeout(() => { if (scrollY > vh * .2 || menuOpen || lbOn) return; rtnShow('on', 'Lanjutkan dari ' + d.c, () => { measure(); const y = anchorY(CH_ID[d.c]); if (y != null) travel(y, d.c === 'Bisik', true); }, 9000, '', CH_ID[d.c]); }, 2400);
 }
 /* after an in-page jump keyboard focus lands on the new place too, so Tab carries on from there */
 function focusAt(id) {
@@ -2777,7 +2884,8 @@ nNext.addEventListener('click', () => stepNote(1));
 {
   const rb = $('#nRnd'), ic = rb.querySelector('svg');
   rb.addEventListener('click', () => {
-    const cur = Math.round(track.scrollLeft / stepW()); let t = cur; while (notes.length > 1 && t === cur) t = Math.floor(Math.random() * notes.length);
+    const cur = Math.round(track.scrollLeft / stepW()), last = Math.max(0, Math.round((track.scrollWidth - track.clientWidth) / stepW())); let t = cur;
+    if (last > 0) while (t === cur) t = Math.floor(Math.random() * (last + 1));
     stepNote(t - cur); buzz(8);
     if (!reduce && ic.animate) ic.animate([{ transform: 'rotate(0) scale(1)' }, { transform: 'rotate(220deg) scale(.82)', offset: .6 }, { transform: 'rotate(360deg) scale(1)' }], { duration: 560, easing: 'cubic-bezier(.3,0,.2,1)' });
   });
@@ -2919,7 +3027,7 @@ function lbFill(i) {
   const o = SHOTS[i]; lbI = i; if (typeof lbZoomSet === 'function' && lbZ > 1) lbZoomSet(1, 0, 0);
   lbImg.src = o.c.currentSrc || o.c.src; lbImg.alt = o.alt;
   if (o.b.dataset.lc) lbBlur(o.b.dataset.lc, u => { if (lbI !== i) return; const prev = lbBg.style.getPropertyValue('--lbi'), next = `url(${u})`; if (prev === next) return; if (prev && !reduce) { lbBg.style.setProperty('--lbo', prev); lbBg.style.setProperty('--lbx', '1'); requestAnimationFrame(() => requestAnimationFrame(() => lbBg.style.setProperty('--lbx', '0'))); } lbBg.style.setProperty('--lbi', next); });
-  lbCap.textContent = o.cap; lbYr.textContent = o.yr; rollText(lbN, (i + 1) + ' / ' + SHOTS.length);
+  lbCap.textContent = o.cap; lbYr.textContent = o.yr; lbYr.dateTime = o.yr; rollText(lbN, (i + 1) + ' / ' + SHOTS.length);
   lbThumbs.forEach((t, k) => t.setAttribute('aria-current', String(k === i)));
   lbRun();
   lbPut(lbBox(o));
@@ -3381,9 +3489,9 @@ $$('.ink').forEach(b => b.addEventListener('click', () => {
   const fill = (m, n, k) => { bMsg.value = m; bName.value = n; bKind.value = k; bMsg.dispatchEvent(new Event('input', { bubbles: true })); bName.dispatchEvent(new Event('input', { bubbles: true })); cnt(); toLine(false); vis(); };
   const restore = () => { if (!undo) return; const u = undo; undo = null; fill(u.m, u.n, u.k); saveDraft(); sheet(); buzz(8); $('#srLive').textContent = 'Surat dikembalikan'; };
   tb.addEventListener('click', () => {
-    if (tossing || flying) return; tossing = true; buzz([8, 30, 12]);
+    if (tossing || flying) return; tossing = true; buzz([8, 30, 12]); const kb = document.activeElement === tb;
     undo = { m: bMsg.value, n: bName.value, k: bKind.value }; perchOff(true); bErr.textContent = '';
-    const done = () => { fill('', '', bKind.options[0].value); dropDraft(); tossing = false; sheet(); rtnShow('undo', 'Urungkan', restore, 7000, 'Kertas dibuang'); $('#srLive').textContent = 'Kertas dibuang'; };
+    const done = () => { fill('', '', bKind.options[0].value); dropDraft(); tossing = false; sheet(); rtnShow('undo', 'Urungkan', restore, 7000, 'Kertas dibuang', bMsg); $('#srLive').textContent = 'Kertas dibuang'; if (kb) RT.go.focus({ preventScroll: true }); };
     if (reduce || !paper.animate) { done(); return; }
     paper.classList.add('crump'); crz.animate([{ opacity: 0 }, { opacity: 1, offset: .35 }, { opacity: 1 }], { duration: 780, fill: 'forwards' });
     const a = paper.animate([
@@ -3403,10 +3511,19 @@ $$('.ink').forEach(b => b.addEventListener('click', () => {
     g.fillStyle = '#0b0b0a'; g.fillRect(0, 0, W, H);
     const vg = g.createRadialGradient(W * .5, H * .1, 40, W * .5, H * .45, W * .95); vg.addColorStop(0, 'rgba(255,224,170,.16)'); vg.addColorStop(1, 'rgba(255,224,170,0)'); g.fillStyle = vg; g.fillRect(0, 0, W, H);
     const pw = 880, lh = 64, ml = 108, pr = 74, maxW = pw - ml - pr; g.font = `500 46px ${CAV}`;
-    const lines = []; bMsg.value.replace(/\r/g, '').split('\n').forEach(par => { let line = ''; for (const w of par.split(' ')) { const t = line ? line + ' ' + w : w; if (g.measureText(t).width > maxW && line) { lines.push(line); line = w; } else line = t; } lines.push(line); });
+    const lines = [], fits = x => g.measureText(x).width <= maxW;
+    bMsg.value.replace(/\r/g, '').split('\n').forEach(par => {
+      let line = '';
+      for (const w of par.split(' ')) {
+        const t = line ? line + ' ' + w : w; if (fits(t)) { line = t; continue; }
+        if (line) lines.push(line); line = w;
+        while (!fits(line)) { const cs = [...line]; let k = cs.length - 1; while (k > 1 && !fits(cs.slice(0, k).join(''))) k--; lines.push(cs.slice(0, k).join('')); line = cs.slice(k).join(''); }
+      }
+      lines.push(line);
+    });
     while (lines.length > 1 && !lines[lines.length - 1].trim()) lines.pop();
     const body = Math.max(6, lines.length), rows = 3 + body + 2, ph = lh + rows * lh + 34, x0 = -pw / 2, y0 = -ph / 2, bl = r => y0 + lh + r * lh - 18;
-    g.save(); g.translate(W / 2, H / 2 - 26); g.rotate(-1.2 * Math.PI / 180);
+    g.save(); g.translate(W / 2, H / 2 - 26); g.rotate(-1.2 * Math.PI / 180); { const k = Math.min(1, (H - 200) / ph); if (k < 1) g.scale(k, k); }
     g.shadowColor = 'rgba(0,0,0,.6)'; g.shadowBlur = 80; g.shadowOffsetY = 34; g.fillStyle = '#fbf7ee'; g.fillRect(x0, y0, pw, ph); g.shadowColor = 'transparent';
     g.save(); g.beginPath(); g.rect(x0, y0, pw, ph); g.clip(); g.lineWidth = 2;
     if (pp === 'kotak') { g.strokeStyle = '#dde5f0'; for (let x = x0 + lh / 2; x < x0 + pw; x += lh / 2) { g.beginPath(); g.moveTo(x, y0); g.lineTo(x, y0 + ph); g.stroke(); } for (let y = y0 + lh / 2; y < y0 + ph; y += lh / 2) { g.beginPath(); g.moveTo(x0, y); g.lineTo(x0 + pw, y); g.stroke(); } }
@@ -3602,7 +3719,7 @@ if (fine && !reduce) {
     if (up && ar && !reduce && ar.animate) up.addEventListener('click', e => {
       e.preventDefault(); e.stopPropagation(); buzz(8);
       ar.animate([{ transform: 'translateY(-3px)', opacity: 1, easing: 'cubic-bezier(.55,0,.85,.35)' }, { transform: 'translateY(-26px)', opacity: 0, offset: .42 }, { transform: 'translateY(18px)', opacity: 0, offset: .43, easing: 'cubic-bezier(.2,.7,.1,1)' }, { transform: 'none', opacity: 1 }], { duration: 900 });
-      setTimeout(() => { measure(); const y = anchorY('#top'); if (y != null) travel(y, false); }, 240);
+      setTimeout(() => { measure(); const y = anchorY('#top'); if (y != null) travel(y, false); focusAt('#top'); }, 240);
     }); }
   let risen = false, waveRun = false;
   const rise = () => {
@@ -3877,13 +3994,15 @@ if (!reduce) {
   const d = $('#kbs'), x = $('#kbsX'), sw = $('#kbsOn'), kbB = $('#keysB');
   sw.setAttribute('aria-pressed', String(keysOn));
   sw.addEventListener('click', () => { keysOn = !keysOn; sw.setAttribute('aria-pressed', String(keysOn)); try { keysOn ? localStorage.removeItem('dafenka-pintasan') : localStorage.setItem('dafenka-pintasan', 'mati'); } catch (_) {} });
-  const open = () => { if (d.open || lbOn) return; if (menuOpen) setMenu(false); d.showModal(); if (lenis) lenis.stop(); x.focus(); };
-  d.addEventListener('close', () => { if (lenis) lenis.start(); });
+  const open = () => { if (d.open || lbOn) return; if (menuOpen) setMenu(false); d.showModal(); if (lenis) lenis.stop(); document.body.style.overflow = 'hidden'; x.focus(); };
+  d.addEventListener('close', () => { if (lenis) lenis.start(); document.body.style.overflow = ''; });
   if (kbB) kbB.addEventListener('click', () => open());
   x.addEventListener('click', () => d.close()); d.addEventListener('click', e => { if (e.target === d) d.close(); });
   addEventListener('keydown', e => { if (e.key === 'Escape' && d.open) { e.preventDefault(); d.close(); return; } if (e.key !== '?' || e.metaKey || e.ctrlKey || e.altKey || (!keysOn && !d.open)) return; const t = e.target; if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return; e.preventDefault(); d.open ? d.close() : open(); });
   if (kbB) kbB.insertAdjacentHTML('beforeend', '<kbd>?</kbd><span>pintasan</span>');
 }
+/* printing: every picture loads first, the lazy ones too */
+addEventListener('beforeprint', () => $$('img[loading="lazy"]').forEach(i => { i.loading = 'eager'; }));
 (document.fonts ? document.fonts.ready : Promise.resolve()).then(begin);
 setTimeout(begin, 1400);
 addEventListener('load', () => { measure(); nProg(); setTimeout(measure, 600); setTimeout(() => { if (hashAt && Math.abs(scrollY - hashAt[1]) < 4) { measure(); const y = anchorY(hashAt[0]); if (y != null) jumpNow(y); } hashAt = null; }, 700); });
@@ -3936,7 +4055,7 @@ function frame(now) {
     if (!k.hid) {
       const sw = reduce || !fine ? 360 : Math.round(eio(clamp((y - (k.top - vh * .75)) / (vh * .95))) * 360);
       if (sw !== kSw) { kSw = sw; kBig.style.setProperty('--sw', sw + 'deg'); }
-      if (fine) {
+      if (fine && !reduce) {
         kRx = damp(kRx, 7 - pny * 6, 5, dt); kRy = damp(kRy, -16 + pnx * 9, 5, dt);
         sv(kPhone, '--rx', kRx.toFixed(2) + 'deg'); sv(kPhone, '--ry', kRy.toFixed(2) + 'deg'); sv(kPhone, '--gl', ((kRy + 16) * 5.5).toFixed(1));
         kGx = damp(kGx, pnx * innerWidth * .14, 3.5, dt); kGy = damp(kGy, pny * innerHeight * .12, 3.5, dt); sv(kGlow, 'translate', `${kGx.toFixed(1)}px ${kGy.toFixed(1)}px`);

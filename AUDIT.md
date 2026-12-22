@@ -1,12 +1,14 @@
 # Audit dafenka.com
 
-21 Desember 2026 · perbaikan ada di commit `ed5a06e` dan sudah live di dafenka.com
+Putaran 1: 21 Desember 2026, commit `ed5a06e`. Putaran 2: 22 Desember 2026, lihat [Putaran 2](#putaran-2).
 
 ## Ringkasan
 
 Saya memeriksa halaman dafenka.com, aset, header HTTP, dan fungsi Supabase `send_bisik`, lalu memperbaiki semua masalah nyata yang ditemukan.
 
 **Hasilnya 72 masalah nyata, semuanya sudah diperbaiki dan sudah live.** Targetnya 100+, tetapi angka itu tidak saya kejar dengan temuan yang dibuat-buat. Di luar 72 itu ada 11 catatan yang sengaja tidak diubah dan 15 hal yang terlihat seperti masalah tetapi ternyata bukan bug. Semuanya dijelaskan di bawah.
+
+**Putaran 2 menemukan 21 masalah baru yang terbukti, semuanya juga sudah diperbaiki. Total dua putaran: 93.** Dua catatan putaran 1 (cetak dan keterangan jam) ikut diperbaiki. Satu kesimpulan "bukan bug" putaran 1 (nomor 13) ternyata keliru dan sudah dikoreksi. Rinciannya ada di [Putaran 2](#putaran-2).
 
 | Tingkat | Jumlah | Artinya |
 |---|---|---|
@@ -188,8 +190,8 @@ Semua temuan di bawah sudah diperbaiki.
 2. Fungsi `rls_auto_enable()` bisa dipanggil peran anon. Ini fungsi bawaan Supabase dan tidak berbahaya.
 3. Tidak ada `/.well-known/security.txt`. Opsional untuk situs pribadi.
 4. `Access-Control-Allow-Origin: *` adalah bawaan Vercel untuk file statis; tidak ada data pribadi di sana.
-5. Tidak ada gaya khusus untuk cetak.
-6. Keterangan selisih waktu di jam hero hanya muncul saat diarahkan mouse.
+5. ~~Tidak ada gaya khusus untuk cetak.~~ Ternyata hasil cetaknya rusak; diperbaiki di putaran 2 (P17).
+6. ~~Keterangan selisih waktu di jam hero hanya muncul saat diarahkan mouse.~~ Diperbaiki di putaran 2 (P7).
 7. CSP masih mengizinkan skrip dan gaya inline (`'unsafe-inline'`), karena seluruh situs ada di satu file. Hash akan rusak setiap kali halaman diperbarui.
 8. Tanggal rilis Patepang (8 Januari 2027, 00.00 WIB) ditulis langsung di kode. Ubah bila jadwalnya bergeser.
 9. Surat uji "Claude (tes)" (`d133b968-…`) masih ada di tabel `bisik`, menunggu konfirmasi untuk dihapus.
@@ -210,14 +212,105 @@ Semua temuan di bawah sudah diperbaiki.
 10. Cache gambar 1 hari, padahal Lighthouse menyarankan lebih lama. Nama file gambar tidak berversi, jadi cache panjang membuat gambar yang diganti tidak langsung terlihat. Setelah 1 hari browser hanya mengecek ETag (304), tidak mengunduh ulang.
 11. Loop `requestAnimationFrame` terus berjalan. Browser menghentikannya di tab tersembunyi, dan bagian berat sudah berhenti saat di luar layar.
 12. Alamat URL tidak berubah (#bagian) saat navigasi. Ini desain URL bersih; setiap judul bagian punya tombol salin tautan.
-13. Animasi CSS tanpa akhir semuanya memakai transform/opacity yang dikerjakan GPU.
+13. ~~Animasi CSS tanpa akhir semuanya memakai transform/opacity yang dikerjakan GPU.~~ **Koreksi di putaran 2:** kesimpulan ini keliru. Dua animasi tanpa akhir tetap memicu hitung ulang gaya walau elemennya di luar layar. Lihat P12.
 14. Angka hitung mundur Patepang terlihat seperti "0123456789…" di teks mentah. Angka gulir itu disembunyikan dari pembaca layar, yang mendapat angka aslinya.
 15. Kenaikan Total Blocking Time. Lihat catatan 11.
+
+## Putaran 2
+
+22 Desember 2026
+
+Putaran ini mencari hal yang belum terjangkau putaran 1: mode kontras tinggi Windows, cetak, mode gerak tenang, waktu yang dimajukan, alur keyboard per fitur, sentuh di iPhone, validator W3C, dan beban saat halaman diam.
+
+**Hasilnya 21 masalah baru yang terbukti, semuanya sudah diperbaiki.** Masih jauh dari target 100. Angka itu tidak saya tambah dengan temuan yang dibuat-buat. Pemeriksaan lain yang tidak menemukan masalah tetap saya catat di bawah. Satu dugaan sempat saya hitung, lalu saya cabut setelah dicek ulang (ukuran ikon game, bukan bug nomor 1).
+
+| Tingkat | Jumlah |
+|---|---|
+| Tinggi | 0 |
+| Sedang | 9 |
+| Rendah | 12 |
+
+### Cara memeriksa
+
+- Validator W3C (vnu) untuk HTML.
+- Emulasi mode kontras tinggi (`forced-colors`) dengan tangkapan layar setiap kontrol.
+- Cetak ke PDF A4, lalu tinta diukur per halaman dan per kata. Teks yang hanya ada di lapisan teks PDF tetapi tertutup tidak dihitung tercetak.
+- Jam browser yang dikendalikan, untuk melewati tengah malam WIB dan tanggal rilis Patepang.
+- Metrik Chrome (`RecalcStyleCount`) untuk beban saat halaman diam.
+- Pohon aksesibilitas Chromium untuk role, nama, dan deskripsi.
+- iPhone 13 (emulasi sentuh), mode tenang, dan `prefers-reduced-motion`.
+- Pengiriman surat tetap ke server tiruan. Tidak ada surat yang terkirim.
+
+Setiap temuan diuji dengan skrip yang sama sebelum dan sesudah diperbaiki, sebagian besar langsung pada versi sebelum putaran ini (commit `1c16928`). Temuan hanya dihitung bila gagal sebelum diperbaiki dan lolos sesudahnya. Pengecualiannya P18, yang dicek dari header produksi, serta P20 dan P21, yang cukup dibuktikan dengan membaca CSS-nya.
+
+### Sebelum dan sesudah
+
+| Pemeriksaan | Sebelum | Sesudah |
+|---|---|---|
+| Validator W3C, galat HTML | 9 | **0** |
+| Cetak A4 | 21 halaman, 9 hampir kosong; judul Kahade, Momen, dan Bisik tidak tercetak | **7 halaman**, semua bagian tercetak |
+| Hitung ulang gaya saat diam di dekat footer | ±300 per 5 detik | **0** |
+| Gerak di mode tenang saat mouse bergerak | ponsel miring sampai 11,5°, cahaya bergeser ±148 px, aura ikut bergeser | **diam** |
+| Kontras placeholder surat (teks 27 px) | 2,17:1 | **3,91:1** |
+| Kontras penghitung karakter | 2,17:1, peringatan 4,24:1 | **4,73:1**, peringatan **5,20:1** |
+| Pilihan kertas, tinta, dan sakelar di mode kontras tinggi | tidak terlihat atau tanpa tanda aktif | **terlihat, yang aktif ditandai** |
+
+Sisa 72 pesan validator W3C semuanya dari validator CSS-nya, yang belum mengenal CSS modern seperti `@property`, `container-type`, `field-sizing`, dan satuan kontainer. Browser memahami semuanya.
+
+### Daftar temuan
+
+| ID | Masalah | Tingkat | Lokasi | Perbaikan |
+|---|---|---|---|---|
+| P1 | Placeholder surat kontrasnya 2,17:1, di bawah 3:1 untuk teks besar. Penghitung karakter juga 2,17:1, dan warna peringatannya 4,24:1 | Sedang | Bisik, `.paper ::placeholder`, `.cnt` | Warna digelapkan: 3,91:1, 4,73:1, dan 5,20:1 |
+| P2 | Nama aksesibel tombol pintasan ("Pintasan keyboard") tidak memuat teks yang terlihat di tombol ("M menu B bisik ? pintasan"). axe menandainya sebagai pelanggaran label-in-name (WCAG 2.5.3) | Rendah | Menu, `#keysB` | `aria-label` dihapus. Nama kini "Lihat semua pintasan keyboard: M menu B bisik ? pintasan", dari awalan tersembunyi ditambah teks yang terlihat |
+| P3 | Menu yang terbuka tidak dikenali sebagai dialog. Tombolnya tidak memberi tahu bahwa ia membuka panel, dan axe melaporkan isi menu di luar landmark | Rendah | `#menu`, `#menuBtn` | `role="dialog"`, `aria-label="Menu"`, dan `aria-haspopup="dialog"` |
+| P4 | 8 tanggal catatan memakai `<time>` tanpa `datetime` ("Okt 2026" bukan format tanggal yang sah), dan tahun di lightbox berupa `<time>` kosong. Validator W3C mencatat 9 galat | Rendah | Catatan, lightbox | `datetime="2026-10"` dan seterusnya; tahun di lightbox ikut mengisi `dateTime` |
+| P5 | Di mode kontras tinggi Windows, pilihan kertas dan tinta tidak terlihat karena warnanya dihapus sistem, dan pilihan yang aktif tidak bisa dibedakan | Sedang | Bisik, `.pp`, `.ink` | Lingkaran diberi garis warna sistem dan pilihan aktif diberi cincin `Highlight`. Cincin penghitung karakter dan tepi keterangan jam juga diberi warna sistem |
+| P6 | Di mode kontras tinggi, sakelar "Gerak tenang" dan "Pintasan satu huruf" kehilangan tanda nyala atau mati | Sedang | Menu, dialog pintasan, `.calm-b .sw` | Sakelar digambar dengan warna sistem; posisi nyala memakai `Highlight` |
+| P7 | Keterangan selisih waktu di jam hero hanya muncul dengan mouse (catatan 6 putaran 1). Pengguna keyboard dan pembaca layar tidak mendapatkannya | Rendah | Hero, jam | Jam menjadi tombol yang bisa difokus. Keterangan muncul saat fokus keyboard, Enter atau Spasi membuka dan menutupnya, Esc menutupnya, dan isinya dibacakan sebagai deskripsi |
+| P8 | Chip di bawah layar ("Kembali", "Urungkan", "Lanjutkan") hilang sendiri setelah beberapa detik walau sedang difokus keyboard. Di mode tenang, chip juga hilang walau sedang ditunjuk mouse. Fokus lalu jatuh ke `<body>` | Sedang | `.rtn` | Waktunya berhenti selama chip difokus atau ditunjuk, di semua mode. Setelah dipakai, fokus pindah ke tujuannya; setelah ditutup, fokus kembali ke asalnya |
+| P9 | Saat kertas dibuang lewat keyboard, tombol "Buang kertas ini" ikut hilang dan fokus jatuh ke `<body>`. "Urungkan" ada di akhir halaman, jadi praktis tidak terjangkau sebelum waktunya habis | Sedang | Bisik, `#bToss` | Fokus pindah ke "Urungkan"; setelah diurungkan, isi surat pulih dan fokus kembali ke kertas |
+| P10 | Di mode tenang, halaman di belakang dialog pintasan masih bisa digulir | Rendah | `#kbs` | Gulir halaman dikunci selama dialog terbuka |
+| P11 | Mode tenang dan pengaturan "kurangi gerak" di sistem tidak menghentikan efek yang mengikuti mouse: ponsel Kahade miring sampai 11,5°, cahayanya bergeser ±148 px, dan aura hero ikut bergeser serta melayang sendiri | Sedang | Hero, Karya | Efek itu mati saat mode tenang atau "kurangi gerak" aktif; di mode biasa tetap seperti semula |
+| P12 | Dua animasi tanpa akhir (petunjuk gulir di hero dan titik hitung mundur Patepang) terus berjalan di luar layar, memicu ±300 hitung ulang gaya per 5 detik saat halaman diam. Ini mengoreksi bukan bug nomor 13 putaran 1 | Rendah | `.hero-go`, `.st-cd` | Animasi dijeda saat elemennya tidak terlihat |
+| P13 | "Catatan acak" kadang tidak bergerak. Di ujung kanan jalur, ia bisa memilih catatan terakhir yang posisi gulirnya tidak bisa dicapai, jadi tidak ada yang berubah (peluang 1 dari 7 di desktop) | Rendah | Catatan, `#nRnd` | Hanya memilih posisi gulir yang bisa dicapai dan berbeda dari posisi sekarang |
+| P14 | Label hitung mundur Patepang diperbarui tiap jam sejak halaman dibuka, jadi setelah pukul 00.00 WIB label lama ("2 hari lagi") bisa bertahan sampai 59 menit | Rendah | Karya, `#ptCd` | Diperbarui tepat setelah tengah malam WIB dan saat tab dibuka kembali |
+| P15 | Di gambar surat yang disimpan, kata yang sangat panjang tanpa spasi (misalnya tautan) keluar melewati tepi kertas | Rendah | `letterCard()` | Kata panjang dipatahkan ke baris berikutnya |
+| P16 | Di gambar surat yang disimpan, surat yang panjang (16 baris) terpotong di atas dan bawah | Sedang | `letterCard()` | Isi dikecilkan sampai muat seluruhnya |
+| P17 | Hasil cetak rusak (catatan 5 putaran 1): 21 halaman, 9 di antaranya hampir kosong, dan judul Kahade, Momen, serta Bisik tidak tercetak | Sedang | Seluruh halaman | Gaya cetak khusus: adegan gulir dibentangkan menjadi dokumen 7 halaman, semua gambar dimuat sebelum mencetak, dan setiap pelajaran di Jalan ikut tercetak |
+| P18 | Tidak ada header `Cross-Origin-Opener-Policy`, jadi jendela situs lain yang membuka atau dibuka situs ini tetap bisa saling mereferensikan | Rendah | `vercel.json` | `same-origin` |
+| P19 | "Kembali ke atas" di footer hanya menggulir. Fokus keyboard tertinggal di footer, jadi Tab berikutnya tidak dimulai dari atas | Sedang | Footer, `.ft-up` | Fokus ikut pindah ke awal halaman |
+| P20 | Deklarasi garis bawah di `.all` tidak pernah berlaku karena tertimpa | Rendah | CSS `.all` | Dihapus |
+| P21 | `-webkit-font-smoothing` ditulis dua kali di `body` | Rendah | CSS `body` | Duplikat dihapus |
+
+### Catatan yang tidak diubah
+
+1. Chip "Lanjutkan" (muncul saat kembali berkunjung) letaknya di akhir halaman, jadi pengguna keyboard baru mencapainya setelah semua elemen lain. Tujuan yang sama bisa dicapai lewat menu atau pintasan J dan K. Memindahkannya mengubah urutan baca seluruh halaman, jadi tidak saya ubah.
+
+### Diperiksa, ternyata bukan bug
+
+1. Lighthouse menandai ikon game 256 px (`ic-ular`, `ic-congklak`, `ic-ludo`) terlalu besar. Sempat saya kecilkan, lalu saya kembalikan: ikon yang sama dipakai sampai 68 px di marquee dan di kanvas hero, jadi resolusi itu dibutuhkan di layar retina.
+2. axe melaporkan kontras 2:1 pada judul "Yang saya bangun" setelah halaman langsung melompat ke bawah. Itu keadaan sebelum judul muncul (opacity 0,3). Saat digulir kembali ke sana, judul tampil penuh. Ini sudah diuji lewat lompatan dan lewat tautan `#momen`.
+3. Kontras panggung game yang dilaporkan Lighthouse di produksi. Dalam keadaan diam, axe tidak menemukan pelanggaran, di desktop maupun iPhone.
+4. Alur sentuh di iPhone berjalan semua: geser catatan, geser dan tutup lightbox, geser peta, lampu, pilihan pembuka surat, dan kirim (ke server tiruan).
+5. Halaman 404: axe 0 pelanggaran, `noindex`, judul, dan ikon ada.
+6. Header dan jenis konten semua file di produksi sesuai.
+7. "Forced reflow" saat memuat adalah layout awal dan tidak berulang.
+8. Kata besar di footer, merpati, dan penghitung tepat di 280 karakter tampil benar.
+9. JavaScript dan CSS tidak di-minify, dan sebagian tidak terpakai saat memuat. Ini konsekuensi situs satu file tanpa proses build, sama seperti di putaran 1.
+10. Juga diperiksa ulang tanpa temuan:
+    - tata letak di 19 lebar layar;
+    - target sentuh (≥24 px) dan font kolom isian (≥16 px, jadi iPhone tidak memperbesar);
+    - mendarat langsung di `#bagian`, kembalinya fokus setelah overlay ditutup, dan kunci gulir;
+    - jalur galat pengiriman surat (400, 429, 500, offline) dan mode penyimpanan diblokir;
+    - jarak teks (WCAG 1.4.12), EXIF foto, JSON-LD, manifest, RLS Supabase, ESLint, dan kompatibilitas browser (ES2017);
+    - unduhan kalender, dadu, dan sapaan sesuai jam.
 
 ## Penting untuk ke depan
 
 - **Perbaikan ini ada di repo, bukan di artefak Claude "Prototipe dafenka.com".** Kalau artefak itu disalin lagi ke repo, semua perbaikan ini tertimpa. Edit berikutnya sebaiknya dilakukan di repo, atau perubahan di artefak disalin ke repo dengan hati-hati.
 - Kalau nanti menambah layanan luar (analitik, embed YouTube/Spotify, font dari luar), tambahkan host-nya ke CSP di `vercel.json`. Kalau tidak, browser akan memblokirnya.
 - Font dan file di `vendor/` di-cache 1 tahun. Kalau isinya diganti, ganti juga nama file atau foldernya (misalnya `fonts/v2/`).
+- Gaya cetak ada di akhir blok `<style>` terakhir (`@media print`). Kalau menambah bagian baru dengan efek gulir, cek juga hasil cetaknya (Ctrl+P).
 - `sitemap.xml` punya tanggal `lastmod`. Perbarui bila isi halaman berubah banyak (opsional).
 - Kalau ada yang salah setelah perubahan ini: Vercel, Deployments, pilih deployment sebelumnya, lalu Instant Rollback.
