@@ -183,6 +183,8 @@ button.keys:hover{color:var(--ink)}
 .menu-pv::after{content:"";position:absolute;inset:auto 0 0;height:36%;z-index:1;background:linear-gradient(transparent,rgba(0,0,0,.5))}
 .pv-cap{opacity:0;transform:translateY(10px);transition:opacity .2s,transform .4s;position:absolute;z-index:2;left:clamp(22px,3vw,44px);right:clamp(22px,3vw,44px);bottom:clamp(24px,4.4vh,44px);margin:0;color:#fff;font-size:clamp(16px,1.25vw,20px);font-weight:500;letter-spacing:-.015em}
 @media (max-width:899px){.menu-pv{display:none}}
+/* its pictures are only fetched once someone reaches for the menu */
+.menu:not(.warm) .menu-pv{display:none}
 @media (min-width:900px){.hd.mopen .cta{background:#f2f2f0;color:#060606}}
 .menu.open .pv-cap{opacity:1;transform:none;transition:opacity .5s ease-out .45s,transform .8s cubic-bezier(.22,1,.36,1) .45s}
 .menu-ft{display:flex;flex-wrap:wrap;align-items:center;gap:0 26px;font-size:15px;opacity:0;transform:translateY(16px);transition:opacity .18s,transform .4s}
@@ -1243,19 +1245,16 @@ h2,h3{break-after:avoid;break-inside:avoid}
 .k-lock{color:#111!important}
 .st-cta{color:#111!important;background:none!important;box-shadow:none!important;padding:0!important;min-height:0!important;text-decoration:underline}
 .st-cta::after{display:none!important}
-/* what it should feel like */
-.love-st{display:block!important;padding:9mm 0 0}
-.make{display:block!important;font-size:20pt!important;line-height:1.25!important;text-align:left!important;padding:0!important;color:#111!important}
-.make p,.mk1{display:inline!important;white-space:normal!important;text-wrap:wrap!important}
-.make p+p::before{content:" "}
-.chip{display:inline!important;height:auto!important;padding:0!important;font-size:1em!important;background:none!important;color:inherit!important;vertical-align:baseline!important;box-shadow:none!important}
+/* what it should feel like: on screen the words take turns, on paper all four are written out */
+.love-st{display:none!important}
+.love .sr{position:static!important;width:auto;height:auto;overflow:visible;clip:auto;clip-path:none;white-space:normal;padding:9mm 0 0;font:500 16pt/1.35 var(--fd);font-stretch:88%;letter-spacing:-.03em;text-wrap:balance}
 /* notes */
-.notes{padding:9mm 0 0!important}
+.notes{padding:0!important;break-before:page}
 .ghost{color:#111!important;text-align:left!important;font-size:28pt!important;line-height:1!important}
 .n-body{display:block!important;margin:2mm 0 0!important;padding:0!important}
 .n-l{padding:0!important}
 .n-track{display:grid!important;grid-template-columns:1fr 1fr;gap:5mm!important;overflow:visible!important;padding:4mm 0 0!important;scroll-snap-type:none!important}
-.note{flex:none!important;min-height:0!important;break-inside:avoid;border:1px solid #bbb!important;box-shadow:none!important;background:#fff!important;transform:none!important;opacity:1!important}
+.note{flex:none!important;min-height:0!important;padding:5mm 6mm 4mm!important;break-inside:avoid;border:1px solid #bbb!important;box-shadow:none!important;background:#fff!important;transform:none!important;opacity:1!important}
 /* moments */
 .moments{padding:9mm 0 0!important}
 .m-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:6mm!important;margin-top:5mm!important}
@@ -1287,6 +1286,8 @@ h2,h3{break-after:avoid;break-inside:avoid}
 </style>
 <noscript><style>
 /* without JavaScript nothing scrolls the scenes along, so they lie flat, one after another, with only what still works */
+/* the header cannot change colour on its own here, so it stays with the opening instead of riding over the dark scenes */
+.hd{position:absolute;grid-template-columns:1fr auto}
 .gap{width:.28em}
 .stats .stat:first-child,.ft-now,#heroGo,#menuBtn,.st-bell,.st-cd,.g-dice,#copyMail,.note .n-act,.n-btns,.n-prog,.tour,.road-map,.map-hint,.b-prompts,.b-cord,.pps,.inks,.cnt,.cic,.q-cv,.love canvas,#bNote,.mq-c[aria-hidden]{display:none}
 .intro,.love,.quote{height:auto}
@@ -1312,7 +1313,7 @@ h2,h3{break-after:avoid;break-inside:avoid}
 .ph-i .c{opacity:1}
 .ri{flex-wrap:wrap;color:var(--ink)}
 .ri::after{content:attr(data-t);position:static;flex-basis:100%;height:auto;max-width:60ch;padding:4px 0 10px;background:none;transform:none;opacity:1;font:400 16px/1.5 "Inter Tight",system-ui,sans-serif;letter-spacing:0;color:#5f5f5b}
-.q-st{display:block}
+.q-st{display:block;place-items:normal}
 .q1{margin:0;padding:20vh var(--pad)}
 .q1 span,.q2 span{opacity:1}
 .curtain{position:relative;inset:auto;padding:20vh 0;transform:none}
@@ -1859,9 +1860,11 @@ function readGap() { const sr = stage.getBoundingClientRect(), gr = gap.getBound
 const GH = $('#ghL'), AU = $('#auL');
 function buildGhost() {
   if (!gapR) return;
-  // Safari has no canvas filter: there the rows are drawn small and stretched, which blurs them just as well
-  const g = GH.getContext('2d'), blur = 'filter' in g, q = blur ? 1 : 1 / 7;
-  GH.width = Math.max(2, Math.round((W + 48) * q)); GH.height = Math.max(2, Math.round((H + 48) * q));
+  // Safari has no canvas filter: there the rows are drawn small and enlarged in two smooth steps, which blurs them just as well
+  const big = GH.getContext('2d'), blur = 'filter' in big, q = blur ? 1 : 1 / 7;
+  GH.width = Math.max(2, Math.round(W + 48)); GH.height = Math.max(2, Math.round(H + 48));
+  const sm = blur ? GH : document.createElement('canvas'), g = blur ? big : sm.getContext('2d');
+  if (!blur) { sm.width = Math.max(2, Math.round((W + 48) * q)); sm.height = Math.max(2, Math.round((H + 48) * q)); }
   g.setTransform(q, 0, 0, q, 24 * q, 24 * q); g.imageSmoothingQuality = 'high'; if (blur) g.filter = 'blur(5px)';
   const cxg = gapR.x + gapR.w / 2, cyg = gapR.y + gapR.h / 2, st = hs + hsp, half = Math.ceil((W / 2 + 24) / st) + 1, r = rng(3);
   const rows = tall ? [[-1.3, .09], [1.3, .15], [2.45, .07]] : [[-1.22, .055], [1.22, .19], [2.4, .09]];
@@ -1870,7 +1873,12 @@ function buildGhost() {
     if (x < -hs - 24 || x > W + hs + 24) continue;
     g.globalAlpha = a * (.55 + r() * .7); g.drawImage(TILES[(r() * NK) | 0], x - hs / 2, y - hs / 2, hs, hs);
   }
-  g.globalAlpha = 1; if (blur) g.filter = 'none';
+  g.globalAlpha = 1;
+  if (blur) g.filter = 'none';
+  else {
+    const mid = document.createElement('canvas'), m = mid.getContext('2d'); mid.width = Math.round(sm.width * 2.6); mid.height = Math.round(sm.height * 2.6);
+    m.imageSmoothingQuality = 'high'; m.drawImage(sm, 0, 0, mid.width, mid.height); big.imageSmoothingQuality = 'high'; big.drawImage(mid, 0, 0, GH.width, GH.height);
+  }
   ghostDirty = false;
 }
 function buildAura() {
@@ -2511,8 +2519,10 @@ function noteCard(n) {
   const g = c.getContext('2d'), st = getComputedStyle(n), t1 = st.getPropertyValue('--t1').trim() || '#ccc', t2 = st.getPropertyValue('--t2').trim() || '#999';
   const text = n.querySelector('h3').textContent.replace(/\s+/g, ' ').trim(), date = n.querySelector('time').textContent.trim(), tags = [...n.querySelectorAll('.n-tags li')].map(l => l.textContent.trim());
   const ls = v => { try { g.letterSpacing = v; } catch (_) {} };
-  // setting the font resets its width, so measuring and drawing both go through here
-  const quoteFont = () => { g.font = '500 semi-condensed 78px "Bricolage Grotesque", "Inter Tight", sans-serif'; ls('-3px'); };
+  // setting the font resets its width, so measuring and drawing both go through here;
+  // Safari ignores the width named here and takes the one of the canvas itself, as long as that stands in the page
+  c.style.cssText = 'position:fixed;left:0;top:0;visibility:hidden;font-stretch:87.5%';
+  const quoteFont = () => { document.body.appendChild(c); g.font = '500 semi-condensed 78px "Bricolage Grotesque", "Inter Tight", sans-serif'; c.remove(); ls('-3px'); };
   // paper and dots
   g.fillStyle = '#f2f2f0'; g.fillRect(0, 0, W, H); g.fillStyle = 'rgba(13,13,13,.11)';
   for (let y = 18; y < H; y += 36) for (let x = 18; x < W; x += 36) { g.beginPath(); g.arc(x, y, 1.7, 0, TAU); g.fill(); }
@@ -2926,7 +2936,9 @@ function mcUp() {
   });
 }
 const menuBack = backGuard(() => setMenu(false));
+for (const t of ['pointerenter', 'focus']) menuBtn.addEventListener(t, () => menu.classList.add('warm'), { once: true });
 function setMenu(o, kb) {
+  if (o && !menu.classList.contains('warm')) { menu.classList.add('warm'); void menu.offsetWidth; }
   if (o && !menuOpen) mcUp(); if (o) rtnHide(); menuBack(o);
   tmOver = o ? '#f2f2f0' : ''; tmSet();
   if (o && !pvHi && innerWidth > 899) { pvHi = true; $$('.pv img[data-hi]').forEach(i => { const im = new Image(); im.decoding = 'async'; im.onload = () => { i.src = im.src; }; im.src = i.dataset.hi; }); }
@@ -3264,7 +3276,7 @@ const lbPut = r => { lbFig.style.left = r.x + 'px'; lbFig.style.top = r.y + 'px'
 const lbFlip = (from, to) => `translate3d(${(from.left - to.x).toFixed(1)}px,${(from.top - to.y).toFixed(1)}px,0) scale(${(from.width / to.w).toFixed(4)},${(from.height / to.h).toFixed(4)})`;
 const lbThumbs = SHOTS.map((o, i) => {
   const b = document.createElement('button'), im = document.createElement('img');
-  b.type = 'button'; b.className = 'lb-t'; b.tabIndex = -1; b.setAttribute('aria-hidden', 'true'); im.alt = ''; im.decoding = 'async'; im.src = o.c.getAttribute('src'); b.appendChild(im);
+  b.type = 'button'; b.className = 'lb-t'; b.tabIndex = -1; b.setAttribute('aria-hidden', 'true'); im.alt = ''; im.decoding = 'async'; im.src = o.c.getAttribute('src').replace(/(\w+)[\w-]*\.webp$/, 'ubin-$1.webp'); b.appendChild(im); // forty pixels wide: the small tile is plenty
   b.addEventListener('click', e => { e.stopPropagation(); if (lbBusy) lbQ = i - lbI - lbD; else if (i !== lbI) lbGo(i - lbI); else return; buzz(6); });
   $('#lbTh').insertBefore(b, $('#lbPl')); return b;
 });
