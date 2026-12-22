@@ -1,6 +1,6 @@
 # Audit dafenka.com
 
-Putaran 1: 21 Desember 2026, commit `ed5a06e`. Putaran 2: 22 Desember 2026, lihat [Putaran 2](#putaran-2). Putaran 3: 22 Desember 2026, commit `be1c937`, lihat [Putaran 3](#putaran-3).
+Putaran 1: 21 Desember 2026, commit `ed5a06e`. Putaran 2: 22 Desember 2026, lihat [Putaran 2](#putaran-2). Putaran 3: 22 Desember 2026, commit `be1c937`, lihat [Putaran 3](#putaran-3). Putaran 4: 22 Desember 2026, commit `a233673` dan `223b92e`, lihat [Putaran 4](#putaran-4).
 
 ## Ringkasan
 
@@ -11,6 +11,8 @@ Saya memeriksa halaman dafenka.com, aset, header HTTP, dan fungsi Supabase `send
 **Putaran 2 menemukan 21 masalah baru yang terbukti, semuanya juga sudah diperbaiki. Total dua putaran: 93.** Dua catatan putaran 1 (cetak dan keterangan jam) ikut diperbaiki. Satu kesimpulan "bukan bug" putaran 1 (nomor 13) ternyata keliru dan sudah dikoreksi. Rinciannya ada di [Putaran 2](#putaran-2).
 
 **Putaran 3 menemukan 119 masalah baru yang terbukti: 74 di situs utama, Supabase, dan hosting, serta 45 di tiga game (ludo, ular tangga, congklak). Total tiga putaran: 212.** Semuanya sudah diperbaiki. Perbaikan situs utama sudah live. Perbaikan game sudah ada di repo masing-masing, tetapi baru live setelah game-nya diunggah lagi ke Cloudflare Pages. Dua pernyataan lama yang keliru juga dikoreksi. Rinciannya ada di [Putaran 3](#putaran-3).
+
+**Putaran 4 menemukan 122 masalah baru yang terbukti: 69 di situs utama dan 53 di tiga game. Total empat putaran: 334.** Dari 122 itu, 121 sudah diperbaiki dan satu menunggu keputusanmu (tanggal rilis Patepang, S138). Perbaikan situs utama sudah live. Perbaikan game baru live setelah diunggah ke Cloudflare Pages. Rinciannya ada di [Putaran 4](#putaran-4).
 
 Tabel di bawah ini hanya untuk putaran 1.
 
@@ -66,7 +68,7 @@ Diukur dengan Lighthouse di dafenka.com dari mesin yang sama.
 | html-validate | 9 galat | **0** |
 | ESLint | 4 peringatan | **0** |
 | Cincin fokus di bawah 3:1 | 9 dari 86 | **0** |
-| Elemen fokus yang tak terlihat saat di-Tab | 2 | **0 dari 70** |
+| Elemen fokus yang tak terlihat saat di-Tab | 2 | **0 dari 70** (di ukuran layar lain masih ada, beres di putaran 4: S75, S76, S77) |
 | Header keamanan | hanya HSTS | + CSP, nosniff, X-Frame-Options, Referrer-Policy, Permissions-Policy |
 | robots.txt, sitemap.xml, favicon.ico, manifest | 404 | **200** |
 | Halaman yang tidak ada | 404 bawaan Vercel (bahasa Inggris) | 404 berbahasa Indonesia |
@@ -197,7 +199,7 @@ Semua temuan di bawah sudah diperbaiki.
 5. ~~Tidak ada gaya khusus untuk cetak.~~ Ternyata hasil cetaknya rusak; diperbaiki di putaran 2 (P17).
 6. ~~Keterangan selisih waktu di jam hero hanya muncul saat diarahkan mouse.~~ Diperbaiki di putaran 2 (P7).
 7. CSP masih mengizinkan skrip dan gaya inline (`'unsafe-inline'`), karena seluruh situs ada di satu file. Hash akan rusak setiap kali halaman diperbarui.
-8. Tanggal rilis Patepang (8 Januari 2027, 00.00 WIB) ditulis langsung di kode. Ubah bila jadwalnya bergeser.
+8. Tanggal rilis Patepang (8 Januari 2027, 00.00 WIB) ditulis langsung di kode. Ubah bila jadwalnya bergeser. Putaran 4 menemukan patepang.com menulis tanggalnya belum ditentukan (S138).
 9. Surat uji "Claude (tes)" (`d133b968-…`) masih ada di tabel `bisik`, menunggu konfirmasi untuk dihapus.
 10. ~~Tautan keluar (subdomain game, kahade.id, patepang.com, Instagram, GitHub, Telegram, LinkedIn) tidak bisa saya cek, karena host-host itu diblokir dari lingkungan audit.~~ Di putaran 3, kahade.id, patepang.com, dan ketiga game sudah dicek dan menjawab 200. Instagram, GitHub, Telegram, dan LinkedIn masih belum bisa dicek dari sini, jadi sebaiknya diklik manual sekali.
 11. Saat halaman mulai berjalan ada tugas JavaScript dan layout sekitar 300–400 ms di ponsel (simulasi). Tugas itu sudah ada di versi lama juga. Saya membuktikannya dengan Lighthouse pada versi lama dan baru dengan Lenis aktif di keduanya. Bedanya, dulu tugas itu terjadi sebelum halaman tampil (detik 5,4) sehingga tidak dihitung di Total Blocking Time. Sekarang halaman tampil lebih cepat (detik 1,9 di produksi), jadi tugas yang sama ikut terhitung. Memecah tugas itu butuh merombak animasi gulir, jadi tidak saya kerjakan di audit ini.
@@ -207,14 +209,14 @@ Semua temuan di bawah sudah diperbaiki.
 1. Validasi di halaman sudah cocok dengan `send_bisik`: 1–280 karakter, nama paling banyak 40, jenis surat, tinta, kertas, honeypot, dan batas 3 surat per 10 menit serta 20 per hari.
 2. Kontras rendah pada judul sebelum animasinya muncul. Lighthouse mengukur saat halaman baru dimuat; setelah muncul, kontrasnya cukup (axe: 0 pelanggaran).
 3. Panggung game yang redup sebelum aktif. Dekorasi saat transisi; setelah aktif kontrasnya cukup.
-4. "Offscreen images": foto Momen juga dipakai dinding ubin di hero, jadi memang perlu dimuat.
+4. ~~"Offscreen images": foto Momen juga dipakai dinding ubin di hero, jadi memang perlu dimuat.~~ **Koreksi di putaran 4:** ubinnya cukup memakai file kecil. Lihat S127.
 5. "Modern image formats": tekstur grain dibuat di perangkat, bukan file gambar.
 6. "Responsive images" untuk ikon: ikon yang sama dipakai di beberapa ukuran dan diambil dari cache.
 7. JavaScript dan CSS tidak di-minify. Ini konsekuensi situs satu file tanpa proses build; setelah Brotli, HTML-nya 120 KB.
 8. Ukuran DOM besar karena banyak elemen dekoratif; tidak menimbulkan masalah dalam uji.
 9. LCP tertunda oleh intro pembuka. Desain yang disengaja.
 10. Cache gambar 1 hari, padahal Lighthouse menyarankan lebih lama. Nama file gambar tidak berversi, jadi cache panjang membuat gambar yang diganti tidak langsung terlihat. Setelah 1 hari browser hanya mengecek ETag (304), tidak mengunduh ulang.
-11. Loop `requestAnimationFrame` terus berjalan. Browser menghentikannya di tab tersembunyi, dan bagian berat sudah berhenti saat di luar layar.
+11. Loop `requestAnimationFrame` terus berjalan. Browser menghentikannya di tab tersembunyi, dan bagian berat sudah berhenti saat di luar layar. **Koreksi di putaran 4:** ada dua animasi yang ternyata belum berhenti. Lihat S128 dan S129.
 12. Alamat URL tidak berubah (#bagian) saat navigasi. Ini desain URL bersih; setiap judul bagian punya tombol salin tautan.
 13. ~~Animasi CSS tanpa akhir semuanya memakai transform/opacity yang dikerjakan GPU.~~ **Koreksi di putaran 2:** kesimpulan ini keliru. Dua animasi tanpa akhir tetap memicu hitung ulang gaya walau elemennya di luar layar. Lihat P12.
 14. Angka hitung mundur Patepang terlihat seperti "0123456789…" di teks mentah. Angka gulir itu disembunyikan dari pembaca layar, yang mendapat angka aslinya.
@@ -542,11 +544,288 @@ Ketiga game diunggah langsung ke Cloudflare Pages, dan saya tidak punya akses ke
 5. Izin tabel dan fungsi Supabase aman, dan kunci di halaman memang kunci publik.
 6. Judul menu berbeda antara nama aksesibel dan teksnya menurut axe. Penyebabnya angka hiasan di sebelah judul, bukan teks yang salah.
 
+## Putaran 4
+
+22 Desember 2026
+
+Putaran ini memeriksa dafenka.com dan ketiga game lagi, dengan cara yang belum dipakai sebelumnya: browser Firefox dan WebKit (mesin yang dipakai Safari), HP rebah dan laptop yang di-zoom, urutan baca untuk pembaca layar, unduhan yang putus di tengah jalan, dan ketukan beruntun.
+
+**Hasilnya 122 masalah baru yang terbukti: 69 di situs utama dan 53 di game. 121 sudah diperbaiki. Satu lagi, S138, menunggu keputusanmu karena menyangkut isi.** Setiap temuan dibuktikan dulu di versi lama, dan tidak ada yang mengulang temuan putaran 1 sampai 3.
+
+| | Sedang | Rendah | Jumlah | Status |
+|---|---|---|---|---|
+| Situs utama dan hosting | 23 | 46 | 69 | live, kecuali S138 |
+| Tiga game | 21 | 32 | 53 | di repo, menunggu diunggah ke Cloudflare |
+| Jumlah | 44 | 78 | 122 | |
+
+Tidak ada temuan tingkat Tinggi.
+
+### Cara memeriksa
+
+- Halaman yang sama dibuka di Chromium 158, Firefox, dan WebKitGTK 2.52, lalu dibandingkan bagian demi bagian.
+- Ukuran layar dari 320x256 (laptop dengan zoom 400%) sampai 3440 px, HP rebah, tablet tegak, dan HP yang diputar di tengah kegiatan.
+- Seluruh halaman ditelusuri dengan Tab dan Shift+Tab, dan setiap yang difokus dicek apakah tertutup sesuatu.
+- Pohon aksesibilitas dibaca saat halaman belum digulir, seperti yang dilakukan pembaca layar.
+- Klik beruntun, tombol yang masih ditekan saat layar berganti, dialog yang ditumpuk, dan tab yang ditutup saat surat sedang dikirim. Semua surat uji pergi ke server tiruan.
+- Game: dimainkan sampai selesai, dijeda, dilanjutkan, dibuka tanpa internet, tanpa WebGL, tanpa JavaScript, dengan unduhan yang gagal, dan di browser tanpa import map.
+- Semua uji putaran 1 sampai 3 dijalankan lagi, ditambah pemakaian acak ratusan langkah di situs utama dan ketiga game tanpa satu pun galat.
+- Beberapa perbaikan pertama saya sendiri keliru, dan ketahuan sebelum dirilis. Contohnya, perbaikan pertama S127 malah membuat unduhan awal lebih berat, dan perbaikan pertama S124 tidak berpengaruh di WebKit.
+
+Batasnya: Safari asli di iPhone dan Mac tidak bisa dijalankan dari sini. WebKitGTK memakai mesin yang sama, tetapi bukan aplikasi yang sama. Firefox di sini tidak punya WebGL, jadi papan 3D game tidak teruji di Firefox.
+
+### Sebelum dan sesudah
+
+| Pemeriksaan | Sebelum | Sesudah |
+|---|---|---|
+| Total unduhan saat memuat di produksi, ponsel dan desktop | 821 dan 866 KiB | **521 KiB** |
+| Hitung ulang tata letak sesudah "Siapa saya", saat diam | 60 per detik | **0** |
+| Bidang foto yang diperbesar, HP rebah 667x375 | 9% layar | **seluruh layar** |
+| "Suratmu sudah sampai." di HP rebah | 0% terlihat | **terlihat** |
+| Kontras menu yang diredupkan | 1,56:1 | **3,26:1** |
+| Ludo saat server Google Fonts menggantung 9 detik | menu muncul sesudah 9,2 detik | **tidak lagi bergantung ke sana** (setelah diunggah) |
+| Perintah gambar per detik saat game dijeda | ular tangga 4.216, congklak 696 | **0** (setelah diunggah) |
+| Ketajaman gambar congklak sesudah tiga kali jeda | 1,25 kali | **tetap 2 kali** (setelah diunggah) |
+| Game tanpa internet setelah satu kunjungan | ular tangga dan congklak | **ketiganya** (setelah diunggah) |
+
+Lighthouse di dafenka.com, diukur tepat sebelum dan sesudah rilis dari mesin yang sama (ponsel 3 kali, desktop 2 kali, yang ditulis angka tengahnya):
+
+| | Sebelum | Sesudah |
+|---|---|---|
+| Performa ponsel | 83 | 83 |
+| Performa desktop | 81,5 | 82 |
+| Largest Contentful Paint ponsel | 3,3 s | 3,6 s |
+| Total Blocking Time ponsel | 310 ms | 227 ms |
+| Aksesibilitas, Best Practices, SEO | 97, 100, 100 | 97, 100, 100 |
+
+Unduhannya jauh lebih ringan, tetapi skornya setara. Selisih beberapa poin dan sepersekian detik masih dalam variasi antar pengukuran.
+
+### Daftar temuan: situs utama
+
+#### Papan ketik dan pembaca layar
+
+| ID | Masalah | Tingkat | Perbaikan |
+|---|---|---|---|
+| S75 | Tab ke tautan pertama di kaki halaman: fokusnya tertutup penuh oleh bagian Bisik (WCAG 2.4.11) | Sedang | Halaman ikut bergeser sampai yang difokus terlihat |
+| S76 | Shift+Tab: tombol catatan, nama nilai, dan pilihan kertas berhenti di bawah header yang menempel | Sedang | Browser diberi tahu tinggi header (`scroll-padding`) |
+| S77 | Tab dari kartu game mendarat di "Salin tautan ke bagian Catatan" saat adegan gelap masih menutupi judulnya | Sedang | Digeser ke tempat judulnya sudah terbuka |
+| S78 | Kalimat inti "Saya percaya hidup bukan perlombaan…" tidak ada di pohon aksesibilitas sebelum bagian itu digulir, jadi pembaca layar melewatinya | Sedang | Selalu ada |
+| S79 | Kartu Kahade dan Patepang hilang dari pohon aksesibilitas begitu tertutup kartu berikutnya. Shift+Tab melompati 4 tombol | Sedang | Tetap terbaca dan tercapai; halamannya bergeser ke kartu itu |
+| S80 | Sesudah pindah foto lalu menutup foto besar, fokus ada di foto yang jauh di luar layar (952 px di 1440x900) | Sedang | Foto itu digulir ke layar dulu |
+| S81 | Tab ke catatan berikutnya: jejeran kartunya tidak ikut bergeser, tombolnya separuh di luar layar | Rendah | Kartu yang difokus bergeser masuk |
+| S82 | Tiga dari empat kalimat "Saya membuat … terasa …" tidak pernah terbaca pembaca layar | Rendah | Kalimat lengkapnya tersedia untuk pembaca layar |
+| S83 | Di HP, "Momen lainnya" terbaca sebelum foto terakhir padahal tampil sesudahnya | Rendah | Urutannya mengikuti tampilan |
+| S84 | Menu: saat satu tautan ditunjuk, lima lainnya meredup sampai 1,56:1 (huruf besar butuh 3:1) | Rendah | 3,26:1 |
+| S85 | Sakelar yang mati hanya 1,35:1 terhadap latarnya (butuh 3:1) | Rendah | 3,09:1 |
+
+#### HP rebah, jendela pendek, dan zoom
+
+| ID | Masalah | Tingkat | Perbaikan |
+|---|---|---|---|
+| S86 | HP kecil yang direbahkan dan laptop dengan zoom 200 sampai 400%: "Dafenka" keluar dari atas layar, "Rythan" menimpa kalimat pembuka dan tombol gulir | Sedang | Nama satu baris di layar pendek; kalimat pembuka punya baris sendiri |
+| S87 | Penjelasan, tahun, dan peran ketiga karya hilang total di layar setinggi 480 px ke bawah | Sedang | Tetap ada, panggungnya yang memanjang |
+| S88 | HP rebah: judul bagian pecah jadi 3 sampai 5 baris dan memakan sampai 70% tinggi layar | Sedang | Judul memakai lebar penuh |
+| S89 | Sesudah surat dilipat, amplop dan tombolnya bisa di luar layar. Dengan Ctrl+Enter di 1280x593, "Serahkan ke merpati" 0% terlihat | Sedang | Amplop menyesuaikan tinggi layar dan halaman bergeser sampai tombolnya terlihat |
+| S90 | HP rebah: kabar "Suratmu sudah sampai." 0% terlihat | Sedang | Halaman bergeser ke kabarnya, kecuali kamu sudah pindah membaca bagian lain |
+| S91 | Begitu bilah alamat HP tersembunyi, pita terang setinggi bilah itu muncul di bawah semua adegan gelap | Sedang | Latar adegan setinggi layar terbesar (`100lvh`), isinya tetap di bagian yang selalu terlihat |
+| S92 | Memutar HP saat amplop menunggu: 189 dari 320 px amplopnya keluar layar | Rendah | Kembali ke tengah |
+| S93 | Halaman 404 di HP rebah: tombol "Kembali ke dafenka.com" terpotong | Rendah | Semuanya muat tanpa menggulir |
+
+#### Tata letak
+
+| ID | Masalah | Tingkat | Perbaikan |
+|---|---|---|---|
+| S94 | Pita karya kehabisan isi di layar lebar: sampai 470 px kosong di 1920 px dan 1.990 px di 3440 px. Tiap putaran juga melompat 5 px | Sedang | Isinya ditambah sesuai lebar layar, putarannya pas |
+| S95 | Tablet tegak: ikon yang mengorbit terpotong tepi layar | Sedang | Ukuran orbit dihitung dari titik terluarnya |
+| S96 | HP selebar 360 px ke bawah: nama media sosial tertindih lingkaran panah | Sedang | Huruf dan lingkarannya menyesuaikan |
+| S97 | Penutup: bunga, dahan, dan tahun menabrak kata "terburu-buru." 47 sampai 66 px di laptop umum, akarnya menabrak "Belajar" 14 sampai 62 px | Sedang | Tinggi tanaman mengikuti ruang yang tersisa |
+| S98 | Tautan ke potongan teks (dipakai hasil pencarian Google dan "Salin link ke sorotan" di Chrome) menggeser isi bagian dari dalam, sampai 320 px, dan pengunjung tidak bisa mengembalikannya | Sedang | Bagian itu tidak bisa lagi tergeser (`overflow: clip`) |
+| S99 | Baris ikon buram di belakang nama terpotong lurus di tepi layar saat kursor bergerak | Rendah | Dibuat lebih lebar dari layar |
+| S100 | HP: cahaya di belakang nama punya tepi tegak lurus selebar 7 sampai 8 px | Rendah | Dibuat lebih lebar dari layar |
+| S101 | Papan ular tangga "layar penuh" menyisakan celah 2 sampai 22 px di tepi | Rendah | Benar-benar penuh sampai kartunya tiba |
+| S102 | Di 1280 px, tombol lonceng Patepang jatuh sendirian ke baris kedua | Rendah | Selalu sebaris dengan hitung mundur |
+| S103 | Ikon di antara "Dafenka" dan "Rythan" tidak di tengah: 15 px di kiri, 23 px di kanan | Rendah | Di tengah celah yang terlihat |
+| S104 | HP: kertas yang sudah dilipat menyembul 8 sampai 13 px di bawah amplop | Rendah | Tetap di dalam amplop |
+| S105 | Layar sentuh yang mendatar: sesudah satu usapan, ikon pembuka tertinggal miring 7 sampai 14 px | Rendah | Usapan jari tidak lagi menggeser apa pun |
+| S106 | Garis tangan di "Siapa saya" tidak ikut pindah saat ukuran atau jarak huruf diubah pembaca, jadi mencoret kata | Rendah | Digambar ulang di tempat katanya |
+| S107 | Jarak huruf longgar: label bagian di header terpotong ("Siapa say") | Rendah | Kalau tidak muat, tombolnya hanya menulis "Menu" |
+| S108 | Jarak huruf longgar di 320 px: kalimat penutup terpotong kiri dan kanan | Rendah | Boleh pindah baris |
+
+#### Foto besar dan catatan
+
+| ID | Masalah | Tingkat | Perbaikan |
+|---|---|---|---|
+| S109 | Memperbesar foto tidak memperluas bidangnya: di HP rebah fotonya tetap terkurung di 9% layar | Sedang | Foto yang diperbesar memakai seluruh layar |
+| S110 | Tombol Tutup dan Esc diabaikan kalau ditekan saat foto sedang berganti | Sedang | Menutup kapan saja |
+| S111 | Komputer yang bisa berbagi file (Chrome dan Edge di Windows, Safari): "Simpan sebagai gambar" hanya menawarkan "Bagikan", tidak ada cara mengunduh | Sedang | Selalu ada "Unduh gambar"; "Bagikan" jadi pilihan kedua |
+| S112 | Klik panah foto beruntun hilang: 3 klik cepat hanya maju 1 foto | Rendah | Semua klik dihitung |
+| S113 | Klik panah catatan beruntun hilang: 3 klik cepat hanya maju 1 atau 2 catatan | Rendah | Semua klik dihitung |
+| S114 | Memutar HP saat foto diperbesar dan digeser: fotonya hilang dari layar | Rendah | Posisinya dihitung ulang |
+| S115 | Menutup dialog simpan gambar lalu cepat membuka kartu lain: kartu baru ikut tertutup sendiri | Rendah | Pewaktu lama dibatalkan |
+| S116 | Tombol "?" membuka daftar pintasan di atas dialog lain, lalu halaman di belakangnya bisa digulir | Rendah | Tidak dibuka kalau ada dialog lain |
+| S117 | Sesudah menyalin kutipan, memilih kalimat lain dalam 1 detik: tombol "Salin kutipan" yang baru langsung hilang | Rendah | Pewaktu lama dibatalkan |
+| S118 | Pilih semua lalu salin: daftar karya di pita terbawa dua kali | Rendah | Salinan hiasannya tidak ikut |
+
+#### Surat
+
+| ID | Masalah | Tingkat | Perbaikan |
+|---|---|---|---|
+| S119 | Tab ditutup saat merpati baru terbang di jaringan lambat: suratnya tidak pernah dikirim | Rendah | Pengiriman tetap diselesaikan browser, dan kunjungan berikutnya memberi tahu suratnya mungkin sudah sampai |
+| S120 | Penghitung 0/280 menimpa petunjuk nama di HP, dan nama panjang di semua layar | Rendah | Punya tempat sendiri |
+| S121 | Nama yang diisi otomatis browser menjadi kotak biru di atas kertas, warna tintanya hilang | Rendah | Tetap memakai kertas dan tinta yang dipilih |
+
+#### Safari dan Firefox
+
+| ID | Masalah | Tingkat | Perbaikan |
+|---|---|---|---|
+| S122 | WebKit: baris ikon di belakang nama tidak buram | Rendah | Dikaburkan dengan cara lain di sana |
+| S123 | WebKit: penanda langkah putih di atas latar terang, jadi tidak terlihat | Rendah | Warnanya mengikuti adegan |
+| S124 | WebKit: kutipan di kartu catatan memakai huruf yang lebih lebar daripada di browser lain | Rendah | Lebar huruf yang sama |
+| S125 | WebKit: menggeser catatan ikut memblok teksnya | Rendah | Aturan versi Safari ditambahkan |
+| S126 | Firefox: hampir setiap kata Indonesia di surat digarisbawahi merah | Rendah | Pemeriksa ejaan dimatikan di surat |
+
+#### Kecepatan dan baterai
+
+| ID | Masalah | Tingkat | Perbaikan |
+|---|---|---|---|
+| S127 | Tujuh foto 640 px (385 KB) diunduh di awal hanya untuk ubin 256 px | Sedang | Ubin punya file kecil sendiri, dan foto pratinjau menu baru diambil saat menunya disentuh |
+| S128 | Animasi mata siput menghitung ulang tata letak 60 kali per detik di semua bagian sesudahnya, selamanya | Sedang | Berhenti begitu lewat |
+| S129 | Animasi di kartu Kahade dan Patepang terus berjalan walau kartunya tertutup penuh | Rendah | Berhenti selama tertutup |
+
+#### Interaksi kecil
+
+| ID | Masalah | Tingkat | Perbaikan |
+|---|---|---|---|
+| S130 | Laptop layar sentuh: ketukan jari memunculkan label kursor di tempat mouse terakhir | Rendah | Label hanya untuk mouse |
+| S131 | Bulatan di "Gulir ke bawah" melompat setiap kali ditunjuk mouse | Rendah | Hanya warnanya yang berubah |
+| S132 | Keterangan jam hilang sesudah diklik walau mouse masih di atasnya (WCAG 1.4.13) | Rendah | Bertahan selama ditunjuk |
+| S133 | Gagal menyalin tautan bagian: label "Tidak bisa disalin" menetap | Rendah | Kembali sesudah 1,6 detik |
+| S134 | Klik "Salin" dua kali: kabar "Tersalin" kedua hanya tampil 0,2 detik | Rendah | Tampil penuh |
+| S135 | Ctrl atau Cmd+klik "Kembali ke atas" tidak membuka tab baru (S66 putaran 3 melewatkan yang ini) | Rendah | Dibiarkan ke browser |
+| S136 | "Putar perjalanan" berpindah tiap 3 detik berapa pun panjang teksnya; tiga pelajaran tidak sempat dibaca | Rendah | Lamanya mengikuti jumlah kata, 3,4 sampai 9 detik |
+| S137 | Jendela dipindah ke layar yang lebih rapat: ubin, dahan, dan peta tetap buram | Rendah | Digambar ulang sesuai layarnya |
+
+#### Isi, hosting, cetak, dan tanpa JavaScript
+
+| ID | Masalah | Tingkat | Perbaikan |
+|---|---|---|---|
+| S138 | dafenka.com menulis "Dibuka untuk umum pada 8 Januari 2027" lengkap dengan hitung mundur, sedangkan patepang.com/id menulis "Hari Patepang dibuka untuk umum belum ditentukan" | Sedang | **Belum diubah, menunggu keputusanmu.** Lihat catatan 1 |
+| S139 | Alamat yang tidak ada di `/fonts/v1/` dan `/vendor/` dijawab 404 yang disimpan browser selama setahun | Rendah | Cache setahun hanya untuk file yang memang ada |
+| S140 | Cetak: judul "Catatan" tertinggal sendirian di bawah halaman 2 | Rendah | Pindah bersama kartunya, tetap 7 halaman |
+| S141 | Cetak: hanya satu dari empat kalimat "Saya membuat …" yang tercetak | Rendah | Kalimat lengkapnya tercetak |
+| S142 | Tanpa JavaScript: adegan "Belajar tumbuh ke dalam" jadi kotak hitam di tengah halaman putih | Rendah | Selebar layar |
+| S143 | Tanpa JavaScript: logo hitam di header hilang di atas bagian gelap, dan "Kirim bisikan" ada di tengah | Rendah | Header tinggal di pembuka, tombolnya di kanan |
+
+### Daftar temuan: game
+
+Perbaikannya ada di cabang `claude/beautiful-newton-8senso` di repo masing-masing.
+
+#### Ular tangga
+
+| ID | Masalah | Tingkat | Perbaikan |
+|---|---|---|---|
+| U18 | Nama gamenya patah di tengah kata: "ular tang / ga" di laptop, "ular tangg / a" di HP rebah | Sedang | Hanya boleh patah di antara kata |
+| U19 | "Mulai main" menghapus permainan tersimpan tanpa bertanya | Sedang | Butuh dua ketukan kalau ada yang akan hilang |
+| U20 | "Ulang dari awal" di layar jeda langsung menghapus permainan | Sedang | Butuh dua ketukan |
+| U21 | Pembaca layar tidak diberi tahu kotak tujuan dan kapan gilirannya kembali | Sedang | "Kancil sekarang di kotak 31." dan "Giliranmu." |
+| U22 | HP rebah, posisi yang disarankan: cara mendapatkan stiker disembunyikan, yang tampil hanya 14 kali "???" | Sedang | Keterangannya selalu ada |
+| U23 | Spasi yang masih ditekan untuk mempercepat langsung menekan "Main Lagi": hasilnya hanya tampil 0,6 detik | Sedang | Layar hasil menunggu ketukan baru |
+| U24 | Mesin 3D gagal diunduh: "Menyiapkan rimba…" selamanya, tanpa pesan dan tanpa tombol | Sedang | Ada pesan dan tombol "Muat ulang" |
+| U25 | Tombol peta dan suara: nama dan statusnya bertentangan bagi pembaca layar ("Matikan suara, ditekan") | Rendah | Namanya tetap, statusnya yang berubah |
+| U26 | "Main tegak saja" berlaku selamanya, tidak ada cara mengembalikannya | Rendah | Pilihan "Main tegak" di menu dan di jeda |
+| U27 | Ctrl+C, Ctrl dengan plus atau minus, dan Alt+panah ikut menggerakkan kamera | Rendah | Kombinasi itu milik browser |
+| U28 | Mode kontras tinggi: centang dan pilihan aktif tidak terlihat bedanya | Rendah | Terlihat |
+| U29 | Layar menang di HP: kabar "Stiker baru!" menutupi nama juara sampai 11 detik | Rendah | Kabarnya ditulis di kartu hasil |
+| U30 | Seluruh adegan 3D tetap digambar ulang selama dijeda | Rendah | Berhenti menggambar |
+| U31 | "Mulai main" di luar layar pada HP tegak kecil dan HP rebah | Rendah | Selalu terlihat |
+| U32 | Saat bermain, papan dan daftar pemain tidak berada di landmark mana pun | Rendah | Ada di dalam `main` |
+| U33 | Kartu grafis terputus sebentar lalu pulih, tetapi dialog galatnya tetap menutupi papan | Rendah | Dialognya hilang sendiri dan permainan bisa dilanjutkan |
+| U34 | `_headers` tanpa `X-Frame-Options`: game bisa dipasang di dalam situs orang lain | Rendah | Ditambahkan |
+| U35 | Tanpa JavaScript: pesannya ada, tetapi tertutup layar memuat | Rendah | Pesannya terlihat |
+| U36 | Tombol "Tutup" di Buku Stiker ada 356 sampai 1.176 px di bawah layar | Rendah | Selalu terlihat |
+
+#### Congklak
+
+| ID | Masalah | Tingkat | Perbaikan |
+|---|---|---|---|
+| C18 | "Lawan Komputer" dan "Dua Pemain" menghapus permainan tersimpan tanpa bertanya | Sedang | Butuh dua ketukan kalau ada yang akan hilang |
+| C19 | HP dan tablet tegak: seluruh layar dimiringkan 90 derajat tanpa pilihan (WCAG 1.3.4) | Sedang | Tombol "Tegakkan layar"; tablet tidak dimiringkan lagi |
+| C20 | Cubit dua jari untuk memperbesar diblokir di seluruh halaman (WCAG 1.4.4) | Sedang | Bisa sampai 5 kali |
+| C21 | Subjudul "dakon sembilan lubang" nyaris tak terbaca di suasana Malam (1,79:1) | Sedang | Ditulis di atas secarik kertas |
+| C22 | Spasi yang masih ditekan langsung menutup layar hasil | Sedang | Layar hasil menunggu ketukan baru |
+| C23 | Dialog Jeda di HP: Lanjutkan, Ulang, dan Menu ada di bawah tepi layar | Sedang | Selalu terlihat |
+| C24 | Setiap jeda menurunkan ketajaman gambar satu tingkat sampai halaman dimuat ulang (2 menjadi 1,25 kali) | Sedang | Waktu jeda tidak lagi dihitung sebagai lambat |
+| C25 | "Ulang dari awal" sesudah melanjutkan memakai tingkat di menu: Mbah Sri (Sulit) berganti jadi Upik (Mudah) | Rendah | Lawannya tetap |
+| C26 | Tombol suara: nama dan statusnya bertentangan bagi pembaca layar | Rendah | Namanya tetap, statusnya yang berubah |
+| C27 | Adegan 3D tetap digambar ulang selama dijeda | Rendah | Berhenti menggambar |
+| C28 | Letak biji emas tidak ikut disimpan, jadi pindah tempat setiap kali dilanjutkan | Rendah | Ikut disimpan |
+| C29 | Tanpa JavaScript: "melukis papan…" selamanya, tanpa penjelasan | Rendah | Ada penjelasan |
+
+#### Ludo
+
+| ID | Masalah | Tingkat | Perbaikan |
+|---|---|---|---|
+| L12 | Hurufnya diambil dari Google Fonts dengan cara yang menahan tampilan: kalau server itu menggantung 9 detik, menunya baru muncul 9,2 detik | Sedang | Huruf disimpan sendiri |
+| L13 | "MULAI MAIN" menghapus permainan tersimpan tanpa bertanya | Sedang | Butuh dua ketukan kalau ada yang akan hilang |
+| L14 | Pilihan gundu terdengar sama bagi pembaca layar: "1: maju. 2: maju." | Sedang | Disebut sisa langkah dan akibatnya |
+| L15 | MULAI MAIN dan LANJUTKAN tidak terlihat tanpa menggulir di laptop kecil dan semua HP rebah | Sedang | Selalu terlihat |
+| L16 | Spasi yang masih ditekan langsung menekan "Main Lagi": hasilnya hanya tampil 0,4 detik | Sedang | Layar hasil menunggu ketukan baru |
+| L17 | File utama gagal diunduh: halaman kosong total | Sedang | Ada pesan dan tombol "Muat ulang" |
+| L18 | Diam saat harus memilih gundu, maskotnya malah menyuruh melempar dadu | Rendah | Kalimatnya sesuai keadaan |
+| L19 | Ctrl, Alt, atau Cmd+1 (pindah tab) ikut menjalankan gundu | Rendah | Kombinasi itu milik browser |
+| L20 | "Gerakan: Sedikit" tidak menghentikan animasi menu dan tombol dadu | Rendah | Ikut berhenti |
+| L21 | Dialog hasil selalu bernama "Menang" bagi pembaca layar, juga kalau bot yang menang | Rendah | "Hasil permainan" |
+| L22 | Nama pemain yang bukan gilirannya 3,4:1, tulisan "bot" 2,2:1 | Rendah | Hanya gambarnya yang meredup |
+| L23 | Teks sekunder 4,35 sampai 4,39:1 (butuh 4,5:1) | Rendah | Lebih gelap, lolos 4,5:1 |
+| L24 | Tidak punya manifest dan ikon aplikasi, dua game lain punya | Rendah | Bisa dipasang ke layar utama |
+| L25 | Tidak punya canonical dan `og:locale` | Rendah | Ditambahkan |
+| L26 | Tidak bisa dibuka tanpa internet, dua game lain bisa | Rendah | Bisa sesudah satu kunjungan |
+| L27 | Tidak ada cara main, padahal ada aturan khas (6 ketiga hangus, dua gundu setumpuk aman) | Rendah | "Cara main" di menu dan di jeda |
+| L28 | `_headers` tanpa `X-Frame-Options` dan `Permissions-Policy` | Rendah | Ditambahkan |
+| L29 | Perangkat tanpa 3D: pilihan "3D" bisa diketuk tetapi tidak terjadi apa-apa | Rendah | Ada penjelasannya |
+| L30 | Laptop dengan zoom 200%: petunjuk giliran terpotong 5 sampai 16 px | Rendah | Terlihat utuh |
+| L31 | Dengan "kurangi gerakan" di HP, kartu besar "Giliran …!" tidak pernah terlihat | Rendah | Terlihat |
+
+#### Beberapa game sekaligus
+
+| ID | Masalah | Tingkat | Perbaikan |
+|---|---|---|---|
+| G1 | Ular tangga dan congklak tidak pernah terbuka di browser tanpa import map (Safari dan iOS sebelum 16.4, Chrome sebelum 89, Firefox sebelum 108). Ular tangga memuat selamanya; congklak menyalahkan koneksi sesudah 30 detik | Sedang | Mesin 3D dipanggil lewat alamatnya langsung |
+| G2 | Ketiga game tidak mengirim `Strict-Transport-Security`, padahal situs utama mengirimnya | Rendah | Ditambahkan di `_headers` |
+
+### Supaya perbaikan game ikut live
+
+Langkahnya sama dengan [putaran 3](#supaya-perbaikan-game-ikut-live). Hasil putaran 4 sudah memuat semua perbaikan putaran 3, jadi cukup unggah sekali. Hasil unggahan putaran 3 tidak perlu dipakai lagi.
+
+### Catatan yang tidak diubah
+
+1. **S138, tanggal Patepang.** Kalau 8 Januari 2027 memang benar, yang perlu diperbarui adalah tulisan di patepang.com/id. Kalau belum pasti, tanggal, hitung mundur, dan pengingat di dafenka.com sebaiknya dilepas dulu. Penting diputuskan sebelum tanggal itu, karena sesudahnya halaman ini otomatis menulis "Sudah dibuka untuk umum".
+2. S118 bisa diperdebatkan. Sebagian orang akan menyebutnya perilaku wajar, bukan masalah.
+3. Alamat yang tidak ada di `/media/` masih disimpan browser selama sehari. Dampaknya kecil, jadi dibiarkan.
+4. Belum diketahui apakah email ke `hi@dafenka.com` benar-benar sampai. Data DNS untuk email (MX, SPF, DMARC) tidak bisa dibaca dari lingkungan audit. Cara paling mudah memastikannya: kirim satu email percobaan dari akun lain.
+
+### Diperiksa, ternyata bukan bug
+
+1. Teks tempelan yang terpotong tepat di emoji pada batas 280 karakter: ketiga browser memotong di tempat yang benar.
+2. `/api/denyut` bisa dipanggil siapa saja, tetapi jawabannya disimpan Vercel selama satu jam, jadi database tidak ikut terbebani.
+3. Pembatas surat tidak bisa ditipu dengan `X-Forwarded-For` palsu, dan alamat IP hanya disimpan sebagai hash bergaram.
+4. Halaman yang diterjemahkan browser: jam, menu, salin, penghitung, dan foto tetap jalan.
+5. Zona waktu dengan selisih setengah atau seperempat jam dan hari yang berbeda: jamnya benar.
+6. Mencetak saat menu, foto, dialog, atau surat terbuka: hasilnya tetap 7 halaman yang rapi.
+7. Kembali ke halaman dengan tombol Kembali browser: posisinya dan animasinya pulih.
+8. Tidak ada file yang diunduh dua kali dan tidak ada kebocoran memori.
+
+### Koreksi untuk putaran sebelumnya
+
+- "Bukan bug" nomor 4 di putaran 1 (foto Momen memang perlu dimuat di awal) keliru: ubinnya cukup memakai file kecil. Lihat S127.
+- "Bukan bug" nomor 11 di putaran 1 (bagian berat sudah berhenti di luar layar) tidak sepenuhnya benar: masih ada dua animasi yang terus berjalan. Lihat S128 dan S129.
+- "0 dari 70" elemen fokus yang tidak terlihat di putaran 1 hanya berlaku untuk ukuran layar yang diuji waktu itu dan arah Tab maju. Lihat S75, S76, dan S77.
+
 ## Penting untuk ke depan
 
 - **Perbaikan ini ada di repo, bukan di artefak Claude "Prototipe dafenka.com".** Kalau artefak itu disalin lagi ke repo, semua perbaikan ini tertimpa. Edit berikutnya sebaiknya dilakukan di repo, atau perubahan di artefak disalin ke repo dengan hati-hati.
 - Kalau nanti menambah layanan luar (analitik, embed YouTube/Spotify, font dari luar), tambahkan host-nya ke CSP di `vercel.json`. Kalau tidak, browser akan memblokirnya.
-- Font dan file di `vendor/` di-cache 1 tahun. Kalau isinya diganti, ganti juga nama file atau foldernya (misalnya `fonts/v2/`).
+- Font dan file di `vendor/` di-cache 1 tahun. Kalau isinya diganti, ganti juga nama file atau foldernya (misalnya `fonts/v2/`), lalu tulis nama barunya di daftar cache `vercel.json` (S139).
+- Tujuh foto Momen punya dua file: fotonya sendiri dan `media/ubin-*.webp` (256 px) untuk dinding ubin di pembuka (S127). Kalau fotonya diganti, ganti keduanya.
 - Gaya cetak ada di akhir blok `<style>` terakhir (`@media print`). Kalau menambah bagian baru dengan efek gulir, cek juga hasil cetaknya (Ctrl+P).
 - `sitemap.xml` punya tanggal `lastmod`. Perbarui bila isi halaman berubah banyak (opsional).
 - Kalau ada yang salah setelah perubahan ini: Vercel, Deployments, pilih deployment sebelumnya, lalu Instant Rollback.
