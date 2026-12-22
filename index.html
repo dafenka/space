@@ -3423,7 +3423,11 @@ const BULAN = ['Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni', 'Juli', '
 const dateLine = () => { const d = new Date(), a = d.getDate() + ' ' + BULAN[d.getMonth()] + ' ' + d.getFullYear(); if ($('#pDate').textContent === a) return; $('#pDate').textContent = a; $('#pmDate').textContent = two(d.getDate()) + '.' + two(d.getMonth() + 1) + '.' + String(d.getFullYear()).slice(2); };
 dateLine(); MIN.push(dateLine);
 /* a letter with many lines gets a longer sheet; past fourteen lines the text scrolls */
+let rowed = false;
 const sheetRows = () => {
+  // an empty sheet has its seven lines from the start: nothing to measure while the page loads
+  if (!rowed && !bMsg.value && !bName.value) return;
+  rowed = !!(bMsg.value || bName.value);
   const y = scrollY; paper.style.setProperty('--rows', 7); const lh = bMsg.clientHeight / 7; if (!(lh > 0)) return;
   const n = Math.ceil((bMsg.scrollHeight - 2) / lh); paper.style.setProperty('--rows', clamp(n, 7, 14));
   bMsg.toggleAttribute('data-lenis-prevent', n > 14); $('.sig').style.top = (bName.offsetTop + bName.offsetHeight - 12) + 'px';
