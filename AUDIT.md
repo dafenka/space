@@ -12,7 +12,7 @@ Saya memeriksa halaman dafenka.com, aset, header HTTP, dan fungsi Supabase `send
 
 **Putaran 3 menemukan 119 masalah baru yang terbukti: 74 di situs utama, Supabase, dan hosting, serta 45 di tiga game (ludo, ular tangga, congklak). Total tiga putaran: 212.** Semuanya sudah diperbaiki. Perbaikan situs utama sudah live. Perbaikan game sudah ada di repo masing-masing, tetapi baru live setelah game-nya diunggah lagi ke Cloudflare Pages. Dua pernyataan lama yang keliru juga dikoreksi. Rinciannya ada di [Putaran 3](#putaran-3).
 
-**Putaran 4 menemukan 122 masalah baru yang terbukti: 69 di situs utama dan 53 di tiga game. Total empat putaran: 334.** Dari 122 itu, 121 sudah diperbaiki dan satu menunggu keputusanmu (tanggal rilis Patepang, S138). Perbaikan situs utama sudah live. Perbaikan game baru live setelah diunggah ke Cloudflare Pages. Rinciannya ada di [Putaran 4](#putaran-4).
+**Putaran 4 menemukan 123 masalah baru yang terbukti: 70 di situs utama dan 53 di tiga game. Total empat putaran: 335.** Dari 123 itu, 121 sudah diperbaiki dan dua menunggu kamu: tanggal rilis Patepang (S138) dan satu catatan DNS di Cloudflare (S140). Perbaikan situs utama sudah live. Perbaikan game baru live setelah diunggah ke Cloudflare Pages. Rinciannya ada di [Putaran 4](#putaran-4).
 
 Tabel di bawah ini hanya untuk putaran 1.
 
@@ -550,13 +550,13 @@ Ketiga game diunggah langsung ke Cloudflare Pages, dan saya tidak punya akses ke
 
 Putaran ini memeriksa dafenka.com dan ketiga game lagi, dengan cara yang belum dipakai sebelumnya: browser Firefox dan WebKit (mesin yang dipakai Safari), HP rebah dan laptop yang di-zoom, urutan baca untuk pembaca layar, unduhan yang putus di tengah jalan, dan ketukan beruntun.
 
-**Hasilnya 122 masalah baru yang terbukti: 69 di situs utama dan 53 di game. 121 sudah diperbaiki. Satu lagi, S138, menunggu keputusanmu karena menyangkut isi.** Setiap temuan dibuktikan dulu di versi lama, dan tidak ada yang mengulang temuan putaran 1 sampai 3.
+**Hasilnya 123 masalah baru yang terbukti: 70 di situs utama dan 53 di game. 121 sudah diperbaiki. Dua lagi menunggu kamu: S138 menyangkut isi, dan S140 ada di akun Cloudflare yang tidak bisa saya akses.** Setiap temuan dibuktikan dulu di versi lama, dan tidak ada yang mengulang temuan putaran 1 sampai 3.
 
 | | Sedang | Rendah | Jumlah | Status |
 |---|---|---|---|---|
-| Situs utama dan hosting | 23 | 46 | 69 | live, kecuali S138 |
+| Situs utama, DNS, dan hosting | 23 | 47 | 70 | live, kecuali S138 dan S140 |
 | Tiga game | 21 | 32 | 53 | di repo, menunggu diunggah ke Cloudflare |
-| Jumlah | 44 | 78 | 122 | |
+| Jumlah | 44 | 79 | 123 | |
 
 Tidak ada temuan tingkat Tinggi.
 
@@ -710,10 +710,11 @@ Unduhannya jauh lebih ringan, tetapi skornya setara. Selisih beberapa poin dan s
 |---|---|---|---|
 | S138 | dafenka.com menulis "Dibuka untuk umum pada 8 Januari 2027" lengkap dengan hitung mundur, sedangkan patepang.com/id menulis "Hari Patepang dibuka untuk umum belum ditentukan" | Sedang | **Belum diubah, menunggu keputusanmu.** Lihat catatan 1 |
 | S139 | Alamat yang tidak ada di `/fonts/v1/` dan `/vendor/` dijawab 404 yang disimpan browser selama setahun | Rendah | Cache setahun hanya untuk file yang memang ada |
-| S140 | Cetak: judul "Catatan" tertinggal sendirian di bawah halaman 2 | Rendah | Pindah bersama kartunya, tetap 7 halaman |
-| S141 | Cetak: hanya satu dari empat kalimat "Saya membuat …" yang tercetak | Rendah | Kalimat lengkapnya tercetak |
-| S142 | Tanpa JavaScript: adegan "Belajar tumbuh ke dalam" jadi kotak hitam di tengah halaman putih | Rendah | Selebar layar |
-| S143 | Tanpa JavaScript: logo hitam di header hilang di atas bagian gelap, dan "Kirim bisikan" ada di tengah | Rendah | Header tinggal di pembuka, tombolnya di kanan |
+| S140 | Subdomain yang tidak pernah dibuat, termasuk salah ketik, tetap terdaftar di DNS lewat catatan `*` dan menampilkan galat Cloudflare 520. Contohnya blog.dafenka.com | Rendah | **Belum diubah, ada di akun Cloudflare-mu.** Lihat catatan 2 |
+| S141 | Cetak: judul "Catatan" tertinggal sendirian di bawah halaman 2 | Rendah | Pindah bersama kartunya, tetap 7 halaman |
+| S142 | Cetak: hanya satu dari empat kalimat "Saya membuat …" yang tercetak | Rendah | Kalimat lengkapnya tercetak |
+| S143 | Tanpa JavaScript: adegan "Belajar tumbuh ke dalam" jadi kotak hitam di tengah halaman putih | Rendah | Selebar layar |
+| S144 | Tanpa JavaScript: logo hitam di header hilang di atas bagian gelap, dan "Kirim bisikan" ada di tengah | Rendah | Header tinggal di pembuka, tombolnya di kanan |
 
 ### Daftar temuan: game
 
@@ -799,9 +800,11 @@ Langkahnya sama dengan [putaran 3](#supaya-perbaikan-game-ikut-live). Hasil puta
 ### Catatan yang tidak diubah
 
 1. **S138, tanggal Patepang.** Kalau 8 Januari 2027 memang benar, yang perlu diperbarui adalah tulisan di patepang.com/id. Kalau belum pasti, tanggal, hitung mundur, dan pengingat di dafenka.com sebaiknya dilepas dulu. Penting diputuskan sebelum tanggal itu, karena sesudahnya halaman ini otomatis menulis "Sudah dibuka untuk umum".
-2. S118 bisa diperdebatkan. Sebagian orang akan menyebutnya perilaku wajar, bukan masalah.
-3. Alamat yang tidak ada di `/media/` masih disimpan browser selama sehari. Dampaknya kecil, jadi dibiarkan.
-4. Belum diketahui apakah email ke `hi@dafenka.com` benar-benar sampai. Data DNS untuk email (MX, SPF, DMARC) tidak bisa dibaca dari lingkungan audit. Cara paling mudah memastikannya: kirim satu email percobaan dari akun lain.
+2. **S140, catatan `*` di DNS.** Di Cloudflare, buka DNS lalu hapus catatan bernama `*`. Pastikan dulu `ludo`, `ular-tangga`, dan `congklak` punya catatan sendiri; kalau ada yang belum, buat dulu supaya game-nya tidak ikut mati.
+3. S118 bisa diperdebatkan. Sebagian orang akan menyebutnya perilaku wajar, bukan masalah.
+4. Alamat yang tidak ada di `/media/` masih disimpan browser selama sehari. Dampaknya kecil, jadi dibiarkan.
+5. Email ke `hi@dafenka.com` diarahkan ke `mailserver.businessidentity.llc`, dan catatan SPF serta DMARC-nya ada. Yang belum bisa dipastikan dari sini adalah apakah kotak suratnya benar-benar ada. Cara paling mudah mengeceknya: kirim satu email percobaan dari akun lain.
+6. DNSSEC belum aktif dan tidak ada catatan CAA. Keduanya opsional.
 
 ### Diperiksa, ternyata bukan bug
 
